@@ -1,0 +1,18 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786243.8790996,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q2942282",
+   "etiqueta": "Basílica Catedral de Arequipa",
+   "descripcion": "templo católico peruano",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Fa%C3%A7ana%20de%20la%20catedral%20d%27Arequipa.jpg",
+   "punto": "Point(-71.5364 -16.3981)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "arquitectura colonial española",
+   "commons": "Cathedral of Arequipa",
+   "articulo": "https://es.wikipedia.org/wiki/Catedral_de_Arequipa"
+  }
+ ]
+}

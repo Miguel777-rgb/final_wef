@@ -1,0 +1,18 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786254.4966521,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q3321924",
+   "etiqueta": "Distrito de Arequipa",
+   "descripcion": "distrito en Arequipa, Perú",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Plaza%20de%20Armas%20Ciudad%20de%20Arequipa.jpg",
+   "punto": "Point(-71.538888888 -16.401944444)",
+   "declaratorias": "",
+   "estilos": "",
+   "commons": "Arequipa District",
+   "articulo": "https://es.wikipedia.org/wiki/Distrito_de_Arequipa"
+  }
+ ]
+}

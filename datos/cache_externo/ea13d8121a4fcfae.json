@@ -1,0 +1,17 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786257.0465262,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q921931",
+   "etiqueta": "Distrito de Cayma",
+   "descripcion": "distrito en Arequipa, Perú",
+   "punto": "Point(-71.545561111 -16.381527777)",
+   "declaratorias": "",
+   "estilos": "",
+   "commons": "Cayma District",
+   "articulo": "https://es.wikipedia.org/wiki/Distrito_de_Cayma"
+  }
+ ]
+}

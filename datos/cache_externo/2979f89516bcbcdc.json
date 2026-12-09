@@ -1,0 +1,16 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786265.6928582,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q42794840",
+   "etiqueta": "Iglesia y convento de la Merced de Arequipa",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Esgl%C3%A9sia%20de%20la%20Merced%20d%27Arequipa02.jpg",
+   "punto": "Point(-71.538806 -16.401584)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "La Merced, Arequipa"
+  }
+ ]
+}

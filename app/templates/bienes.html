@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% from "_macros.html" import tabla %}
+{% block titulo %}Bienes{% endblock %}
+{% block contenido %}
+<h1>Explorar bienes patrimoniales</h1>
+<p class="sub">Cada filtro añade un patrón a la consulta SPARQL que se ejecuta sobre el grafo (abajo se muestra la consulta generada).</p>
+<form class="filtros panel" method="get">
+  {% for clave, nombre, patron, fn in filtros %}
+  <div><label for="{{ clave }}">{{ nombre }}</label>
+    <select name="{{ clave }}" id="{{ clave }}"><option value="">(todos)</option>
+      {% for v, et in listas[clave] %}<option value="{{ v }}" {{ 'selected' if elegidos.get(clave) == v }}>{{ et }}</option>{% endfor %}
+    </select></div>
+  {% endfor %}
+  <div><label for="texto">Nombre contiene</label><input type="text" name="texto" id="texto" value="{{ texto }}" maxlength="60"></div>
+  <div><label><input type="checkbox" name="inferencias" value="1" {{ 'checked' if inferencias }}> Incluir inferencias de HermiT</label></div>
+  <div><button type="submit">Filtrar</button> <a class="boton sec" href="{{ url_for('bienes') }}">Limpiar</a></div>
+</form>
+{% if aviso %}<div class="aviso">{{ aviso }}</div>{% endif %}
+{% if res.error %}<div class="error">{{ res.error }}</div>{% endif %}
+<p><b>{{ filas|length }}</b> bienes · {{ '%.0f' % res.milisegundos }} ms · grafo {{ 'afirmado + inferido' if inferencias else 'afirmado' }}</p>
+<table>
+  <tr><th>Bien</th><th>Tipo afirmado</th><th>Estilo</th><th>Material</th><th>Ubicado en</th><th class="num">Año ref.</th></tr>
+  {% for f in filas %}
+  <tr><td><a href="{{ url_for('ficha', nombre=local(f.b)) }}">{{ f.nombre }}</a></td>
+      <td>{% for t in f.tipos %}<span class="etiqueta">{{ etiqueta(t) }}</span>{% endfor %}</td>
+      <td>{% for x in f.estilo %}{{ etiqueta(x) }}{{ ', ' if not loop.last }}{% endfor %}</td>
+      <td>{% for x in f.material %}{{ etiqueta(x) }}{{ ', ' if not loop.last }}{% endfor %}</td>
+      <td>{% for x in f.lugar %}{{ etiqueta(x) }}{{ ', ' if not loop.last }}{% endfor %}</td>
+      <td class="num">{{ f.anio or '—' }}</td></tr>
+  {% else %}<tr><td colspan="6" class="muted">Ningún bien cumple los filtros.</td></tr>{% endfor %}
+</table>
+<h2>Consulta SPARQL generada</h2>
+<pre>{{ consulta }}</pre>
+<p><a class="boton sec" href="{{ url_for('sparql', consulta=consulta, inferencias='1' if inferencias else '') }}">Abrir en el editor SPARQL</a></p>
+{% endblock %}

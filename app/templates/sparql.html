@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% from "_macros.html" import tabla %}
+{% block titulo %}Editor SPARQL{% endblock %}
+{% block contenido %}
+<h1>Editor SPARQL</h1>
+<p class="sub">Consultas de solo lectura (SELECT, ASK, CONSTRUCT, DESCRIBE) sobre los grafos <code>urn:grafo:ontologia</code>, <code>urn:grafo:mincetur</code>, <code>urn:grafo:alineacion</code>, <code>urn:grafo:enlaces</code> y, si se marca, <code>urn:grafo:inferido</code>. El grafo por defecto es la unión. <code>SERVICE &lt;https://query.wikidata.org/sparql&gt;</code> también funciona.</p>
+<form method="post" action="{{ url_for('sparql') }}">
+  <textarea name="consulta" spellcheck="false">{{ texto }}</textarea>
+  <p><label><input type="checkbox" name="inferencias" value="1" {{ 'checked' if inferencias }}> Incluir inferencias de HermiT</label>
+  &nbsp; <button type="submit">Ejecutar</button></p>
+</form>
+{% if res %}<h2>Resultado</h2>{{ tabla(res) }}{% endif %}
+{% endblock %}

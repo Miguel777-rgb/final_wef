@@ -1,0 +1,19 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786247.3291435,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q5754552",
+   "etiqueta": "Casa Tristán del Pozo",
+   "descripcion": "patrimonio Cultural del Perú",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Arequipa%2C%20Casona%20de%20Trist%C3%A1n%20de%20Pozo%2C%202023%20%2808%29.jpg",
+   "punto": "Point(-71.535928 -16.398109)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "anio": "1738",
+   "estilos": "",
+   "commons": "Casona Tristán del Pozo, Arequipa",
+   "articulo": "https://es.wikipedia.org/wiki/Casa_Trist%C3%A1n_del_Pozo"
+  }
+ ]
+}

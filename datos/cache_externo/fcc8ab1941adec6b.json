@@ -1,0 +1,18 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786262.673149,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q2547255",
+   "etiqueta": "Distrito de Yanahuara",
+   "descripcion": "distrito en Arequipa, Perú",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Municipalidad%20de%20Yanahuara%20Arequipa.jpg",
+   "punto": "Point(-71.5421 -16.387377777)",
+   "declaratorias": "",
+   "estilos": "",
+   "commons": "Yanahuara District",
+   "articulo": "https://es.wikipedia.org/wiki/Distrito_de_Yanahuara"
+  }
+ ]
+}

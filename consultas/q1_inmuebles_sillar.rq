@@ -1,0 +1,14 @@
+# titulo: Inmuebles de sillar
+# pregunta: ¿Qué inmuebles están construidos con sillar, con qué estilo y dónde se ubican?
+# tecnicas: rutas de propiedades (/), OPTIONAL, ORDER BY
+PREFIX : <https://ejemplo.org/patrimonio-arequipa#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?inmueble ?estilo ?ubicacion
+WHERE {
+  ?b :construidoCon :Sillar ;
+     rdfs:label ?inmueble ;
+     :ubicadoEn/rdfs:label ?ubicacion .
+  OPTIONAL { ?b :tieneEstilo/rdfs:label ?estilo }
+}
+ORDER BY ?ubicacion ?inmueble

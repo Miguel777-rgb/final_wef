@@ -1,0 +1,17 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786244.8368998,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q5047944",
+   "etiqueta": "Casa del Moral",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Casa%20del%20Moral%202009.jpg",
+   "punto": "Point(-71.53777778 -16.39694444)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "arquitectura barroca",
+   "commons": "Casa del Moral",
+   "articulo": "https://es.wikipedia.org/wiki/Casa_del_Moral"
+  }
+ ]
+}

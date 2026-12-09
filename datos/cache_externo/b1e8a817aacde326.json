@@ -1,0 +1,17 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786259.750956,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q3321917",
+   "etiqueta": "Distrito de Jacobo Hunter",
+   "descripcion": "distrito en Arequipa, Perú",
+   "punto": "Point(-71.595833333 -16.327777777)",
+   "declaratorias": "",
+   "estilos": "",
+   "commons": "Jacobo Hunter District",
+   "articulo": "https://es.wikipedia.org/wiki/Distrito_de_Jacobo_Hunter"
+  }
+ ]
+}

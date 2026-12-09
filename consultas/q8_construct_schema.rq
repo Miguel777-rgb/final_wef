@@ -1,0 +1,28 @@
+# titulo: Exportación a Schema.org
+# pregunta: ¿Cómo se publican los inmuebles con el vocabulario de Schema.org que usan los buscadores?
+# tecnicas: CONSTRUCT, alineación (pa:InmuebleHistorico ⊑ schema:LandmarksOrHistoricalBuildings), IRI y CONCAT
+PREFIX : <https://ejemplo.org/patrimonio-arequipa#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+CONSTRUCT {
+  ?b a schema:LandmarksOrHistoricalBuildings ;
+     schema:name ?nombre ;
+     schema:containedInPlace ?lugar ;
+     schema:sameAs ?wd ;
+     schema:geo ?geo .
+  ?geo a schema:GeoCoordinates ;
+     schema:latitude ?la ;
+     schema:longitude ?lo .
+}
+WHERE {
+  ?b a/rdfs:subClassOf* :InmuebleHistorico ;
+     rdfs:label ?nombre ;
+     :ubicadoEn ?lugar ;
+     :latitud ?la ;
+     :longitud ?lo .
+  OPTIONAL { ?b skos:exactMatch ?wd }
+  # Un IRI por punto en lugar de un nodo en blanco, para no repetirlo en cada solución.
+  BIND (IRI(CONCAT(STR(?b), "-geo")) AS ?geo)
+}

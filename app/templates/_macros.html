@@ -1,0 +1,22 @@
+{% macro origen(resp) -%}
+  {% if resp.origen == 'en vivo' %}<span class="etiqueta vivo">en vivo · {{ resp.fecha }}</span>
+  {% elif resp.origen == 'caché' %}<span class="etiqueta cache" title="{{ resp.error }}">caché · {{ resp.fecha }}</span>
+  {% else %}<span class="etiqueta alerta">sin datos</span>{% endif %}
+  {% if resp.error %}<span class="muted">{{ resp.error }}</span>{% endif %}
+{%- endmacro %}
+
+{% macro tabla(res) -%}
+  {% if res.error %}<div class="error">{{ res.error }}</div>
+  {% elif res.booleano is not none %}
+    <div class="panel">Resultado ASK: <b style="font-size:1.3rem;color:{{ '#2e7d4f' if res.booleano else '#8c3b2b' }}">{{ 'true' if res.booleano else 'false' }}</b>
+    <span class="muted"> · {{ '%.0f' % res.milisegundos }} ms</span></div>
+  {% elif res.turtle %}
+    <p class="muted">CONSTRUCT generó {{ res.filas[0][0] }} triples en {{ '%.0f' % res.milisegundos }} ms (no modifica el grafo).</p>
+    <pre>{{ res.turtle }}</pre>
+  {% else %}
+    <p class="muted">{% if res.truncado %}Se muestran las primeras {{ res.filas|length }} filas; el resultado tiene más{% else %}{{ res.filas|length }} filas{% endif %} · {{ '%.0f' % res.milisegundos }} ms</p>
+    <table><tr>{% for c in res.columnas %}<th>?{{ c }}</th>{% endfor %}</tr>
+    {% for fila in res.filas %}<tr>{% for x in fila %}<td>{{ enlace(x) }}</td>{% endfor %}</tr>{% endfor %}
+    </table>
+  {% endif %}
+{%- endmacro %}

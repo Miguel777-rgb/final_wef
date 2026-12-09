@@ -1,0 +1,16 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786266.432899,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q42794909",
+   "etiqueta": "Iglesia, claustro y convento de San Agustín de Arequipa",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Agust%C3%ADn%20%28Arequipa%29.jpg",
+   "punto": "Point(-71.538249248 -16.397983282)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "San Agustín (Arequipa)"
+  }
+ ]
+}

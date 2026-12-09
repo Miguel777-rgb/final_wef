@@ -1,0 +1,201 @@
+{
+ "descripcion": "Fichas de Wikidata (19 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786277.4052732,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q42794840",
+   "etiqueta": "Iglesia y convento de la Merced de Arequipa",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Esgl%C3%A9sia%20de%20la%20Merced%20d%27Arequipa02.jpg",
+   "punto": "Point(-71.538806 -16.401584)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "La Merced, Arequipa"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794909",
+   "etiqueta": "Iglesia, claustro y convento de San Agustín de Arequipa",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/San%20Agust%C3%ADn%20%28Arequipa%29.jpg",
+   "punto": "Point(-71.538249248 -16.397983282)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "San Agustín (Arequipa)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795180",
+   "etiqueta": "Iglesia y convento de Santo Domingo de Arequipa",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Esgl%C3%A9sia%20de%20Santo%20Domingo%20d%27Arequipa.jpg",
+   "punto": "Point(-71.534244 -16.400631)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "Santo Domingo, Arequipa"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42797040",
+   "etiqueta": "Iglesia parroquial de Cayma",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Iglesia%20Parroquial%20de%20Cayma.jpg",
+   "punto": "Point(-71.546067893 -16.381153079)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": ""
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798391",
+   "etiqueta": "Molino de Sabandia",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Molino%20sabandia.jpg",
+   "punto": "Point(-71.49956 -16.45659)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "Molino de Sabandía"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798678",
+   "etiqueta": "Iglesia y convento de San Juan Bautista de la Chumba de Yanahuara",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Iglesia%20de%20San%20Juan%20Bautista%20en%20Yanahuara%20%28Arequipa%29.jpg",
+   "punto": "Point(-71.5420004 -16.3878818)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "Iglesia San Juan Bautista de Yanahuara"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q601118",
+   "etiqueta": "Arequipa",
+   "punto": "Point(-71.536883333 -16.398822222)",
+   "declaratorias": "",
+   "estilos": "",
+   "commons": "Arequipa Province",
+   "descripcion": "provincia del departamento de Arequipa, Perú",
+   "articulo": "https://es.wikipedia.org/wiki/Provincia_de_Arequipa"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1538957",
+   "etiqueta": "Monasterio de Santa Catalina de Siena",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Cloister%20Monastery%20Santa%20Catalina%20Arequipa%20Peru.jpg",
+   "punto": "Point(-71.536666666 -16.395)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "Santa Catalina Monastery, Arequipa",
+   "descripcion": "monasterio de Arequipa, Perú",
+   "articulo": "https://es.wikipedia.org/wiki/Monasterio_de_Santa_Catalina_de_Siena_(Arequipa)",
+   "anio": "1579"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q2942282",
+   "etiqueta": "Basílica Catedral de Arequipa",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Fa%C3%A7ana%20de%20la%20catedral%20d%27Arequipa.jpg",
+   "punto": "Point(-71.5364 -16.3981)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "arquitectura colonial española",
+   "commons": "Cathedral of Arequipa",
+   "descripcion": "templo católico peruano",
+   "articulo": "https://es.wikipedia.org/wiki/Catedral_de_Arequipa"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3321924",
+   "etiqueta": "Distrito de Arequipa",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Plaza%20de%20Armas%20Ciudad%20de%20Arequipa.jpg",
+   "punto": "Point(-71.538888888 -16.401944444)",
+   "declaratorias": "",
+   "estilos": "",
+   "commons": "Arequipa District",
+   "descripcion": "distrito en Arequipa, Perú",
+   "articulo": "https://es.wikipedia.org/wiki/Distrito_de_Arequipa"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q5047944",
+   "etiqueta": "Casa del Moral",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Casa%20del%20Moral%202009.jpg",
+   "punto": "Point(-71.53777778 -16.39694444)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "arquitectura barroca",
+   "commons": "Casa del Moral",
+   "articulo": "https://es.wikipedia.org/wiki/Casa_del_Moral"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q5590201",
+   "etiqueta": "Palacio de Goyeneche (Arequipa)",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Famosa%20casa%20de%20Goyeneche.jpg",
+   "punto": "Point(-71.538255898 -16.40027812)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "House of Goyeneche, Arequipa",
+   "descripcion": "edificio en Arequipa, Perú",
+   "articulo": "https://es.wikipedia.org/wiki/Palacio_de_Goyeneche_(Arequipa)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q5754552",
+   "etiqueta": "Casa Tristán del Pozo",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Arequipa%2C%20Casona%20de%20Trist%C3%A1n%20de%20Pozo%2C%202023%20%2808%29.jpg",
+   "punto": "Point(-71.535928 -16.398109)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "Casona Tristán del Pozo, Arequipa",
+   "descripcion": "patrimonio Cultural del Perú",
+   "articulo": "https://es.wikipedia.org/wiki/Casa_Trist%C3%A1n_del_Pozo",
+   "anio": "1738"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q5912363",
+   "etiqueta": "iglesia de la Compañía (Arequipa)",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Iglesia%20de%20la%20Compa%C3%B1%C3%ADa%20%28Arequipa%29.jpg",
+   "punto": "Point(-71.536666666 -16.4)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "barroco andino",
+   "commons": "Jesuit Church, Arequipa",
+   "descripcion": "iglesia del Centro Histórico de Arequipa",
+   "articulo": "https://es.wikipedia.org/wiki/Iglesia_de_la_Compa%C3%B1%C3%ADa_(Arequipa)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q8343756",
+   "etiqueta": "Centro histórico de Arequipa",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Arequipa-sta-catalina-c07.jpg",
+   "punto": "Point(-71.533333333 -16.4)",
+   "declaratorias": "Patrimonio Cultural de la Nación | Patrimonio de la Humanidad",
+   "estilos": "",
+   "commons": "Historic Centre of Arequipa",
+   "descripcion": "patrimonio de la humanidad en Perú",
+   "articulo": "https://es.wikipedia.org/wiki/Centro_hist%C3%B3rico_de_Arequipa"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q16623022",
+   "etiqueta": "puente Grau",
+   "punto": "Point(-71.5384 -16.39297083)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "Grau Bridge",
+   "descripcion": "puente ubicado en la ciudad de Arequipa y cruza el río Chili",
+   "articulo": "https://es.wikipedia.org/wiki/Puente_Grau"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q26823266",
+   "etiqueta": "basílica y Convento de San Francisco de Arequipa",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Arequipa%2C%20Iglesia%20de%20San%20Francisco%2C%202023%20%2807%29.jpg",
+   "punto": "Point(-71.5346227 -16.3951507)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "San Francisco de Asis (Arequipa)",
+   "descripcion": "edificio religioso en Arequipa, Perú",
+   "articulo": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_y_convento_de_San_Francisco_de_Arequipa"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q29007073",
+   "etiqueta": "puente Bolognesi",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Puente%20Arequipa%20DSCF6633%20%2814420388573%29.jpg",
+   "punto": "Point(-71.541848 -16.397621)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "Puente Bolognesi (Arequipa)",
+   "descripcion": "puente en Arequipa, Perú",
+   "articulo": "https://es.wikipedia.org/wiki/Puente_Bolognesi_(Arequipa)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q111688086",
+   "etiqueta": "Monasterio de Santa Teresa",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Monasterio%20de%20Santa%20Teresa%20de%20Arequipa.jpg",
+   "punto": "Point(-71.5312 -16.3963)",
+   "declaratorias": "",
+   "estilos": "",
+   "commons": "Santa Teresa Monastery, Arequipa",
+   "articulo": "https://es.wikipedia.org/wiki/Monasterio_de_Santa_Teresa_(Arequipa)"
+  }
+ ]
+}

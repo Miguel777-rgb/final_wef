@@ -1,0 +1,128 @@
+{
+ "fecha": "2026-12-08 22:21",
+ "tipo": "SELECT",
+ "columnas": [
+  "inmueble",
+  "qid",
+  "anioLocal",
+  "anioWikidata",
+  "designacionWikidata"
+ ],
+ "booleano": null,
+ "turtle": "",
+ "milisegundos": 761.4547999983188,
+ "filas": [
+  [
+   "Basílica Catedral de Arequipa",
+   "Q2942282",
+   "1850",
+   null,
+   "Patrimonio Cultural de la Nación"
+  ],
+  [
+   "Casa Tristán del Pozo",
+   "Q5754552",
+   "1738",
+   "1738",
+   "Patrimonio Cultural de la Nación"
+  ],
+  [
+   "Casa del Moral",
+   "Q5047944",
+   null,
+   null,
+   "Patrimonio Cultural de la Nación"
+  ],
+  [
+   "Casa o Palacio Goyeneche",
+   "Q5590201",
+   null,
+   null,
+   "Patrimonio Cultural de la Nación"
+  ],
+  [
+   "Iglesia San Juan Bautista de Yanahuara",
+   "Q42798678",
+   "1750",
+   null,
+   "Patrimonio Cultural de la Nación"
+  ],
+  [
+   "Iglesia San Miguel Arcángel de Cayma",
+   "Q42797040",
+   "1730",
+   null,
+   "Patrimonio Cultural de la Nación"
+  ],
+  [
+   "Iglesia de San Agustín",
+   "Q42794909",
+   "1575",
+   null,
+   "Patrimonio Cultural de la Nación"
+  ],
+  [
+   "Iglesia de la Compañía",
+   "Q5912363",
+   "1698",
+   null,
+   "Patrimonio Cultural de la Nación"
+  ],
+  [
+   "Iglesia y convento de La Merced",
+   "Q42794840",
+   "1548",
+   null,
+   "Patrimonio Cultural de la Nación"
+  ],
+  [
+   "Iglesia y convento de San Francisco",
+   "Q26823266",
+   "1552",
+   null,
+   "Patrimonio Cultural de la Nación"
+  ],
+  [
+   "Iglesia y convento de Santo Domingo",
+   "Q42795180",
+   null,
+   null,
+   "Patrimonio Cultural de la Nación"
+  ],
+  [
+   "Molino de Sabandía",
+   "Q42798391",
+   "1621",
+   null,
+   "Patrimonio Cultural de la Nación"
+  ],
+  [
+   "Monasterio de San José y Santa Teresa",
+   "Q111688086",
+   null,
+   null,
+   null
+  ],
+  [
+   "Monasterio de Santa Catalina",
+   "Q1538957",
+   "1579",
+   "1579",
+   "Patrimonio Cultural de la Nación"
+  ],
+  [
+   "Puente Bolognesi (antiguo Puente Real)",
+   "Q29007073",
+   null,
+   null,
+   "Patrimonio Cultural de la Nación"
+  ],
+  [
+   "Puente Grau",
+   "Q16623022",
+   null,
+   null,
+   "Patrimonio Cultural de la Nación"
+  ]
+ ]
+}

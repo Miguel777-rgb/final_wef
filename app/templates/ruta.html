@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block titulo %}{{ etiqueta(r) }}{% endblock %}
+{% block contenido %}
+<p class="muted"><a href="{{ url_for('rutas') }}">Rutas</a> › <code>{{ corto(r) }}</code></p>
+<h1>{{ etiqueta(r) }}</h1>
+<p>{% for t in inferidas %}<span class="etiqueta inferida">{{ etiqueta(t) }} · inferido</span>{% endfor %}</p>
+{% if comentario %}<p>{{ comentario }}</p>{% endif %}
+<div class="dos">
+  <div>
+    <table><tr><th class="num">#</th><th>Destino</th><th>Tipo</th><th>Estilo / material</th><th class="num">Tramo</th></tr>
+    {% for p in paradas %}<tr><td class="num">{{ p.orden }}</td><td>{{ enlace(p.destino) }}</td>
+      <td>{% for t in p.tipos %}{{ etiqueta(t) }}{% endfor %}</td>
+      <td>{% for x in p.estilo + p.material %}{{ etiqueta(x) }}{{ ', ' if not loop.last }}{% endfor %}</td>
+      <td class="num">{{ '%.0f m' % p.tramo if p.tramo else '—' }}</td></tr>{% endfor %}
+    <tr><th colspan="4">Distancia total en línea recta</th><th class="num">{{ '%.2f km' % (total / 1000) if total else '—' }}</th></tr>
+    </table>
+  </div>
+  <div id="mapa" class="mapa"></div>
+</div>
+<script>dibujarMapa("mapa", {{ puntos|tojson }}, {linea: true, etiquetas: true});</script>
+{% endblock %}

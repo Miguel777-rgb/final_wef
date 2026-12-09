@@ -1,0 +1,17 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786272.0112615,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q111688086",
+   "etiqueta": "Monasterio de Santa Teresa",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Monasterio%20de%20Santa%20Teresa%20de%20Arequipa.jpg",
+   "punto": "Point(-71.5312 -16.3963)",
+   "declaratorias": "",
+   "estilos": "",
+   "commons": "Santa Teresa Monastery, Arequipa",
+   "articulo": "https://es.wikipedia.org/wiki/Monasterio_de_Santa_Teresa_(Arequipa)"
+  }
+ ]
+}

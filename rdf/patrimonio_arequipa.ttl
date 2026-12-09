@@ -1,0 +1,1333 @@
+# Ontología de Patrimonio Cultural, Arquitectura y Rutas Históricas de Arequipa (v1.0)
+# Representación RDF en Turtle generada desde ontologia/patrimonio_arequipa.owl
+# con RDFLib el 2026-12-08. Contiene el esquema (clases y propiedades)
+# y los individuos con sus características y relaciones.
+
+@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pa: <https://ejemplo.org/patrimonio-arequipa#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+skos:closeMatch a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:relatedMatch a owl:AnnotationProperty .
+
+<https://ejemplo.org/patrimonio-arequipa> a owl:Ontology ;
+    rdfs:label "Ontología de Patrimonio Cultural, Arquitectura y Rutas Históricas de Arequipa"@es ;
+    rdfs:comment "Versión 1.0 de la ontología del proyecto final. Integra los avances 1 y 2: modelo de bienes, contexto histórico, territorio, rutas y fuentes, alineado con CIDOC CRM. Las fechas en conflicto entre fuentes se conservan como notas y cada bien enlaza con la fuente que lo respalda."@es ;
+    owl:versionInfo "1.0 (Examen final)" .
+
+pa:BienAfectadoPorSismo a owl:Class ;
+    rdfs:label "Bien afectado por sismo"@es ;
+    rdfs:comment "Clase definida: bien con al menos un sismo registrado."@es ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( pa:BienPatrimonial [ a owl:Restriction ;
+                        owl:onProperty pa:afectadoPor ;
+                        owl:someValuesFrom pa:Sismo ] ) ] .
+
+pa:BienBarroco a owl:Class ;
+    rdfs:label "Bien barroco"@es ;
+    rdfs:comment "Clase definida: bien de estilo barroco o de una de sus variantes locales."@es ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( pa:BienPatrimonial [ a owl:Restriction ;
+                        owl:onProperty pa:tieneEstilo ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:oneOf ( pa:Barroco pa:BarrocoArequipeno pa:BarrocoMestizo ) ] ] ) ] .
+
+pa:CasaDelMoral a owl:NamedIndividual,
+        pa:Casona ;
+    rdfs:label "Casa del Moral"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q5047944> ;
+    skos:exactMatch wd:Q5047944 ;
+    pa:documentadoEn pa:F_Wikidata ;
+    pa:latitud -16.396944 ;
+    pa:longitud -71.537778 ;
+    pa:notaFecha "Fecha, autor y estilo sin verificar con fuente primaria." ;
+    pa:qidWikidata "Q5047944" ;
+    pa:ubicadoEn pa:CentroHistoricoArequipa,
+        pa:CiudadArequipa .
+
+pa:CasaGoyeneche a owl:NamedIndividual,
+        pa:Casona ;
+    rdfs:label "Casa o Palacio Goyeneche"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q5590201> ;
+    skos:exactMatch wd:Q5590201 ;
+    pa:documentadoEn pa:F_BCRP_Moneda136,
+        pa:F_ICOMOS_1016 ;
+    pa:latitud -16.400278 ;
+    pa:longitud -71.538256 ;
+    pa:notaFecha "Fecha de construcción sin verificar; las fuentes secundarias discrepan." ;
+    pa:qidWikidata "Q5590201" ;
+    pa:ubicadoEn pa:CentroHistoricoArequipa,
+        pa:CiudadArequipa .
+
+pa:InmuebleDeSillar a owl:Class ;
+    rdfs:label "Inmueble de sillar"@es ;
+    rdfs:comment "Clase definida: inmueble con sillar documentado como material."@es ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( pa:InmuebleHistorico [ a owl:Restriction ;
+                        owl:hasValue pa:Sillar ;
+                        owl:onProperty pa:construidoCon ] ) ] .
+
+pa:MINCETUR a owl:NamedIndividual,
+        pa:Institucion ;
+    rdfs:label "MINCETUR"@es .
+
+pa:MinisterioDeCultura a owl:NamedIndividual,
+        pa:Institucion ;
+    rdfs:label "Ministerio de Cultura del Perú"@es .
+
+pa:MunicipalidadProvincialArequipa a owl:NamedIndividual,
+        pa:Institucion ;
+    rdfs:label "Municipalidad Provincial de Arequipa"@es .
+
+pa:PeriodoContemporaneo a owl:NamedIndividual,
+        pa:PeriodoHistorico ;
+    rdfs:label "Diseño contemporáneo (desde 1960)"@es ;
+    pa:anioInicio 1960 ;
+    pa:documentadoEn pa:F_UNESCO_1016 .
+
+pa:PeriodoEmpirismoModerno a owl:NamedIndividual,
+        pa:PeriodoHistorico ;
+    rdfs:label "Empirismo moderno y moda neoclásica (1868-1960)"@es ;
+    pa:anioFin 1960 ;
+    pa:anioInicio 1868 ;
+    pa:documentadoEn pa:F_UNESCO_1016 .
+
+pa:PuenteGrau a owl:NamedIndividual,
+        pa:Puente ;
+    rdfs:label "Puente Grau"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q16623022> ;
+    skos:exactMatch wd:Q16623022 ;
+    pa:construidoCon pa:Sillar ;
+    pa:documentadoEn pa:F_ICOMOS_1016,
+        pa:F_Wikidata ;
+    pa:latitud -16.39297083 ;
+    pa:longitud -71.5384 ;
+    pa:notaFecha "ICOMOS lo menciona junto al Puente Real como obra de sillar del siglo XVIII; año exacto sin verificar." ;
+    pa:qidWikidata "Q16623022" ;
+    pa:ubicadoEn pa:CentroHistoricoArequipa .
+
+pa:RutaConPatrimonioMundial a owl:Class ;
+    rdfs:label "Ruta con Patrimonio Mundial"@es ;
+    rdfs:comment "Clase definida: ruta que incluye al menos un bien en Patrimonio Mundial."@es ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( pa:RutaHistorica [ a owl:Restriction ;
+                        owl:onProperty pa:incluyeBien ;
+                        owl:someValuesFrom pa:BienEnPatrimonioMundial ] ) ] .
+
+pa:Sismo1582 a owl:NamedIndividual,
+        pa:Sismo ;
+    rdfs:label "Desastre natural de 1582"@es ;
+    rdfs:comment "Según ICOMOS impulsó la construcción antisísmica con uso sistemático del sillar."@es ;
+    pa:anioEvento 1582 ;
+    pa:documentadoEn pa:F_ICOMOS_1016 .
+
+pa:anioDeclaratoria a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "año de declaratoria"@es ;
+    rdfs:comment "Año de la declaratoria."@es ;
+    rdfs:domain pa:DeclaratoriaPatrimonial ;
+    rdfs:range xsd:integer .
+
+pa:anioEvento a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "año del evento"@es ;
+    rdfs:comment "Año del evento."@es ;
+    rdfs:domain pa:EventoHistorico ;
+    rdfs:range xsd:integer .
+
+pa:anioFin a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "año de fin"@es ;
+    rdfs:comment "Fin del periodo."@es ;
+    rdfs:domain pa:PeriodoHistorico ;
+    rdfs:range xsd:integer .
+
+pa:anioInicio a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "año de inicio"@es ;
+    rdfs:comment "Inicio del periodo."@es ;
+    rdfs:domain pa:PeriodoHistorico ;
+    rdfs:range xsd:integer .
+
+pa:anioReferencia a owl:DatatypeProperty ;
+    rdfs:label "año de referencia"@es ;
+    rdfs:comment "Año principal citado por la fuente."@es ;
+    rdfs:domain pa:BienPatrimonial ;
+    rdfs:range xsd:integer .
+
+pa:contiene a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "contiene"@es ;
+    rdfs:comment "Inversa de ubicadoEn: lugar que contiene a un bien o a otro lugar."@es ;
+    owl:inverseOf pa:ubicadoEn .
+
+pa:criteriosUNESCO a owl:DatatypeProperty ;
+    rdfs:label "criterios UNESCO"@es ;
+    rdfs:comment "Criterios de inscripción."@es ;
+    rdfs:domain pa:DeclaratoriaPatrimonioMundial ;
+    rdfs:range xsd:string .
+
+pa:documentadoEn a owl:ObjectProperty ;
+    rdfs:label "documentado en"@es ;
+    rdfs:comment "Fuente que respalda el dato."@es ;
+    rdfs:range pa:Fuente .
+
+pa:extraidoEn a owl:ObjectProperty ;
+    rdfs:label "extraído en"@es ;
+    rdfs:comment "Lugar de extracción documentado."@es ;
+    rdfs:domain pa:Material ;
+    rdfs:range pa:Lugar .
+
+pa:intervenidoPor a owl:ObjectProperty ;
+    rdfs:label "intervenido por"@es ;
+    rdfs:comment "Persona vinculada a su construcción, fundación o reconstrucción."@es ;
+    rdfs:domain pa:BienPatrimonial ;
+    rdfs:range pa:Persona ;
+    owl:inverseOf pa:intervinoEn .
+
+pa:latitud a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "latitud"@es ;
+    rdfs:comment "Latitud WGS84 tomada de Wikidata (P625)."@es ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( pa:BienPatrimonial pa:Lugar ) ] ;
+    rdfs:range xsd:decimal .
+
+pa:longitud a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "longitud"@es ;
+    rdfs:comment "Longitud WGS84 tomada de Wikidata (P625)."@es ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( pa:BienPatrimonial pa:Lugar ) ] ;
+    rdfs:range xsd:decimal .
+
+pa:longitudKm a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "longitud (km)"@es ;
+    rdfs:comment "Longitud aproximada de la ruta."@es ;
+    rdfs:domain pa:RutaHistorica ;
+    rdfs:range xsd:decimal .
+
+pa:normaLegal a owl:DatatypeProperty ;
+    rdfs:label "norma legal"@es ;
+    rdfs:comment "Norma o decisión que sustenta la declaratoria."@es ;
+    rdfs:domain pa:DeclaratoriaPatrimonial ;
+    rdfs:range xsd:string .
+
+pa:notaFecha a owl:DatatypeProperty ;
+    rdfs:label "nota de fecha"@es ;
+    rdfs:comment "Advertencia sobre fechas en conflicto o sin verificar."@es ;
+    rdfs:range xsd:string .
+
+pa:perteneceAPeriodo a owl:ObjectProperty ;
+    rdfs:label "pertenece a periodo"@es ;
+    rdfs:comment "Periodo principal del bien."@es ;
+    rdfs:domain pa:BienPatrimonial ;
+    rdfs:range pa:PeriodoHistorico .
+
+pa:qidWikidata a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "QID de Wikidata"@es ;
+    rdfs:comment "QID del elemento de Wikidata asociado. La identidad (owl:sameAs) se declara aparte, en el archivo de enlaces, tras verificarla."@es ;
+    rdfs:range xsd:string .
+
+pa:referenciaUNESCO a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "referencia UNESCO"@es ;
+    rdfs:comment "Número de referencia en la Lista."@es ;
+    rdfs:domain pa:DeclaratoriaPatrimonioMundial ;
+    rdfs:range xsd:integer .
+
+pa:urlFuente a owl:DatatypeProperty ;
+    rdfs:label "URL de la fuente"@es ;
+    rdfs:comment "Dirección web del documento."@es ;
+    rdfs:domain pa:Fuente ;
+    rdfs:range xsd:anyURI .
+
+pa:BasilicaCatedral a owl:NamedIndividual,
+        pa:Iglesia ;
+    rdfs:label "Basílica Catedral de Arequipa"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q2942282> ;
+    skos:exactMatch wd:Q2942282 ;
+    pa:afectadoPor pa:Incendio1844,
+        pa:Terremoto1868 ;
+    pa:anioReferencia 1850 ;
+    pa:construidoCon pa:Ladrillo,
+        pa:Sillar ;
+    pa:documentadoEn pa:F_ICOMOS_1016,
+        pa:F_MINCETUR_973 ;
+    pa:intervenidoPor pa:LucasPoblete ;
+    pa:latitud -16.3981 ;
+    pa:longitud -71.5364 ;
+    pa:notaFecha "Concluida en 1850 según ICOMOS; MINCETUR registra una nueva reconstrucción neoclásica tras el terremoto de 1868." ;
+    pa:perteneceAPeriodo pa:PeriodoRococoNeoclasico ;
+    pa:qidWikidata "Q2942282" ;
+    pa:tieneEstilo pa:Neoclasico ;
+    pa:ubicadoEn pa:CentroHistoricoArequipa .
+
+pa:BienEnPatrimonioMundial a owl:Class ;
+    rdfs:label "Bien en Patrimonio Mundial"@es ;
+    rdfs:comment "Clase definida: bien cubierto por una declaratoria de Patrimonio Mundial, directa o por su ubicación."@es ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( pa:BienPatrimonial [ a owl:Restriction ;
+                        owl:onProperty pa:cubiertoPorDeclaratoria ;
+                        owl:someValuesFrom pa:DeclaratoriaPatrimonioMundial ] ) ] ;
+    skos:closeMatch aat:300263063 .
+
+pa:CanteraCortadores a owl:NamedIndividual,
+        pa:SitioDeInteres ;
+    rdfs:label "Cantera de Cortadores"@es ;
+    pa:documentadoEn pa:F_PeruTravel_Sillar ;
+    pa:ubicadoEn pa:DistritoCerroColorado .
+
+pa:CarlosAbanchini a owl:NamedIndividual,
+        pa:Persona ;
+    rdfs:label "Carlos Abanchini"@es ;
+    pa:documentadoEn pa:F_MINCETUR_587 .
+
+pa:CasaTristanDelPozo a owl:NamedIndividual,
+        pa:Casona ;
+    rdfs:label "Casa Tristán del Pozo"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q5754552> ;
+    skos:exactMatch wd:Q5754552 ;
+    pa:anioReferencia 1738 ;
+    pa:documentadoEn pa:F_MINCETUR_2744 ;
+    pa:latitud -16.398109 ;
+    pa:longitud -71.535928 ;
+    pa:perteneceAPeriodo pa:PeriodoEsplendorBarroco ;
+    pa:qidWikidata "Q5754552" ;
+    pa:tieneEstilo pa:BarrocoArequipeno ;
+    pa:ubicadoEn pa:CentroHistoricoArequipa,
+        pa:DistritoArequipa .
+
+pa:ConjuntoSanFrancisco a owl:NamedIndividual,
+        pa:EdificioReligioso ;
+    rdfs:label "Iglesia y convento de San Francisco"@es ;
+    rdfs:comment "ICOMOS cita como barroco mestizo al templo de la Tercera Orden, un edificio aparte en la misma plaza; por eso no se afirma un estilo para la iglesia y el convento."@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q26823266> ;
+    skos:exactMatch wd:Q26823266 ;
+    pa:anioReferencia 1552 ;
+    pa:documentadoEn pa:F_ICOMOS_1016,
+        pa:F_Wikidata ;
+    pa:latitud -16.3951507 ;
+    pa:longitud -71.5346227 ;
+    pa:notaFecha "ICOMOS: el convento se fundó en 1552 y se construyó años después; la plaza, la iglesia, el convento y los claustros de la Tercera Orden se fechan en el siglo XVIII." ;
+    pa:perteneceAPeriodo pa:PeriodoFundacion ;
+    pa:qidWikidata "Q26823266" ;
+    pa:ubicadoEn pa:CentroHistoricoArequipa .
+
+pa:DeclSantaCatalina1944 a owl:NamedIndividual,
+        pa:DeclaratoriaPatrimonioNacion ;
+    rdfs:label "Declaración de Santa Catalina (1944)"@es ;
+    pa:anioDeclaratoria 1944 ;
+    pa:documentadoEn pa:F_SantaCatalina ;
+    pa:emitidaPor pa:EstadoPeruano .
+
+pa:DeclUNESCO2000 a owl:NamedIndividual,
+        pa:DeclaratoriaPatrimonioMundial ;
+    rdfs:label "Inscripción UNESCO 2000"@es ;
+    pa:anioDeclaratoria 2000 ;
+    pa:criteriosUNESCO "(i), (iv)" ;
+    pa:documentadoEn pa:F_UNESCO_1016 ;
+    pa:emitidaPor pa:UNESCO ;
+    pa:normaLegal "24.a sesión del Comité del Patrimonio Mundial, 2 de diciembre de 2000" ;
+    pa:referenciaUNESCO 1016 .
+
+pa:DistritoArequipa a owl:NamedIndividual,
+        pa:Distrito ;
+    rdfs:label "Distrito de Arequipa"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q3321924> ;
+    skos:exactMatch wd:Q3321924 ;
+    pa:documentadoEn pa:F_Wikidata ;
+    pa:latitud -16.401944 ;
+    pa:longitud -71.538889 ;
+    pa:qidWikidata "Q3321924" ;
+    pa:ubicadoEn pa:ProvinciaArequipa .
+
+pa:DistritoCayma a owl:NamedIndividual,
+        pa:Distrito ;
+    rdfs:label "Distrito de Cayma"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q921931> ;
+    skos:exactMatch wd:Q921931 ;
+    pa:documentadoEn pa:F_Wikidata ;
+    pa:qidWikidata "Q921931" ;
+    pa:ubicadoEn pa:ProvinciaArequipa .
+
+pa:DistritoJacoboHunter a owl:NamedIndividual,
+        pa:Distrito ;
+    rdfs:label "Distrito de Jacobo Hunter"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q3321917> ;
+    skos:exactMatch wd:Q3321917 ;
+    pa:documentadoEn pa:F_Wikidata ;
+    pa:qidWikidata "Q3321917" ;
+    pa:ubicadoEn pa:ProvinciaArequipa .
+
+pa:DistritoSabandia a owl:NamedIndividual,
+        pa:Distrito ;
+    rdfs:label "Distrito de Sabandía"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q2702905> ;
+    skos:exactMatch wd:Q2702905 ;
+    pa:documentadoEn pa:F_Wikidata ;
+    pa:qidWikidata "Q2702905" ;
+    pa:ubicadoEn pa:ProvinciaArequipa .
+
+pa:DistritoYanahuara a owl:NamedIndividual,
+        pa:Distrito ;
+    rdfs:label "Distrito de Yanahuara"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q2547255> ;
+    skos:exactMatch wd:Q2547255 ;
+    pa:documentadoEn pa:F_Wikidata ;
+    pa:qidWikidata "Q2547255" ;
+    pa:ubicadoEn pa:ProvinciaArequipa .
+
+pa:F_BCRP_Moneda136 a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "BCRP, Revista Moneda 136"@es ;
+    pa:urlFuente "https://investigacion.bcrp.gob.pe/es/investigaciones/revista-moneda/revista-moneda-136/moneda-136-08"^^xsd:anyURI .
+
+pa:F_MINCETUR_12735 a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "MINCETUR, ficha 12735 (Yanahuara)"@es ;
+    pa:urlFuente "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12735"^^xsd:anyURI .
+
+pa:F_MINCETUR_2744 a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "MINCETUR, ficha 2744 (Casa Tristán del Pozo)"@es ;
+    pa:urlFuente "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2744"^^xsd:anyURI .
+
+pa:F_MINCETUR_2764 a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "MINCETUR, ficha 2764 (San Juan Bautista de Yanahuara)"@es ;
+    pa:urlFuente "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2764"^^xsd:anyURI .
+
+pa:F_Regal a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "Regal, Los puentes del antiguo Perú (repositorio PUCP)"@es ;
+    pa:urlFuente "https://repositorio.pucp.edu.pe/server/api/core/bitstreams/367b7507-828a-4788-99a1-485ce7f6b424/content"^^xsd:anyURI .
+
+pa:FranciscoFlores a owl:NamedIndividual,
+        pa:Persona ;
+    rdfs:label "Francisco Flores"@es ;
+    pa:documentadoEn pa:F_MINCETUR_591 .
+
+pa:IglesiaCayma a owl:NamedIndividual,
+        pa:Iglesia ;
+    rdfs:label "Iglesia San Miguel Arcángel de Cayma"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q42797040> ;
+    skos:exactMatch wd:Q42797040 ;
+    pa:afectadoPor pa:Terremoto1784 ;
+    pa:anioReferencia 1730 ;
+    pa:construidoCon pa:Sillar ;
+    pa:documentadoEn pa:F_MINCETUR_587 ;
+    pa:intervenidoPor pa:CarlosAbanchini,
+        pa:JuanDomingoZamacola ;
+    pa:latitud -16.381153 ;
+    pa:longitud -71.546068 ;
+    pa:perteneceAPeriodo pa:PeriodoEsplendorBarroco ;
+    pa:qidWikidata "Q42797040" ;
+    pa:tieneEstilo pa:BarrocoMestizo ;
+    pa:ubicadoEn pa:DistritoCayma .
+
+pa:IglesiaLaMerced a owl:NamedIndividual,
+        pa:EdificioReligioso ;
+    rdfs:label "Iglesia y convento de La Merced"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q42794840> ;
+    skos:exactMatch wd:Q42794840 ;
+    pa:anioReferencia 1548 ;
+    pa:documentadoEn pa:F_ICOMOS_1016,
+        pa:F_Wikidata ;
+    pa:latitud -16.401584 ;
+    pa:longitud -71.538806 ;
+    pa:notaFecha "ICOMOS: la orden mercedaria se fundó en 1548, la segunda de la ciudad; los terremotos dañaron sus edificios." ;
+    pa:perteneceAPeriodo pa:PeriodoFundacion ;
+    pa:qidWikidata "Q42794840" ;
+    pa:tieneEstilo pa:BarrocoMestizo ;
+    pa:ubicadoEn pa:CentroHistoricoArequipa .
+
+pa:IglesiaSanAgustin a owl:NamedIndividual,
+        pa:Iglesia ;
+    rdfs:label "Iglesia de San Agustín"@es ;
+    rdfs:comment "El elemento Q42794909 de Wikidata describe el conjunto de iglesia, claustro y convento; por eso se relaciona con skos:closeMatch y no con owl:sameAs."@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q42794909> ;
+    skos:closeMatch wd:Q42794909 ;
+    pa:afectadoPor pa:Terremoto1868 ;
+    pa:anioReferencia 1575 ;
+    pa:documentadoEn pa:F_ICOMOS_1016,
+        pa:F_Wikidata ;
+    pa:latitud -16.397983282 ;
+    pa:longitud -71.538249248 ;
+    pa:notaFecha "ICOMOS: fundación en 1575; el terremoto de 1868 destruyó la iglesia, que conserva su fachada principal." ;
+    pa:perteneceAPeriodo pa:PeriodoFundacion ;
+    pa:qidWikidata "Q42794909" ;
+    pa:ubicadoEn pa:CentroHistoricoArequipa .
+
+pa:IglesiaSantoDomingo a owl:NamedIndividual,
+        pa:EdificioReligioso ;
+    rdfs:label "Iglesia y convento de Santo Domingo"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q42795180> ;
+    skos:exactMatch wd:Q42795180 ;
+    pa:documentadoEn pa:F_ICOMOS_1016,
+        pa:F_Wikidata ;
+    pa:latitud -16.400631 ;
+    pa:longitud -71.534244 ;
+    pa:notaFecha "ICOMOS fecha capillas y conventos entre los siglos XVI y XVIII. Su portada lateral aparece como de inicios del siglo XVII en un pasaje y de fines del siglo XVII en otro; se conserva el conflicto." ;
+    pa:perteneceAPeriodo pa:PeriodoEsplendorBarroco ;
+    pa:qidWikidata "Q42795180" ;
+    pa:tieneEstilo pa:BarrocoMestizo ;
+    pa:ubicadoEn pa:CentroHistoricoArequipa .
+
+pa:IglesiaYanahuara a owl:NamedIndividual,
+        pa:Iglesia ;
+    rdfs:label "Iglesia San Juan Bautista de Yanahuara"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q42798678> ;
+    skos:closeMatch wd:Q42798678 ;
+    pa:anioReferencia 1750 ;
+    pa:construidoCon pa:Sillar ;
+    pa:documentadoEn pa:F_MINCETUR_12735,
+        pa:F_MINCETUR_2764 ;
+    pa:latitud -16.387882 ;
+    pa:longitud -71.542 ;
+    pa:notaFecha "Una ficha MINCETUR indica 1750 y otra la sitúa en el siglo XVII." ;
+    pa:perteneceAPeriodo pa:PeriodoEsplendorBarroco ;
+    pa:qidWikidata "Q42798678" ;
+    pa:tieneEstilo pa:Barroco ;
+    pa:ubicadoEn pa:DistritoYanahuara .
+
+pa:Incendio a owl:Class ;
+    rdfs:label "Incendio"@es ;
+    rdfs:comment "Incendio que afectó a un bien."@es ;
+    rdfs:subClassOf pa:EventoHistorico ;
+    owl:disjointWith pa:Sismo .
+
+pa:Incendio1844 a owl:NamedIndividual,
+        pa:Incendio ;
+    rdfs:label "Incendio de la Catedral de 1844"@es ;
+    pa:anioEvento 1844 ;
+    pa:documentadoEn pa:F_ICOMOS_1016,
+        pa:F_MINCETUR_973 .
+
+pa:JuanCrisostomoGoyeneche a owl:NamedIndividual,
+        pa:Persona ;
+    rdfs:label "Juan Crisóstomo de Goyeneche"@es ;
+    pa:documentadoEn pa:F_MINCETUR_596 .
+
+pa:JuanDomingoZamacola a owl:NamedIndividual,
+        pa:Persona ;
+    rdfs:label "Juan Domingo Zamácola"@es ;
+    pa:documentadoEn pa:F_MINCETUR_587 .
+
+pa:Ladrillo a owl:NamedIndividual,
+        pa:Material ;
+    rdfs:label "Ladrillo"@es ;
+    owl:differentFrom pa:Sillar ;
+    pa:documentadoEn pa:F_MINCETUR_973 .
+
+pa:LucasPoblete a owl:NamedIndividual,
+        pa:Persona ;
+    rdfs:label "Lucas Poblete"@es ;
+    pa:documentadoEn pa:F_ICOMOS_1016 .
+
+pa:MansionDelFundador a owl:NamedIndividual,
+        pa:Casona ;
+    rdfs:label "Mansión del Fundador"@es ;
+    pa:construidoCon pa:Sillar ;
+    pa:documentadoEn pa:F_MINCETUR_596 ;
+    pa:intervenidoPor pa:JuanCrisostomoGoyeneche ;
+    pa:notaFecha "Vendida a los jesuitas en 1585 y adquirida en 1785 por Juan Crisóstomo de Goyeneche, quien la reconstruyó." ;
+    pa:ubicadoEn pa:DistritoJacoboHunter .
+
+pa:MariaDeGuzman a owl:NamedIndividual,
+        pa:Persona ;
+    rdfs:label "María de Guzmán"@es ;
+    pa:documentadoEn pa:F_SantaCatalina .
+
+pa:MolinoSabandia a owl:NamedIndividual,
+        pa:Molino ;
+    rdfs:label "Molino de Sabandía"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q42798391> ;
+    skos:exactMatch wd:Q42798391 ;
+    pa:anioReferencia 1621 ;
+    pa:documentadoEn pa:F_MINCETUR_591 ;
+    pa:intervenidoPor pa:FranciscoFlores ;
+    pa:latitud -16.45659 ;
+    pa:longitud -71.49956 ;
+    pa:perteneceAPeriodo pa:PeriodoEsplendorBarroco ;
+    pa:qidWikidata "Q42798391" ;
+    pa:tieneDeclaratoria pa:DeclRS2900 ;
+    pa:tieneEstilo pa:RuralMestizoArequipeno ;
+    pa:ubicadoEn pa:DistritoSabandia .
+
+pa:MonasterioSantaCatalina a owl:NamedIndividual,
+        pa:Monasterio ;
+    rdfs:label "Monasterio de Santa Catalina"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q1538957> ;
+    skos:exactMatch wd:Q1538957 ;
+    pa:anioReferencia 1579 ;
+    pa:documentadoEn pa:F_ICOMOS_1016,
+        pa:F_SantaCatalina ;
+    pa:intervenidoPor pa:MariaDeGuzman ;
+    pa:latitud -16.395 ;
+    pa:longitud -71.536667 ;
+    pa:perteneceAPeriodo pa:PeriodoFundacion ;
+    pa:qidWikidata "Q1538957" ;
+    pa:tieneDeclaratoria pa:DeclSantaCatalina1944 ;
+    pa:ubicadoEn pa:CentroHistoricoArequipa .
+
+pa:MonasterioSantaTeresa a owl:NamedIndividual,
+        pa:Monasterio ;
+    rdfs:label "Monasterio de San José y Santa Teresa"@es ;
+    rdfs:comment "Wikidata tiene dos elementos para este bien: Q111688086 (monasterio) y Q42795138 (registro de Patrimonio Cultural de la Nación de la iglesia y el monasterio). Se usa el primero como identificador y el segundo queda como skos:closeMatch."@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q111688086> ;
+    skos:closeMatch wd:Q42795138 ;
+    skos:exactMatch wd:Q111688086 ;
+    pa:documentadoEn pa:F_ICOMOS_1016,
+        pa:F_Wikidata ;
+    pa:latitud -16.3963 ;
+    pa:longitud -71.5312 ;
+    pa:notaFecha "ICOMOS lo cita como arquitectura del siglo XVIII restaurada después de 1958; año exacto sin verificar." ;
+    pa:perteneceAPeriodo pa:PeriodoEsplendorBarroco ;
+    pa:qidWikidata "Q111688086" ;
+    pa:tieneEstilo pa:BarrocoMestizo ;
+    pa:ubicadoEn pa:CentroHistoricoArequipa .
+
+pa:MunicipalidadCerroColorado a owl:NamedIndividual,
+        pa:Institucion ;
+    rdfs:label "Municipalidad de Cerro Colorado"@es .
+
+pa:PROMPERU a owl:NamedIndividual,
+        pa:Institucion ;
+    rdfs:label "PROMPERÚ"@es .
+
+pa:ParadaCampina1 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 1 - Campiña"@es ;
+    pa:ordenParada "1"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaCampinaHistorica ;
+    pa:visitaA pa:MansionDelFundador .
+
+pa:ParadaCampina2 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 2 - Campiña"@es ;
+    pa:ordenParada "2"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaCampinaHistorica ;
+    pa:visitaA pa:MolinoSabandia .
+
+pa:ParadaCentro1 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 1 - Centro"@es ;
+    pa:ordenParada "1"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaCentroMonumental ;
+    pa:visitaA pa:BasilicaCatedral .
+
+pa:ParadaCentro2 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 2 - Centro"@es ;
+    pa:ordenParada "2"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaCentroMonumental ;
+    pa:visitaA pa:IglesiaCompania .
+
+pa:ParadaCentro3 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 3 - Centro"@es ;
+    pa:ordenParada "3"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaCentroMonumental ;
+    pa:visitaA pa:CasaTristanDelPozo .
+
+pa:ParadaCentro4 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 4 - Centro"@es ;
+    pa:ordenParada "4"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaCentroMonumental ;
+    pa:visitaA pa:MonasterioSantaCatalina .
+
+pa:ParadaCentro5 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 5 - Centro"@es ;
+    pa:ordenParada "5"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaCentroMonumental ;
+    pa:visitaA pa:PuenteBolognesi .
+
+pa:ParadaConventos1 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 1 - Conventos"@es ;
+    pa:ordenParada "1"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaConventos ;
+    pa:visitaA pa:MonasterioSantaTeresa .
+
+pa:ParadaConventos2 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 2 - Conventos"@es ;
+    pa:ordenParada "2"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaConventos ;
+    pa:visitaA pa:ConjuntoSanFrancisco .
+
+pa:ParadaConventos3 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 3 - Conventos"@es ;
+    pa:ordenParada "3"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaConventos ;
+    pa:visitaA pa:IglesiaSanAgustin .
+
+pa:ParadaConventos4 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 4 - Conventos"@es ;
+    pa:ordenParada "4"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaConventos ;
+    pa:visitaA pa:IglesiaLaMerced .
+
+pa:ParadaConventos5 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 5 - Conventos"@es ;
+    pa:ordenParada "5"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaConventos ;
+    pa:visitaA pa:IglesiaSantoDomingo .
+
+pa:ParadaSillar1 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 1 - Sillar"@es ;
+    pa:ordenParada "1"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaDelSillar ;
+    pa:visitaA pa:CanteraAnashuayco .
+
+pa:ParadaSillar2 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 2 - Sillar"@es ;
+    pa:ordenParada "2"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaDelSillar ;
+    pa:visitaA pa:CanteraCortadores .
+
+pa:ParadaSillar3 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 3 - Sillar"@es ;
+    pa:ordenParada "3"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaDelSillar ;
+    pa:visitaA pa:QuebradaCulebrillas .
+
+pa:ParadaTemplos1 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 1 - Templos"@es ;
+    pa:ordenParada "1"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaTemplosBarrocos ;
+    pa:visitaA pa:IglesiaCompania .
+
+pa:ParadaTemplos2 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 2 - Templos"@es ;
+    pa:ordenParada "2"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaTemplosBarrocos ;
+    pa:visitaA pa:IglesiaYanahuara .
+
+pa:ParadaTemplos3 a owl:NamedIndividual,
+        pa:ParadaRuta ;
+    rdfs:label "Parada 3 - Templos"@es ;
+    pa:ordenParada "3"^^xsd:positiveInteger ;
+    pa:paradaDe pa:RutaTemplosBarrocos ;
+    pa:visitaA pa:IglesiaCayma .
+
+pa:PeriodoRococoNeoclasico a owl:NamedIndividual,
+        pa:PeriodoHistorico ;
+    rdfs:label "Rococó y neoclasicismo (1784-1868)"@es ;
+    pa:anioFin 1868 ;
+    pa:anioInicio 1784 ;
+    pa:documentadoEn pa:F_UNESCO_1016 .
+
+pa:PuenteBolognesi a owl:NamedIndividual,
+        pa:Puente ;
+    rdfs:label "Puente Bolognesi (antiguo Puente Real)"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q29007073> ;
+    skos:exactMatch wd:Q29007073 ;
+    pa:construidoCon pa:Sillar ;
+    pa:documentadoEn pa:F_ICOMOS_1016,
+        pa:F_Mision2014,
+        pa:F_Regal ;
+    pa:latitud -16.397621 ;
+    pa:longitud -71.541848 ;
+    pa:notaFecha "Fecha en conflicto: 1557-1608 (Regal), siglo XVIII (ICOMOS) y siglos XVI-XVII (MINCETUR)." ;
+    pa:qidWikidata "Q29007073" ;
+    pa:tieneDeclaratoria pa:DeclRS2900 ;
+    pa:ubicadoEn pa:CentroHistoricoArequipa .
+
+pa:QuebradaCulebrillas a owl:NamedIndividual,
+        pa:SitioDeInteres ;
+    rdfs:label "Quebrada de Culebrillas"@es ;
+    rdfs:comment "Parada de la Ruta del Sillar. El elemento Q140522534 de Wikidata describe el yacimiento arqueológico de la quebrada, por lo que solo se relaciona con este individuo (skos:relatedMatch)."@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q140522534> ;
+    skos:relatedMatch wd:Q140522534 ;
+    pa:documentadoEn pa:F_PeruTravel_Sillar ;
+    pa:ubicadoEn pa:DistritoCerroColorado .
+
+pa:RutaPromocionada a owl:Class ;
+    rdfs:label "Ruta promocionada"@es ;
+    rdfs:comment "Ruta difundida por una entidad pública. No implica declaratoria patrimonial."@es ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty pa:promovidaPor ;
+            owl:someValuesFrom pa:Institucion ],
+        pa:RutaHistorica ;
+    owl:disjointWith pa:RutaPropuestaProyecto .
+
+pa:SimonBarrientos a owl:NamedIndividual,
+        pa:Persona ;
+    rdfs:label "Simón Barrientos"@es ;
+    pa:documentadoEn pa:F_MINCETUR_975 .
+
+pa:Terremoto1784 a owl:NamedIndividual,
+        pa:Sismo ;
+    rdfs:label "Terremoto del 13 de mayo de 1784"@es ;
+    pa:anioEvento 1784 ;
+    pa:documentadoEn pa:F_MINCETUR_587 .
+
+pa:UNESCO a owl:NamedIndividual,
+        pa:Institucion ;
+    rdfs:label "UNESCO"@es .
+
+pa:afectadoPor a owl:ObjectProperty ;
+    rdfs:label "afectado por"@es ;
+    rdfs:comment "Evento que dañó o transformó el bien."@es ;
+    rdfs:domain pa:BienPatrimonial ;
+    rdfs:range pa:EventoHistorico ;
+    owl:inverseOf pa:afecto .
+
+pa:afecto a owl:ObjectProperty ;
+    rdfs:label "afectó a"@es ;
+    rdfs:comment "Inversa de afectadoPor."@es ;
+    rdfs:domain pa:EventoHistorico ;
+    rdfs:range pa:BienPatrimonial .
+
+pa:construidoCon a owl:ObjectProperty ;
+    rdfs:label "construido con"@es ;
+    rdfs:comment "Material constructivo documentado."@es ;
+    rdfs:domain pa:InmuebleHistorico ;
+    rdfs:range pa:Material .
+
+pa:emitidaPor a owl:ObjectProperty ;
+    rdfs:label "emitida por"@es ;
+    rdfs:comment "Entidad que emite la declaratoria."@es ;
+    rdfs:domain pa:DeclaratoriaPatrimonial ;
+    rdfs:range pa:Institucion .
+
+pa:incluyeBien a owl:ObjectProperty ;
+    rdfs:label "incluye"@es ;
+    rdfs:comment "Inferida por la cadena tieneParada ∘ visitaA (ruta → parada → bien o lugar)."@es ;
+    rdfs:domain pa:RutaHistorica ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( pa:BienPatrimonial pa:Lugar ) ] ;
+    owl:propertyChainAxiom ( pa:tieneParada pa:visitaA ) .
+
+pa:intervinoEn a owl:ObjectProperty ;
+    rdfs:label "intervino en"@es ;
+    rdfs:comment "Inversa de intervenidoPor."@es ;
+    rdfs:domain pa:Persona ;
+    rdfs:range pa:BienPatrimonial .
+
+pa:ordenParada a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "orden de parada"@es ;
+    rdfs:comment "Posición dentro de la ruta."@es ;
+    rdfs:domain pa:ParadaRuta ;
+    rdfs:range xsd:positiveInteger .
+
+pa:paradaDe a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "parada de"@es ;
+    rdfs:comment "Inversa de tieneParada."@es ;
+    rdfs:domain pa:ParadaRuta ;
+    rdfs:range pa:RutaHistorica ;
+    owl:inverseOf pa:tieneParada .
+
+pa:promovidaPor a owl:ObjectProperty ;
+    rdfs:label "promovida por"@es ;
+    rdfs:comment "Entidad que difunde la ruta."@es ;
+    rdfs:domain pa:RutaHistorica ;
+    rdfs:range pa:Institucion .
+
+pa:tieneDeclaratoria a owl:ObjectProperty ;
+    rdfs:label "tiene declaratoria"@es ;
+    rdfs:comment "Declaratoria que recae directamente sobre el recurso."@es ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( pa:BienPatrimonial pa:Lugar ) ] ;
+    rdfs:range pa:DeclaratoriaPatrimonial ;
+    rdfs:subPropertyOf pa:cubiertoPorDeclaratoria .
+
+pa:tieneEstilo a owl:ObjectProperty ;
+    rdfs:label "tiene estilo"@es ;
+    rdfs:comment "Estilo atribuido por una fuente."@es ;
+    rdfs:domain pa:BienPatrimonial ;
+    rdfs:range pa:EstiloArquitectonico .
+
+pa:CanteraAnashuayco a owl:NamedIndividual,
+        pa:SitioDeInteres ;
+    rdfs:label "Canteras de Añashuayco"@es ;
+    pa:documentadoEn pa:F_INGEMMET_Sillar,
+        pa:F_PeruTravel_Sillar ;
+    pa:ubicadoEn pa:DistritoCerroColorado .
+
+pa:Ciudad a owl:Class ;
+    rdfs:label "Ciudad"@es ;
+    rdfs:comment "Asentamiento urbano."@es ;
+    rdfs:subClassOf pa:Lugar .
+
+pa:CiudadArequipa a owl:NamedIndividual,
+        pa:Ciudad ;
+    rdfs:label "Ciudad de Arequipa"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q159273> ;
+    skos:exactMatch wd:Q159273 ;
+    pa:documentadoEn pa:F_Wikidata ;
+    pa:qidWikidata "Q159273" ;
+    pa:ubicadoEn pa:ProvinciaArequipa .
+
+pa:EstadoPeruano a owl:NamedIndividual,
+        pa:Institucion ;
+    rdfs:label "Estado peruano"@es .
+
+pa:F_MINCETUR_596 a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "MINCETUR, ficha 596 (Mansión del Fundador)"@es ;
+    pa:urlFuente "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=596"^^xsd:anyURI .
+
+pa:F_MINCETUR_975 a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "MINCETUR, ficha 975 (La Compañía)"@es ;
+    pa:urlFuente "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=975"^^xsd:anyURI .
+
+pa:IglesiaCompania a owl:NamedIndividual,
+        pa:Iglesia ;
+    rdfs:label "Iglesia de la Compañía"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q5912363> ;
+    skos:exactMatch wd:Q5912363 ;
+    pa:anioReferencia 1698 ;
+    pa:construidoCon pa:Sillar ;
+    pa:documentadoEn pa:F_ICOMOS_1016,
+        pa:F_MINCETUR_975,
+        pa:F_Mision2014 ;
+    pa:intervenidoPor pa:SimonBarrientos ;
+    pa:latitud -16.4 ;
+    pa:longitud -71.536667 ;
+    pa:notaFecha "Obra mayor iniciada en 1621 y terminada hacia 1698 según ICOMOS; otras fuentes dan fechas distintas por etapa." ;
+    pa:perteneceAPeriodo pa:PeriodoEsplendorBarroco ;
+    pa:qidWikidata "Q5912363" ;
+    pa:tieneDeclaratoria pa:DeclRS2900 ;
+    pa:tieneEstilo pa:BarrocoMestizo ;
+    pa:ubicadoEn pa:CentroHistoricoArequipa .
+
+pa:Molino a owl:Class ;
+    rdfs:label "Molino"@es ;
+    rdfs:comment "Infraestructura productiva histórica."@es ;
+    rdfs:subClassOf pa:InmuebleHistorico .
+
+pa:Monasterio a owl:Class ;
+    rdfs:label "Monasterio"@es ;
+    rdfs:comment "Conjunto religioso conventual o monástico."@es ;
+    rdfs:subClassOf pa:EdificioReligioso ;
+    skos:closeMatch aat:300000641 .
+
+pa:Neoclasico a owl:NamedIndividual,
+        pa:EstiloArquitectonico ;
+    rdfs:label "Neoclásico"@es .
+
+pa:Provincia a owl:Class ;
+    rdfs:label "Provincia"@es ;
+    rdfs:comment "Unidad administrativa provincial."@es ;
+    rdfs:subClassOf pa:Lugar .
+
+pa:RuralMestizoArequipeno a owl:NamedIndividual,
+        pa:EstiloArquitectonico ;
+    rdfs:label "Arquitectura rural mestiza arequipeña"@es .
+
+pa:RutaCampinaHistorica a owl:NamedIndividual,
+        pa:RutaPropuestaProyecto ;
+    rdfs:label "Ruta de la Campiña Histórica"@es ;
+    rdfs:comment "Itinerario temático propuesto por el proyecto."@es ;
+    pa:tieneParada pa:ParadaCampina1,
+        pa:ParadaCampina2 .
+
+pa:Terremoto1868 a owl:NamedIndividual,
+        pa:Sismo ;
+    rdfs:label "Terremoto de 1868"@es ;
+    pa:anioEvento 1868 ;
+    pa:documentadoEn pa:F_ICOMOS_1016,
+        pa:F_MINCETUR_973 .
+
+pa:ZonaPatrimonial a owl:Class ;
+    rdfs:label "Zona patrimonial"@es ;
+    rdfs:comment "Área urbana con protección patrimonial."@es ;
+    rdfs:subClassOf pa:Lugar ;
+    skos:closeMatch aat:300387523 .
+
+pa:cubiertoPorDeclaratoria a owl:ObjectProperty ;
+    rdfs:label "cubierto por declaratoria"@es ;
+    rdfs:comment "Declaratoria directa o heredada de la zona que contiene al bien."@es ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( pa:BienPatrimonial pa:Lugar ) ] ;
+    rdfs:range pa:DeclaratoriaPatrimonial ;
+    owl:propertyChainAxiom ( pa:ubicadoEn pa:tieneDeclaratoria ) .
+
+pa:visitaA a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "visita a"@es ;
+    rdfs:comment "Bien o lugar visitado en la parada."@es ;
+    rdfs:domain pa:ParadaRuta ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( pa:BienPatrimonial pa:Lugar ) ] .
+
+pa:Agente a owl:Class ;
+    rdfs:label "Agente"@es ;
+    rdfs:comment "Persona o institución capaz de actuar intencionalmente; su relación con el patrimonio se expresa con propiedades como intervenidoPor o emitidaPor."@es ;
+    skos:closeMatch crm:E39_Actor .
+
+pa:Barroco a owl:NamedIndividual,
+        pa:EstiloArquitectonico ;
+    rdfs:label "Barroco"@es ;
+    skos:closeMatch aat:300021147 .
+
+pa:BarrocoArequipeno a owl:NamedIndividual,
+        pa:EstiloArquitectonico ;
+    rdfs:label "Barroco arequipeño"@es .
+
+pa:DeclRS2900 a owl:NamedIndividual,
+        pa:DeclaratoriaPatrimonioNacion ;
+    rdfs:label "R.S. 2900-72-ED"@es ;
+    pa:anioDeclaratoria 1972 ;
+    pa:documentadoEn pa:F_MINCETUR_591,
+        pa:F_Mision2014 ;
+    pa:emitidaPor pa:EstadoPeruano ;
+    pa:normaLegal "Resolución Suprema 2900-72-ED, 28 de diciembre de 1972" .
+
+pa:DeclaratoriaPatrimonioNacion a owl:Class ;
+    rdfs:label "Declaratoria de Patrimonio de la Nación"@es ;
+    rdfs:comment "Reconocimiento nacional del bien."@es ;
+    rdfs:subClassOf pa:DeclaratoriaPatrimonial .
+
+pa:DistritoCerroColorado a owl:NamedIndividual,
+        pa:Distrito ;
+    rdfs:label "Distrito de Cerro Colorado"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q585657> ;
+    skos:exactMatch wd:Q585657 ;
+    pa:documentadoEn pa:F_Wikidata ;
+    pa:qidWikidata "Q585657" ;
+    pa:ubicadoEn pa:ProvinciaArequipa .
+
+pa:F_INGEMMET_Sillar a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "INGEMMET, Ruta del Sillar"@es ;
+    pa:urlFuente "https://repositorio.ingemmet.gob.pe/bitstream/20.500.12544/4550/1/Manrique-Ruta_Sillar_Arequipa.pdf"^^xsd:anyURI .
+
+pa:F_MINCETUR_591 a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "MINCETUR, ficha 591 (Molino de Sabandía)"@es ;
+    pa:urlFuente "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=591"^^xsd:anyURI .
+
+pa:F_Mision2014 a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "Misión WHC-ICOMOS 2014"@es ;
+    pa:urlFuente "https://whc.unesco.org/document/135228"^^xsd:anyURI .
+
+pa:F_SantaCatalina a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "Monasterio de Santa Catalina, Historia"@es ;
+    pa:urlFuente "https://santacatalina.org.pe/historia/fundacion/"^^xsd:anyURI .
+
+pa:Puente a owl:Class ;
+    rdfs:label "Puente"@es ;
+    rdfs:comment "Puente histórico."@es ;
+    rdfs:subClassOf pa:InmuebleHistorico .
+
+pa:RutaDelSillar a owl:NamedIndividual,
+        pa:RutaPromocionada ;
+    rdfs:label "Ruta del Sillar"@es ;
+    rdfs:comment "Promocionada por entidades públicas; no se halló norma que la declare ruta oficial. El orden de paradas es propuesto por el proyecto."@es ;
+    pa:documentadoEn pa:F_INGEMMET_Sillar,
+        pa:F_PeruTravel_Sillar ;
+    pa:longitudKm 2.0 ;
+    pa:promovidaPor pa:MunicipalidadCerroColorado,
+        pa:PROMPERU ;
+    pa:tieneParada pa:ParadaSillar1,
+        pa:ParadaSillar2,
+        pa:ParadaSillar3 .
+
+pa:RutaTemplosBarrocos a owl:NamedIndividual,
+        pa:RutaPropuestaProyecto ;
+    rdfs:label "Ruta de los Templos Barrocos"@es ;
+    rdfs:comment "Itinerario temático propuesto por el proyecto."@es ;
+    pa:tieneParada pa:ParadaTemplos1,
+        pa:ParadaTemplos2,
+        pa:ParadaTemplos3 .
+
+pa:tieneParada a owl:ObjectProperty ;
+    rdfs:label "tiene parada"@es ;
+    rdfs:comment "Vincula una ruta con sus paradas."@es ;
+    rdfs:domain pa:RutaHistorica ;
+    rdfs:range pa:ParadaRuta .
+
+pa:ubicadoEn a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "ubicado en"@es ;
+    rdfs:comment "Inclusión espacial transitiva."@es ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( pa:BienPatrimonial pa:Lugar ) ] ;
+    rdfs:range pa:Lugar .
+
+pa:DeclaratoriaPatrimonioMundial a owl:Class ;
+    rdfs:label "Declaratoria de Patrimonio Mundial"@es ;
+    rdfs:comment "Inscripción en la Lista del Patrimonio Mundial."@es ;
+    rdfs:subClassOf pa:DeclaratoriaPatrimonial ;
+    owl:disjointWith pa:DeclaratoriaPatrimonioNacion .
+
+pa:F_MINCETUR_587 a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "MINCETUR, ficha 587 (San Miguel Arcángel de Cayma)"@es ;
+    pa:urlFuente "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=587"^^xsd:anyURI .
+
+pa:F_MINCETUR_973 a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "MINCETUR, ficha 973 (Catedral)"@es ;
+    pa:urlFuente "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=973"^^xsd:anyURI .
+
+pa:F_PeruTravel_Sillar a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "PROMPERÚ, Ruta del Sillar en peru.travel"@es ;
+    pa:urlFuente "https://www.peru.travel/en/masperu/all-you-need-to-know-about-the-sillar-route-in-arequipa"^^xsd:anyURI .
+
+pa:PeriodoFundacion a owl:NamedIndividual,
+        pa:PeriodoHistorico ;
+    rdfs:label "Fundación (1540-1582)"@es ;
+    pa:anioFin 1582 ;
+    pa:anioInicio 1540 ;
+    pa:documentadoEn pa:F_UNESCO_1016 .
+
+pa:SitioDeInteres a owl:Class ;
+    rdfs:label "Sitio de interés"@es ;
+    rdfs:comment "Sitio natural, de extracción o arqueológico visitable."@es ;
+    rdfs:subClassOf pa:Lugar .
+
+pa:Casona a owl:Class ;
+    rdfs:label "Casona"@es ;
+    rdfs:comment "Vivienda señorial histórica de Arequipa."@es ;
+    rdfs:subClassOf pa:InmuebleHistorico ;
+    skos:closeMatch aat:300005433 .
+
+pa:Iglesia a owl:Class ;
+    rdfs:label "Iglesia"@es ;
+    rdfs:comment "Templo, incluidas catedrales y parroquias."@es ;
+    rdfs:subClassOf pa:EdificioReligioso ;
+    skos:closeMatch aat:300007466,
+        schema:Church .
+
+pa:Material a owl:Class ;
+    rdfs:label "Material"@es ;
+    rdfs:comment "Material constructivo."@es ;
+    skos:closeMatch crm:E57_Material .
+
+pa:RutaCentroMonumental a owl:NamedIndividual,
+        pa:RutaPropuestaProyecto ;
+    rdfs:label "Ruta del Centro Monumental"@es ;
+    rdfs:comment "Itinerario temático propuesto por el proyecto."@es ;
+    pa:tieneParada pa:ParadaCentro1,
+        pa:ParadaCentro2,
+        pa:ParadaCentro3,
+        pa:ParadaCentro4,
+        pa:ParadaCentro5 .
+
+pa:RutaConventos a owl:NamedIndividual,
+        pa:RutaPropuestaProyecto ;
+    rdfs:label "Ruta de Conventos y Templos del Centro"@es ;
+    rdfs:comment "Itinerario temático propuesto por el proyecto."@es ;
+    pa:tieneParada pa:ParadaConventos1,
+        pa:ParadaConventos2,
+        pa:ParadaConventos3,
+        pa:ParadaConventos4,
+        pa:ParadaConventos5 .
+
+pa:RutaPropuestaProyecto a owl:Class ;
+    rdfs:label "Ruta propuesta por el proyecto"@es ;
+    rdfs:comment "Itinerario temático diseñado por este proyecto."@es ;
+    rdfs:subClassOf pa:RutaHistorica .
+
+pa:Sismo a owl:Class ;
+    rdfs:label "Sismo"@es ;
+    rdfs:comment "Evento sísmico."@es ;
+    rdfs:subClassOf pa:EventoHistorico .
+
+pa:EdificioReligioso a owl:Class ;
+    rdfs:label "Edificio religioso"@es ;
+    rdfs:comment "Inmueble destinado al culto o a la vida religiosa."@es ;
+    rdfs:subClassOf pa:InmuebleHistorico ;
+    skos:closeMatch aat:300007391 .
+
+pa:EventoHistorico a owl:Class ;
+    rdfs:label "Evento histórico"@es ;
+    rdfs:comment "Suceso que afectó a un bien."@es ;
+    skos:closeMatch crm:E5_Event,
+        schema:Event .
+
+pa:InmuebleHistorico a owl:Class ;
+    rdfs:label "Inmueble histórico"@es ;
+    rdfs:comment "Construcción histórica fija en el territorio."@es ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty pa:ubicadoEn ;
+            owl:someValuesFrom pa:Lugar ],
+        pa:BienPatrimonial ;
+    skos:closeMatch crm:E24_Physical_Human-Made_Thing,
+        schema:LandmarksOrHistoricalBuildings .
+
+pa:BarrocoMestizo a owl:NamedIndividual,
+        pa:EstiloArquitectonico ;
+    rdfs:label "Barroco mestizo"@es .
+
+pa:Distrito a owl:Class ;
+    rdfs:label "Distrito"@es ;
+    rdfs:comment "Unidad administrativa distrital."@es ;
+    rdfs:subClassOf pa:Lugar .
+
+pa:EstiloArquitectonico a owl:Class ;
+    rdfs:label "Estilo arquitectónico"@es ;
+    rdfs:comment "Categoría estilística de una obra."@es .
+
+pa:F_UNESCO_1016 a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "UNESCO, ficha 1016 del Patrimonio Mundial"@es ;
+    pa:urlFuente "https://whc.unesco.org/en/list/1016/"^^xsd:anyURI .
+
+pa:PeriodoEsplendorBarroco a owl:NamedIndividual,
+        pa:PeriodoHistorico ;
+    rdfs:label "Esplendor barroco (1582-1784)"@es ;
+    pa:anioFin 1784 ;
+    pa:anioInicio 1582 ;
+    pa:documentadoEn pa:F_UNESCO_1016 .
+
+pa:DeclaratoriaPatrimonial a owl:Class ;
+    rdfs:label "Declaratoria patrimonial"@es ;
+    rdfs:comment "Acto formal de reconocimiento de un bien o zona."@es ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty pa:emitidaPor ;
+            owl:someValuesFrom pa:Institucion ] ;
+    skos:closeMatch crm:E7_Activity .
+
+pa:ProvinciaArequipa a owl:NamedIndividual,
+        pa:Provincia ;
+    rdfs:label "Provincia de Arequipa"@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q601118> ;
+    skos:exactMatch wd:Q601118 ;
+    pa:documentadoEn pa:F_Wikidata ;
+    pa:latitud -16.398822 ;
+    pa:longitud -71.536883 ;
+    pa:qidWikidata "Q601118" .
+
+pa:PeriodoHistorico a owl:Class ;
+    rdfs:label "Periodo histórico"@es ;
+    rdfs:comment "Etapa de la arquitectura arequipeña según la síntesis de UNESCO."@es ;
+    skos:closeMatch crm:E4_Period .
+
+pa:Sillar a owl:NamedIndividual,
+        pa:Material ;
+    rdfs:label "Sillar"@es ;
+    rdfs:comment "Ignimbrita volcánica de Arequipa. No confundir con el término genérico 'sillar' (piedra labrada) de AAT y Wikidata."@es ;
+    skos:closeMatch aat:300444221 ;
+    pa:documentadoEn pa:F_ICOMOS_1016,
+        pa:F_INGEMMET_Sillar ;
+    pa:extraidoEn pa:CanteraAnashuayco .
+
+pa:Persona a owl:Class ;
+    rdfs:label "Persona"@es ;
+    rdfs:comment "Persona real, viva o del pasado. Su papel (maestro, benefactor, reconstructor) se expresa mediante relaciones como intervenidoPor, no mediante subclases."@es ;
+    rdfs:subClassOf pa:Agente ;
+    skos:closeMatch crm:E21_Person,
+        schema:Person .
+
+pa:RutaHistorica a owl:Class ;
+    rdfs:label "Ruta histórica"@es ;
+    rdfs:comment "Recorrido ordenado por bienes y lugares."@es ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+            owl:onClass pa:ParadaRuta ;
+            owl:onProperty pa:tieneParada ] ;
+    skos:closeMatch aat:300000627,
+        schema:TouristTrip .
+
+pa:Institucion a owl:Class ;
+    rdfs:label "Institución"@es ;
+    rdfs:comment "Organismo que declara, gestiona o promueve."@es ;
+    rdfs:subClassOf pa:Agente ;
+    owl:disjointWith pa:Persona .
+
+pa:CentroHistoricoArequipa a owl:NamedIndividual,
+        pa:ZonaPatrimonial ;
+    rdfs:label "Centro Histórico de Arequipa"@es ;
+    rdfs:comment "UNESCO registra 166.52 ha de propiedad; otras fuentes oficiales dan valores distintos y el conflicto sigue sin resolverse."@es ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q8343756> ;
+    skos:exactMatch wd:Q8343756 ;
+    pa:documentadoEn pa:F_ICOMOS_1016,
+        pa:F_UNESCO_1016 ;
+    pa:latitud -16.4 ;
+    pa:longitud -71.533333 ;
+    pa:qidWikidata "Q8343756" ;
+    pa:tieneDeclaratoria pa:DeclUNESCO2000 ;
+    pa:ubicadoEn pa:ProvinciaArequipa .
+
+pa:F_Wikidata a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "Wikidata (coordenadas e identificadores)"@es ;
+    pa:urlFuente "https://www.wikidata.org/"^^xsd:anyURI .
+
+pa:F_ICOMOS_1016 a owl:NamedIndividual,
+        pa:Fuente ;
+    rdfs:label "ICOMOS, evaluación del bien 1016"@es ;
+    pa:urlFuente "https://whc.unesco.org/document/151538"^^xsd:anyURI .
+
+pa:Lugar a owl:Class ;
+    rdfs:label "Lugar"@es ;
+    rdfs:comment "Extensión geográfica, natural o administrativa, distinta de los objetos físicos que se ubican en ella."@es ;
+    skos:closeMatch crm:E53_Place,
+        schema:Place .
+
+pa:BienPatrimonial a owl:Class ;
+    rdfs:label "Bien patrimonial"@es ;
+    rdfs:comment "Bien cultural material con valor histórico o arquitectónico."@es ;
+    skos:closeMatch crm:E18_Physical_Thing .
+
+pa:Fuente a owl:Class ;
+    rdfs:label "Fuente"@es ;
+    rdfs:comment "Documento o registro que respalda un dato."@es ;
+    skos:closeMatch dcterms:BibliographicResource,
+        crm:E31_Document .
+
+pa:ParadaRuta a owl:Class ;
+    rdfs:label "Parada de ruta"@es ;
+    rdfs:comment "Nodo que guarda el orden de un bien o lugar dentro de una ruta."@es ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass pa:RutaHistorica ;
+            owl:onProperty pa:paradaDe ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onDataRange xsd:positiveInteger ;
+            owl:onProperty pa:ordenParada ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass [ a owl:Class ;
+                    owl:unionOf ( pa:BienPatrimonial pa:Lugar ) ] ;
+            owl:onProperty pa:visitaA ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] ;
+    skos:closeMatch schema:ListItem .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( pa:Casona pa:EdificioReligioso pa:Molino pa:Puente ) .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( pa:Barroco pa:BarrocoArequipeno pa:BarrocoMestizo pa:Neoclasico pa:RuralMestizoArequipeno ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( pa:Ciudad pa:Distrito pa:Provincia pa:SitioDeInteres pa:ZonaPatrimonial ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( pa:Agente pa:BienPatrimonial pa:DeclaratoriaPatrimonial pa:EstiloArquitectonico pa:EventoHistorico pa:Fuente pa:Lugar pa:Material pa:ParadaRuta pa:PeriodoHistorico pa:RutaHistorica ) .
+

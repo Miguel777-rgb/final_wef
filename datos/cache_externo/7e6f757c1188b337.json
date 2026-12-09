@@ -1,0 +1,17 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786258.3083365,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q585657",
+   "etiqueta": "Distrito de Cerro Colorado",
+   "descripcion": "distrito peruano",
+   "punto": "Point(-71.560325 -16.376797222)",
+   "declaratorias": "",
+   "estilos": "",
+   "commons": "Cerro Colorado District",
+   "articulo": "https://es.wikipedia.org/wiki/Distrito_de_Cerro_Colorado"
+  }
+ ]
+}

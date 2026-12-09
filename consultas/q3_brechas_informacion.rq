@@ -1,0 +1,15 @@
+# titulo: Brechas de información
+# pregunta: ¿Qué bienes no tienen año confirmado o tienen fechas en conflicto entre fuentes?
+# tecnicas: rdfs:subClassOf*, OPTIONAL, FILTER con BOUND
+PREFIX : <https://ejemplo.org/patrimonio-arequipa#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?bien ?anio ?advertencia
+WHERE {
+  ?b a/rdfs:subClassOf* :BienPatrimonial ;
+     rdfs:label ?bien .
+  OPTIONAL { ?b :anioReferencia ?anio }
+  OPTIONAL { ?b :notaFecha ?advertencia }
+  FILTER (!BOUND(?anio) || BOUND(?advertencia))
+}
+ORDER BY ?bien

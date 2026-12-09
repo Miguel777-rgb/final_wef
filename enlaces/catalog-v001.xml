@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Catálogo para Protégé: resuelve los owl:imports con los archivos locales del repositorio. -->
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <uri id="ontologia" name="https://ejemplo.org/patrimonio-arequipa" uri="../ontologia/patrimonio_arequipa.owl"/>
+    <uri id="alineacion" name="https://ejemplo.org/patrimonio-arequipa/alineacion" uri="alineacion_esquemas.ttl"/>
+    <uri id="mincetur" name="https://ejemplo.org/mincetur/inventario-arequipa" uri="../datos/mincetur/inventario_arequipa.ttl"/>
+</catalog>

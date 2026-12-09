@@ -1,0 +1,18 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786264.4249732,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q5912363",
+   "etiqueta": "iglesia de la Compañía (Arequipa)",
+   "descripcion": "iglesia del Centro Histórico de Arequipa",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Iglesia%20de%20la%20Compa%C3%B1%C3%ADa%20%28Arequipa%29.jpg",
+   "punto": "Point(-71.536666666 -16.4)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "barroco andino",
+   "commons": "Jesuit Church, Arequipa",
+   "articulo": "https://es.wikipedia.org/wiki/Iglesia_de_la_Compa%C3%B1%C3%ADa_(Arequipa)"
+  }
+ ]
+}

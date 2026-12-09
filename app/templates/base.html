@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}Patrimonio de Arequipa{% endblock %} · Web Semántica</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+  <script src="{{ url_for('static', filename='mapa.js') }}"></script>
+</head>
+<body>
+<header>
+  <div class="barra">
+    <a class="marca" href="{{ url_for('inicio') }}">Patrimonio de Arequipa<small>Arquitectura y rutas históricas · Web Semántica</small></a>
+    <nav>
+      {% set ep = request.endpoint %}
+      <a href="{{ url_for('inicio') }}" class="{{ 'activo' if ep == 'inicio' }}">Inicio</a>
+      <a href="{{ url_for('bienes') }}" class="{{ 'activo' if ep in ('bienes', 'ficha') }}">Bienes</a>
+      <a href="{{ url_for('rutas') }}" class="{{ 'activo' if ep in ('rutas', 'ruta') }}">Rutas</a>
+      <a href="{{ url_for('consultas') }}" class="{{ 'activo' if ep in ('consultas', 'consulta', 'sparql') }}">Consultas SPARQL</a>
+      <a href="{{ url_for('integracion') }}" class="{{ 'activo' if ep == 'integracion' }}">Integración externa</a>
+      <a href="{{ url_for('ontologia') }}" class="{{ 'activo' if ep == 'ontologia' }}">Ontología</a>
+    </nav>
+  </div>
+</header>
+<main>
+{% block contenido %}
+  {% if contenido_404 %}<h1>No encontrado</h1><p>El recurso pedido no existe en el grafo. <a href="{{ url_for('inicio') }}">Volver al inicio</a>.</p>{% endif %}
+{% endblock %}
+</main>
+<footer>
+  Proyecto final de Web Semántica · Universidad La Salle (Arequipa) · Datos: ontología propia (OWL/Turtle), Inventario de Recursos Turísticos de MINCETUR, Wikidata y Wikipedia (CC BY-SA). Mapas © OpenStreetMap.
+</footer>
+</body>
+</html>

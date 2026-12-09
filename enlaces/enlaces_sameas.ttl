@@ -1,0 +1,388 @@
+# Enlaces RDF (RDF Link Generation) - Proyecto final
+# Generado por python/generar_enlaces.py. Cada owl:sameAs lleva una anotación de axioma
+# (owl:Axiom + rdfs:comment) con la evidencia que justifica la identidad.
+
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix mctr: <https://ejemplo.org/mincetur/recurso/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pa: <https://ejemplo.org/patrimonio-arequipa#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:created a owl:AnnotationProperty .
+
+<https://ejemplo.org/patrimonio-arequipa/enlaces> a owl:Ontology ;
+    rdfs:label "Enlaces owl:sameAs del proyecto de patrimonio de Arequipa"@es ;
+    dcterms:created "2026-12-08"^^xsd:date ;
+    owl:imports <https://ejemplo.org/patrimonio-arequipa/alineacion> .
+
+pa:CanteraAnashuayco owl:sameAs mctr:3941 .
+
+pa:CasaDelMoral owl:sameAs wd:Q5047944 .
+
+pa:CasaGoyeneche owl:sameAs wd:Q5590201 .
+
+pa:CiudadArequipa owl:sameAs wd:Q159273 .
+
+pa:DistritoArequipa owl:sameAs wd:Q3321924 .
+
+pa:DistritoCayma owl:sameAs wd:Q921931 .
+
+pa:DistritoCerroColorado owl:sameAs wd:Q585657 .
+
+pa:DistritoJacoboHunter owl:sameAs wd:Q3321917 .
+
+pa:DistritoSabandia owl:sameAs wd:Q2702905 .
+
+pa:DistritoYanahuara owl:sameAs wd:Q2547255 .
+
+pa:IglesiaSanAgustin owl:sameAs mctr:980 .
+
+pa:IglesiaYanahuara owl:sameAs mctr:2764 .
+
+pa:MansionDelFundador owl:sameAs mctr:596 .
+
+pa:ProvinciaArequipa owl:sameAs wd:Q601118 .
+
+pa:PuenteBolognesi owl:sameAs wd:Q29007073 .
+
+wd:Q111688086 a owl:NamedIndividual ;
+    rdfs:label "Monasterio de Santa Teresa"@es .
+
+wd:Q1538957 a owl:NamedIndividual ;
+    rdfs:label "Monasterio de Santa Catalina de Siena"@es .
+
+wd:Q159273 a owl:NamedIndividual ;
+    rdfs:label "Arequipa"@es .
+
+wd:Q16623022 a owl:NamedIndividual ;
+    rdfs:label "puente Grau"@es .
+
+wd:Q2547255 a owl:NamedIndividual ;
+    rdfs:label "Distrito de Yanahuara"@es .
+
+wd:Q26823266 a owl:NamedIndividual ;
+    rdfs:label "basílica y Convento de San Francisco de Arequipa"@es .
+
+wd:Q2702905 a owl:NamedIndividual ;
+    rdfs:label "Distrito de Sabandía"@es .
+
+wd:Q29007073 a owl:NamedIndividual ;
+    rdfs:label "puente Bolognesi"@es .
+
+wd:Q2942282 a owl:NamedIndividual ;
+    rdfs:label "Basílica Catedral de Arequipa"@es .
+
+wd:Q3321917 a owl:NamedIndividual ;
+    rdfs:label "Distrito de Jacobo Hunter"@es .
+
+wd:Q3321924 a owl:NamedIndividual ;
+    rdfs:label "Distrito de Arequipa"@es .
+
+wd:Q42794840 a owl:NamedIndividual ;
+    rdfs:label "Iglesia y convento de la Merced de Arequipa"@es .
+
+wd:Q42795180 a owl:NamedIndividual ;
+    rdfs:label "Iglesia y convento de Santo Domingo de Arequipa"@es .
+
+wd:Q42797040 a owl:NamedIndividual ;
+    rdfs:label "Iglesia parroquial de Cayma"@es .
+
+wd:Q42798391 a owl:NamedIndividual ;
+    rdfs:label "Molino de Sabandia"@es .
+
+wd:Q5047944 a owl:NamedIndividual ;
+    rdfs:label "Casa del Moral"@es .
+
+wd:Q5590201 a owl:NamedIndividual ;
+    rdfs:label "Palacio de Goyeneche (Arequipa)"@es .
+
+wd:Q5754552 a owl:NamedIndividual ;
+    rdfs:label "Casa Tristán del Pozo"@es .
+
+wd:Q585657 a owl:NamedIndividual ;
+    rdfs:label "Distrito de Cerro Colorado"@es .
+
+wd:Q5912363 a owl:NamedIndividual ;
+    rdfs:label "iglesia de la Compañía (Arequipa)"@es .
+
+wd:Q601118 a owl:NamedIndividual ;
+    rdfs:label "Arequipa"@es .
+
+wd:Q8343756 a owl:NamedIndividual ;
+    rdfs:label "Centro histórico de Arequipa"@es .
+
+wd:Q921931 a owl:NamedIndividual ;
+    rdfs:label "Distrito de Cayma"@es .
+
+pa:BasilicaCatedral owl:sameAs wd:Q2942282,
+        mctr:973 .
+
+pa:CasaTristanDelPozo owl:sameAs wd:Q5754552,
+        mctr:2744 .
+
+pa:CentroHistoricoArequipa owl:sameAs wd:Q8343756,
+        mctr:5591 .
+
+pa:ConjuntoSanFrancisco owl:sameAs wd:Q26823266,
+        mctr:976 .
+
+pa:IglesiaCayma owl:sameAs wd:Q42797040,
+        mctr:587 .
+
+pa:IglesiaCompania owl:sameAs wd:Q5912363,
+        mctr:975 .
+
+pa:IglesiaLaMerced owl:sameAs wd:Q42794840,
+        mctr:2776 .
+
+pa:IglesiaSantoDomingo owl:sameAs wd:Q42795180,
+        mctr:977 .
+
+pa:MolinoSabandia owl:sameAs wd:Q42798391,
+        mctr:591 .
+
+pa:MonasterioSantaCatalina owl:sameAs wd:Q1538957,
+        mctr:974 .
+
+pa:MonasterioSantaTeresa owl:sameAs wd:Q111688086,
+        mctr:983 .
+
+pa:PuenteGrau owl:sameAs wd:Q16623022,
+        mctr:14605 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 591 «Molino De Sabandía»: tipo compatible, nombre 1.00 y 26 m."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:MolinoSabandia ;
+    owl:annotatedTarget mctr:591 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q601118: QID curado en el Avance 1; etiqueta «Arequipa» (similitud 1.00)."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:ProvinciaArequipa ;
+    owl:annotatedTarget wd:Q601118 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 587 «Iglesia San Miguel Arcángel De Cayma»: tipo compatible, nombre 1.00 y 15 m."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:IglesiaCayma ;
+    owl:annotatedTarget mctr:587 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q5047944: QID curado en el Avance 1; etiqueta «Casa del Moral» (similitud 1.00)."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:CasaDelMoral ;
+    owl:annotatedTarget wd:Q5047944 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q42795180: QID curado en el Avance 1; etiqueta «Iglesia y convento de Santo Domingo de Arequipa» (similitud 0.75); coordenada a 11 m de la ficha 977 de MINCETUR."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:IglesiaSantoDomingo ;
+    owl:annotatedTarget wd:Q42795180 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q16623022: QID curado en el Avance 1; etiqueta «puente Grau» (similitud 1.00); coordenada a 25 m de la ficha 14605 de MINCETUR."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:PuenteGrau ;
+    owl:annotatedTarget wd:Q16623022 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 2776 «Iglesia Y Convento La Merced»: tipo compatible, nombre 1.00 y 19 m."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:IglesiaLaMerced ;
+    owl:annotatedTarget mctr:2776 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q921931: QID curado en el Avance 1; etiqueta «Distrito de Cayma» (similitud 1.00)."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:DistritoCayma ;
+    owl:annotatedTarget wd:Q921931 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q29007073: QID curado en el Avance 1; etiqueta «puente Bolognesi» (similitud 1.00)."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:PuenteBolognesi ;
+    owl:annotatedTarget wd:Q29007073 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q26823266: QID curado en el Avance 1; etiqueta «basílica y Convento de San Francisco de Arequipa» (similitud 0.75); coordenada a 9 m de la ficha 976 de MINCETUR."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:ConjuntoSanFrancisco ;
+    owl:annotatedTarget wd:Q26823266 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q159273: QID curado en el Avance 1; etiqueta «Arequipa» (similitud 0.50)."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:CiudadArequipa ;
+    owl:annotatedTarget wd:Q159273 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q2547255: QID curado en el Avance 1; etiqueta «Distrito de Yanahuara» (similitud 1.00)."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:DistritoYanahuara ;
+    owl:annotatedTarget wd:Q2547255 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q111688086: QID curado en el Avance 1; etiqueta «Monasterio de Santa Teresa» (similitud 0.50); coordenada a 9 m de la ficha 983 de MINCETUR."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:MonasterioSantaTeresa ;
+    owl:annotatedTarget wd:Q111688086 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 975 «Iglesia De La Compañia»: tipo compatible, nombre 1.00 y 32 m."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:IglesiaCompania ;
+    owl:annotatedTarget mctr:975 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q42798391: QID curado en el Avance 1; etiqueta «Molino de Sabandia» (similitud 1.00); coordenada a 26 m de la ficha 591 de MINCETUR."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:MolinoSabandia ;
+    owl:annotatedTarget wd:Q42798391 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q42794840: QID curado en el Avance 1; etiqueta «Iglesia y convento de la Merced de Arequipa» (similitud 0.67); coordenada a 19 m de la ficha 2776 de MINCETUR."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:IglesiaLaMerced ;
+    owl:annotatedTarget wd:Q42794840 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 2764 «Iglesia San Juan Bautista De Yanahuara»: tipo compatible, nombre 1.00 y 12 m."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:IglesiaYanahuara ;
+    owl:annotatedTarget mctr:2764 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q2942282: QID curado en el Avance 1; etiqueta «Basílica Catedral de Arequipa» (similitud 1.00); coordenada a 31 m de la ficha 973 de MINCETUR."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:BasilicaCatedral ;
+    owl:annotatedTarget wd:Q2942282 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 3941 «Canteras De Sillar De Añashuayco»: sin coordenadas propias; tipo, nombre (0.50) y distrito coinciden."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:CanteraAnashuayco ;
+    owl:annotatedTarget mctr:3941 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 977 «Iglesia Y Convento De Santo Domingo»: tipo compatible, nombre 1.00 y 11 m."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:IglesiaSantoDomingo ;
+    owl:annotatedTarget mctr:977 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q2702905: QID curado en el Avance 1; etiqueta «Distrito de Sabandía» (similitud 1.00)."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:DistritoSabandia ;
+    owl:annotatedTarget wd:Q2702905 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 596 «La Mansión Del Fundador»: sin coordenadas propias; tipo, nombre (1.00) y distrito coinciden."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:MansionDelFundador ;
+    owl:annotatedTarget mctr:596 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q5590201: QID curado en el Avance 1; etiqueta «Palacio de Goyeneche (Arequipa)» (similitud 0.50)."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:CasaGoyeneche ;
+    owl:annotatedTarget wd:Q5590201 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 976 «Complejo San Francisco»: tipo compatible, nombre 0.50 y 9 m."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:ConjuntoSanFrancisco ;
+    owl:annotatedTarget mctr:976 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 2744 «Casa Tristan Del Pozo»: tipo compatible, nombre 1.00 y 8 m."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:CasaTristanDelPozo ;
+    owl:annotatedTarget mctr:2744 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q42797040: QID curado en el Avance 1; coordenada a 15 m de la ficha 587 de MINCETUR."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:IglesiaCayma ;
+    owl:annotatedTarget wd:Q42797040 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 973 «Basílica Catedral De Arequipa»: tipo compatible, nombre 1.00 y 31 m."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:BasilicaCatedral ;
+    owl:annotatedTarget mctr:973 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q3321924: QID curado en el Avance 1; etiqueta «Distrito de Arequipa» (similitud 1.00)."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:DistritoArequipa ;
+    owl:annotatedTarget wd:Q3321924 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 14605 «Puente Grau»: tipo compatible, nombre 1.00 y 25 m."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:PuenteGrau ;
+    owl:annotatedTarget mctr:14605 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 974 «Monasterio De Santa Catalina»: tipo compatible, nombre 1.00 y 111 m."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:MonasterioSantaCatalina ;
+    owl:annotatedTarget mctr:974 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q5754552: QID curado en el Avance 1; etiqueta «Casa Tristán del Pozo» (similitud 1.00); coordenada a 8 m de la ficha 2744 de MINCETUR."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:CasaTristanDelPozo ;
+    owl:annotatedTarget wd:Q5754552 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 980 «Iglesia San Agustín»: tipo compatible, nombre 1.00 y 14 m."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:IglesiaSanAgustin ;
+    owl:annotatedTarget mctr:980 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q8343756: QID curado en el Avance 1; etiqueta «Centro histórico de Arequipa» (similitud 1.00); coordenada a 407 m de la ficha 5591 de MINCETUR."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:CentroHistoricoArequipa ;
+    owl:annotatedTarget wd:Q8343756 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q1538957: QID curado en el Avance 1; etiqueta «Monasterio de Santa Catalina de Siena» (similitud 0.67); coordenada a 111 m de la ficha 974 de MINCETUR."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:MonasterioSantaCatalina ;
+    owl:annotatedTarget wd:Q1538957 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q5912363: QID curado en el Avance 1; etiqueta «iglesia de la Compañía (Arequipa)» (similitud 0.50); coordenada a 32 m de la ficha 975 de MINCETUR."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:IglesiaCompania ;
+    owl:annotatedTarget wd:Q5912363 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 5591 «Centro Historico De Arequipa»: tipo compatible, nombre 1.00 y 407 m."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:CentroHistoricoArequipa ;
+    owl:annotatedTarget mctr:5591 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q585657: QID curado en el Avance 1; etiqueta «Distrito de Cerro Colorado» (similitud 1.00)."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:DistritoCerroColorado ;
+    owl:annotatedTarget wd:Q585657 .
+
+[] a owl:Axiom ;
+    rdfs:comment "MINCETUR ficha 983 «Monasterio De San José Y Santa Teresa De Carmelitas Descalzas De Arequipa»: tipo compatible, nombre 0.57 y 9 m."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:MonasterioSantaTeresa ;
+    owl:annotatedTarget mctr:983 .
+
+[] a owl:Axiom ;
+    rdfs:comment "Wikidata Q3321917: QID curado en el Avance 1; etiqueta «Distrito de Jacobo Hunter» (similitud 1.00)."@es ;
+    owl:annotatedProperty owl:sameAs ;
+    owl:annotatedSource pa:DistritoJacoboHunter ;
+    owl:annotatedTarget wd:Q3321917 .
+

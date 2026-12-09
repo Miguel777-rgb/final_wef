@@ -1,0 +1,184 @@
+# Alineación de esquemas (Schema Alignment) - Avance 2
+# Correspondencias entre la ontología del proyecto y vocabularios externos.
+# Criterio: una equivalencia exige el mismo significado y la misma extensión, y que los
+# axiomas propios (dominio, rango, funcionalidad) también valgan para el término externo.
+# Las correspondencias parciales usan rdfs:subClassOf o rdfs:subPropertyOf, y las que
+# no aplican se documentan con su justificación.
+
+@prefix pa:     <https://ejemplo.org/patrimonio-arequipa#> .
+@prefix mct:    <https://ejemplo.org/mincetur/vocab#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix foaf:   <http://xmlns.com/foaf/0.1/> .
+@prefix geo:    <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix schema: <https://schema.org/> .
+@prefix crm:    <http://www.cidoc-crm.org/cidoc-crm/> .
+
+<https://ejemplo.org/patrimonio-arequipa/alineacion> a owl:Ontology ;
+    owl:imports <https://ejemplo.org/patrimonio-arequipa> ,
+                <https://ejemplo.org/mincetur/inventario-arequipa> ;
+    rdfs:label "Alineación de esquemas de la ontología de patrimonio de Arequipa"@es ;
+    owl:versionInfo "1.0 (Examen final)" ;
+    rdfs:comment "No aplica: pa:documentadoEn y dcterms:source. dcterms:source indica el recurso del que otro se deriva; un bien no se deriva de la ficha que lo documenta."@es .
+
+skos:closeMatch a owl:AnnotationProperty .
+skos:relatedMatch a owl:AnnotationProperty .
+
+# ---------------------------------------------------------------------------
+# Términos externos usados (solo se declaran los necesarios)
+# ---------------------------------------------------------------------------
+crm:E21_Person a owl:Class ;
+    rdfs:label "E21 Person"@en ;
+    rdfs:isDefinedBy <http://www.cidoc-crm.org/cidoc-crm/> .
+crm:E53_Place a owl:Class ;
+    rdfs:label "E53 Place"@en ;
+    rdfs:isDefinedBy <http://www.cidoc-crm.org/cidoc-crm/> .
+crm:P45_consists_of a owl:ObjectProperty ; rdfs:isDefinedBy <http://www.cidoc-crm.org/cidoc-crm/> .
+foaf:Person a owl:Class ; rdfs:isDefinedBy <http://xmlns.com/foaf/0.1/> .
+geo:lat a owl:DatatypeProperty ; rdfs:isDefinedBy <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+geo:long a owl:DatatypeProperty ; rdfs:isDefinedBy <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+schema:Church a owl:Class ; rdfs:isDefinedBy <https://schema.org/> .
+schema:LandmarksOrHistoricalBuildings a owl:Class ; rdfs:isDefinedBy <https://schema.org/> .
+schema:Place a owl:Class ; rdfs:isDefinedBy <https://schema.org/> .
+
+# ---------------------------------------------------------------------------
+# 1. Equivalencias (mismo significado y misma extensión)
+# ---------------------------------------------------------------------------
+
+# CIDOC CRM (ISO 21127), estándar para el patrimonio cultural, define E21 Person como
+# las personas reales que viven o se presume que vivieron. pa:Persona agrupa personas
+# reales, vivas o del pasado, sin restricciones; su papel se expresa con relaciones.
+pa:Persona owl:equivalentClass crm:E21_Person .
+
+# E53 Place comprende extensiones en el espacio y se distingue de los objetos físicos
+# (E18 Physical Thing) que ocupan un lugar. pa:Lugar es exactamente eso: provincias,
+# ciudades, distritos, zonas y sitios, disjuntos de los bienes que se ubican en ellos.
+pa:Lugar owl:equivalentClass crm:E53_Place .
+
+# ---------------------------------------------------------------------------
+# 2. Correspondencias parciales (el término propio es más específico)
+# ---------------------------------------------------------------------------
+
+# FOAF Person también incluye personas imaginarias; toda pa:Persona es foaf:Person.
+pa:Persona rdfs:subClassOf foaf:Person .
+
+# Misma magnitud (coordenada WGS84 en grados decimales), pero pa:latitud es funcional y
+# tiene dominio BienPatrimonial ⊔ Lugar; geo:lat vale para cualquier cosa espacial y admite
+# varias mediciones. Con una equivalencia, una persona o un evento con geo:lat volvería
+# inconsistente la ontología (comprobado con HermiT); con subpropiedad no.
+pa:latitud rdfs:subPropertyOf geo:lat .
+pa:longitud rdfs:subPropertyOf geo:long .
+
+# No toda iglesia es un bien patrimonial: una equivalencia convertiría cualquier
+# schema:Church en BienPatrimonial.
+pa:Iglesia rdfs:subClassOf schema:Church .
+
+# Todo inmueble histórico, incluidos puentes y molinos, es un hito o edificio histórico.
+pa:InmuebleHistorico rdfs:subClassOf schema:LandmarksOrHistoricalBuildings .
+
+# Todo lugar de la ontología es un schema:Place; la equivalencia no aplica porque
+# Schema.org también considera lugares a los edificios (schema:Church ⊑ schema:Place),
+# y con la disyunción entre BienPatrimonial y Lugar la ontología sería inconsistente.
+pa:Lugar rdfs:subClassOf schema:Place .
+
+# P45 relaciona cualquier cosa física con su material; construidoCon solo se usa en
+# inmuebles históricos.
+pa:construidoCon rdfs:subPropertyOf crm:P45_consists_of .
+
+# ---------------------------------------------------------------------------
+# 3. Correspondencias con el conjunto de prueba de MINCETUR que NO son equivalencias
+# ---------------------------------------------------------------------------
+
+# Misma magnitud, pero pa:latitud es funcional (coordenada canónica curada) y MINCETUR
+# registra otra medición del mismo bien: con los owl:sameAs, la equivalencia daría dos
+# latitudes distintas a un mismo individuo (inconsistente, comprobado con HermiT).
+mct:latitud skos:closeMatch pa:latitud .
+mct:longitud skos:closeMatch pa:longitud .
+
+# El inventario turístico incluye festividades, gastronomía y sitios naturales; solo se
+# solapa con los bienes patrimoniales. La equivalencia haría que el Centro Histórico y
+# las canteras fueran bien y lugar a la vez (inconsistente, comprobado con HermiT).
+# La correspondencia se resuelve a nivel de individuos con owl:sameAs.
+mct:RecursoTuristico skos:relatedMatch pa:BienPatrimonial .
+
+# No aplica: pa:documentadoEn y dcterms:source. dcterms:source indica el recurso del que
+# otro se deriva; un bien no se deriva de la ficha que lo documenta.
+
+# ---------------------------------------------------------------------------
+# 4. Justificaciones legibles por máquina (examen final)
+# ---------------------------------------------------------------------------
+# Cada correspondencia lleva una anotación de axioma (owl:Axiom + rdfs:comment) con su
+# justificación, para que la aplicación la muestre junto a la correspondencia.
+
+[] a owl:Axiom ;
+    owl:annotatedSource pa:Persona ;
+    owl:annotatedProperty owl:equivalentClass ;
+    owl:annotatedTarget crm:E21_Person ;
+    rdfs:comment "CIDOC CRM define E21 Person como las personas reales que viven o se presume que vivieron; pa:Persona agrupa exactamente a esas personas y su papel se expresa con relaciones."@es .
+
+[] a owl:Axiom ;
+    owl:annotatedSource pa:Lugar ;
+    owl:annotatedProperty owl:equivalentClass ;
+    owl:annotatedTarget crm:E53_Place ;
+    rdfs:comment "E53 Place comprende extensiones en el espacio, distintas de los objetos que las ocupan; pa:Lugar reúne provincias, ciudades, distritos, zonas y sitios, disjuntos de los bienes."@es .
+
+[] a owl:Axiom ;
+    owl:annotatedSource pa:Persona ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedTarget foaf:Person ;
+    rdfs:comment "FOAF Person también admite personas imaginarias: la correspondencia es parcial."@es .
+
+[] a owl:Axiom ;
+    owl:annotatedSource pa:latitud ;
+    owl:annotatedProperty rdfs:subPropertyOf ;
+    owl:annotatedTarget geo:lat ;
+    rdfs:comment "Misma magnitud (WGS84), pero pa:latitud es funcional y solo se aplica a bienes y lugares; con equivalencia, una persona con geo:lat volvería inconsistente la ontología (HermiT)."@es .
+
+[] a owl:Axiom ;
+    owl:annotatedSource pa:longitud ;
+    owl:annotatedProperty rdfs:subPropertyOf ;
+    owl:annotatedTarget geo:long ;
+    rdfs:comment "Igual que la latitud: correspondencia parcial para no heredar el dominio ni la funcionalidad."@es .
+
+[] a owl:Axiom ;
+    owl:annotatedSource pa:Iglesia ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedTarget schema:Church ;
+    rdfs:comment "No toda iglesia es un bien patrimonial: la equivalencia convertiría cualquier schema:Church en bien patrimonial."@es .
+
+[] a owl:Axiom ;
+    owl:annotatedSource pa:InmuebleHistorico ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedTarget schema:LandmarksOrHistoricalBuildings ;
+    rdfs:comment "Todo inmueble histórico del proyecto, incluidos puentes y molinos, es un hito o edificio histórico; no al revés."@es .
+
+[] a owl:Axiom ;
+    owl:annotatedSource pa:Lugar ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedTarget schema:Place ;
+    rdfs:comment "Schema.org considera lugares también a los edificios (schema:Church ⊑ schema:Place); con la disyunción entre bienes y lugares la equivalencia sería inconsistente (HermiT)."@es .
+
+[] a owl:Axiom ;
+    owl:annotatedSource pa:construidoCon ;
+    owl:annotatedProperty rdfs:subPropertyOf ;
+    owl:annotatedTarget crm:P45_consists_of ;
+    rdfs:comment "P45 relaciona cualquier cosa física con su material; construidoCon solo se usa en inmuebles históricos."@es .
+
+[] a owl:Axiom ;
+    owl:annotatedSource mct:latitud ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedTarget pa:latitud ;
+    rdfs:comment "Misma magnitud, pero MINCETUR registra otra medición del mismo bien: con los owl:sameAs, la equivalencia daría dos latitudes a un individuo con latitud funcional (inconsistente)."@es .
+
+[] a owl:Axiom ;
+    owl:annotatedSource mct:longitud ;
+    owl:annotatedProperty skos:closeMatch ;
+    owl:annotatedTarget pa:longitud ;
+    rdfs:comment "Igual que la latitud: se relacionan sin equivalencia."@es .
+
+[] a owl:Axiom ;
+    owl:annotatedSource mct:RecursoTuristico ;
+    owl:annotatedProperty skos:relatedMatch ;
+    owl:annotatedTarget pa:BienPatrimonial ;
+    rdfs:comment "El inventario turístico incluye festividades, gastronomía y sitios naturales; la correspondencia se resuelve por individuos con owl:sameAs."@es .

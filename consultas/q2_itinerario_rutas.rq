@@ -1,0 +1,18 @@
+# titulo: Itinerario de las rutas
+# pregunta: ¿Qué paradas tiene cada ruta, en qué orden y qué bien se visita en cada una?
+# tecnicas: modelo n-ario (ParadaRuta), rutas de propiedades, ORDER BY numérico
+PREFIX : <https://ejemplo.org/patrimonio-arequipa#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?ruta ?orden ?destino ?tipo
+WHERE {
+  ?r :tieneParada ?p ;
+     rdfs:label ?ruta .
+  ?p :ordenParada ?orden ;
+     :visitaA ?d .
+  ?d rdfs:label ?destino ;
+     a ?c .
+  ?c rdfs:label ?tipo .
+  FILTER (LANG(?tipo) = "es")
+}
+ORDER BY ?ruta ?orden

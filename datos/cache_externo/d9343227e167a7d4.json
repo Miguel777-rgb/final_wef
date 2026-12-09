@@ -1,0 +1,18 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786249.0473602,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q8343756",
+   "etiqueta": "Centro histórico de Arequipa",
+   "descripcion": "patrimonio de la humanidad en Perú",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Arequipa-sta-catalina-c07.jpg",
+   "punto": "Point(-71.533333333 -16.4)",
+   "declaratorias": "Patrimonio Cultural de la Nación | Patrimonio de la Humanidad",
+   "estilos": "",
+   "commons": "Historic Centre of Arequipa",
+   "articulo": "https://es.wikipedia.org/wiki/Centro_hist%C3%B3rico_de_Arequipa"
+  }
+ ]
+}

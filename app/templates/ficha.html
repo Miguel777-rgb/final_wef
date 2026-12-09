@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% from "_macros.html" import origen %}
+{% block titulo %}{{ etiqueta(u) }}{% endblock %}
+{% block contenido %}
+<p class="muted"><a href="{{ url_for('bienes') }}">Bienes</a> › <code>{{ corto(u) }}</code></p>
+<h1>{{ etiqueta(u) }}</h1>
+<p>
+  {% for t in tipos_afirmados %}<span class="etiqueta">{{ etiqueta(t) }}</span>{% endfor %}
+  {% for t in tipos_inferidos %}<span class="etiqueta inferida" title="Inferido por HermiT">{{ etiqueta(t) }} · inferido</span>{% endfor %}
+</p>
+{% if comentario %}<p>{{ comentario }}</p>{% endif %}
+
+<div class="dos">
+<div>
+  <div class="panel">
+    <h3>Datos afirmados en la ontología</h3>
+    <table>
+      {% for p, o in afirmados %}<tr><th style="width:38%">{{ etiqueta(p) }}</th><td>{{ o }}</td></tr>{% endfor %}
+      {% for p, o in relaciones %}<tr><th>{{ etiqueta(p) }}</th><td>{{ enlace(o) }}</td></tr>{% endfor %}
+      {% if coords %}<tr><th>coordenadas</th><td>{{ '%.5f' % coords[0] }}, {{ '%.5f' % coords[1] }}</td></tr>{% endif %}
+    </table>
+  </div>
+  {% if rel_inferidas or externos_inferidos %}
+  <div class="panel">
+    <h3>Inferido por HermiT <span class="etiqueta inferida">no está afirmado</span></h3>
+    <table>
+      {% for p, o in rel_inferidas %}<tr><th style="width:38%">{{ etiqueta(p) }}</th><td>{{ enlace(o) }}</td></tr>{% endfor %}
+      {% if externos_inferidos %}<tr><th>tipos en vocabularios externos</th><td>{% for c in externos_inferidos %}<span class="etiqueta inferida">{{ corto(c) }}</span>{% endfor %}</td></tr>{% endif %}
+    </table>
+    <p class="muted">Vienen de propiedades inversas (contiene, afectó a), transitivas (ubicado en), clases definidas y la alineación con CIDOC CRM y Schema.org.</p>
+  </div>
+  {% endif %}
+  {% if rutas %}
+  <div class="panel"><h3>Rutas que lo visitan</h3>
+    <ul>{% for r, orden in rutas %}<li><a href="{{ url_for('ruta', nombre=local(r)) }}">{{ etiqueta(r) }}</a> · parada {{ orden }}</li>{% endfor %}</ul></div>
+  {% endif %}
+  {% if contiene %}
+  <div class="panel"><h3>Contiene ({{ contiene|length }})</h3>
+    <p>{% for x in contiene %}{{ enlace(x) }}{{ ' · ' if not loop.last }}{% endfor %}</p></div>
+  {% endif %}
+  <div class="panel">
+    <h3>Enlaces y correspondencias</h3>
+    {% if not mincetur and not wd_sameas and not correspondencias %}<p class="muted">Sin enlaces externos.</p>{% endif %}
+    {% for m in mincetur %}
+      <p><b>owl:sameAs</b> {{ enlace(m.uri) }} (MINCETUR): «{{ m.nombre }}», {{ m.subtipo }}, distrito {{ m.distrito }}<br>
+      <span class="muted">Evidencia: {{ m.evidencia }}</span></p>
+    {% endfor %}
+    {% for w, ev in wd_sameas %}<p><b>owl:sameAs</b> {{ enlace(w) }} (Wikidata)<br><span class="muted">Evidencia: {{ ev }}</span></p>{% endfor %}
+    {% for p, o in correspondencias %}<p><b>{{ corto(p) }}</b> {{ enlace(o) }}</p>{% endfor %}
+  </div>
+</div>
+
+<div>
+  {% if wd %}
+  <div class="panel">
+    <h3>Wikidata {{ origen(wd.resp) }}</h3>
+    <p class="muted"><a href="{{ url_for('ficha', nombre=nombre, actualizar=1) }}">Actualizar desde Wikidata y Wikipedia</a> (consulta las fuentes en vivo aunque haya caché)</p>
+    {% if wd.d %}
+      {% if miniatura %}<img class="foto" src="{{ miniatura }}" alt="Imagen de {{ wd.d.etiqueta }} (Wikimedia Commons)" loading="lazy">{% endif %}
+      <p><a href="https://www.wikidata.org/wiki/{{ qid }}" target="_blank" rel="noopener">{{ qid }}</a> · <b>{{ wd.d.etiqueta }}</b>{% if wd.d.descripcion %}: {{ wd.d.descripcion }}{% endif %}</p>
+      {% if wp and wp.ok %}<p><b>Wikipedia</b> {{ origen(wp) }}<br>{{ wp.datos.extracto|truncate(600) }} <a href="{{ wp.datos.url }}" target="_blank" rel="noopener">Leer en Wikipedia</a></p>{% endif %}
+    {% else %}<p class="muted">Wikidata no devolvió datos para {{ qid }}.</p>{% endif %}
+  </div>
+  {% if comparacion %}
+  <div class="panel">
+    <h3>Comparación proyecto · Wikidata</h3>
+    <table><tr><th>Dato</th><th>Proyecto</th><th>Wikidata</th><th>Resultado</th></tr>
+      {% for d, a, b, c in comparacion %}<tr><th>{{ d }}</th><td>{{ a }}</td><td>{{ b }}</td><td class="muted">{{ c }}</td></tr>{% endfor %}
+    </table>
+  </div>
+  {% endif %}
+  {% endif %}
+  {% if puntos %}
+  <div class="panel"><h3>Ubicación según cada fuente</h3>
+    <div class="leyenda"><span><i class="punto" style="background:#8c3b2b"></i>Proyecto</span><span><i class="punto" style="background:#e08a1e"></i>Wikidata</span><span><i class="punto" style="background:#2e8b57"></i>MINCETUR</span></div>
+    <div id="mapa" class="mapa chico"></div>
+    <script>dibujarMapa("mapa", {{ puntos|tojson }}, {zoomMax: 18, etiquetas: true});</script>
+  </div>
+  {% endif %}
+  <div class="panel"><h3>Triples afirmados (Turtle)</h3><pre>{{ turtle }}</pre></div>
+</div>
+</div>
+{% endblock %}

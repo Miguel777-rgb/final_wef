@@ -1,0 +1,1397 @@
+# Conjunto de prueba: Inventario de Recursos Turísticos de MINCETUR (provincia de Arequipa)
+# Generado por python/generar_enlaces.py desde datos/mincetur/inventario_arequipa.csv.
+# Mapeo personalizado: cada fila es un recurso mctr:<código>; ocho columnas son propiedades
+# mct:, la URL es rdfs:seeAlso y la fecha de corte es metadato del conjunto. REGIÓN y
+# PROVINCIA se omiten porque son constantes; las coordenadas se intercambian (vienen invertidas).
+
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix mct: <https://ejemplo.org/mincetur/vocab#> .
+@prefix mctr: <https://ejemplo.org/mincetur/recurso/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:created a owl:AnnotationProperty .
+
+dcterms:date a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+<https://ejemplo.org/mincetur/inventario-arequipa> a owl:Ontology ;
+    rdfs:label "Inventario de Recursos Turísticos de MINCETUR: provincia de Arequipa (conjunto de prueba)"@es ;
+    dcterms:created "2026-12-08"^^xsd:date ;
+    dcterms:date "2026-11-28"^^xsd:date ;
+    dcterms:source <https://www.mincetur.gob.pe/Datos_abiertos/DGET/Inventario_recursos_turisticos.csv> .
+
+mctr:11904 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Procesión Del Santo Sepulcro Del Templo De Santo Domingo"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=11904> ;
+    mct:categoria "5. ACONTECIMIENTOS PROGRAMADOS" ;
+    mct:codigo "11904" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.39880974087157 ;
+    mct:longitud -71.53690513839557 ;
+    mct:nombre "Procesión Del Santo Sepulcro Del Templo De Santo Domingo" ;
+    mct:subtipo "Fiestas religiosas-patronales" ;
+    mct:tipo "Fiestas" .
+
+mctr:12026 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Soltero De Queso"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12026> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "12026" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.398771036689887 ;
+    mct:longitud -71.53681794828137 ;
+    mct:nombre "Soltero De Queso" ;
+    mct:subtipo "Platos Típicos" ;
+    mct:tipo "Gastronomía" .
+
+mctr:12027 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Caldo De Pascua"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12027> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "12027" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.398816230811974 ;
+    mct:longitud -71.53690488150983 ;
+    mct:nombre "Caldo De Pascua" ;
+    mct:subtipo "Platos Típicos" ;
+    mct:tipo "Gastronomía" .
+
+mctr:12028 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Pan De Tres Puntas"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12028> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "12028" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.39881244093478 ;
+    mct:longitud -71.53681738194281 ;
+    mct:nombre "Pan De Tres Puntas" ;
+    mct:subtipo "Platos Típicos" ;
+    mct:tipo "Gastronomía" .
+
+mctr:12036 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Ocopa Arequipeña"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12036> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "12036" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.398843656296293 ;
+    mct:longitud -71.53686871978984 ;
+    mct:nombre "Ocopa Arequipeña" ;
+    mct:subtipo "Platos Típicos" ;
+    mct:tipo "Gastronomía" .
+
+mctr:12037 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Chupe De Camarones"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12037> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "12037" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.398789142327296 ;
+    mct:longitud -71.5369176864624 ;
+    mct:nombre "Chupe De Camarones" ;
+    mct:subtipo "Platos Típicos" ;
+    mct:tipo "Gastronomía" .
+
+mctr:12038 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Rocoto Relleno"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12038> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "12038" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.398877362337224 ;
+    mct:longitud -71.53682880431896 ;
+    mct:nombre "Rocoto Relleno" ;
+    mct:subtipo "Platos Típicos" ;
+    mct:tipo "Gastronomía" .
+
+mctr:12264 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Oasis De La Joya"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12264> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "12264" ;
+    mct:distrito "LA JOYA" ;
+    mct:latitud -16.573323460275507 ;
+    mct:longitud -71.96657920596229 ;
+    mct:nombre "Oasis De La Joya" ;
+    mct:subtipo "Lagunas" ;
+    mct:tipo "g. Cuerpo de Agua" .
+
+mctr:12274 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Festividad Del Señor De La Joya"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12274> ;
+    mct:categoria "5. ACONTECIMIENTOS PROGRAMADOS" ;
+    mct:codigo "12274" ;
+    mct:distrito "LA JOYA" ;
+    mct:latitud -16.42360019046722 ;
+    mct:longitud -71.81792657802806 ;
+    mct:nombre "Festividad Del Señor De La Joya" ;
+    mct:subtipo "Fiestas religiosas-patronales" ;
+    mct:tipo "Fiestas" .
+
+mctr:12309 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Pampas De La Joya"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12309> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "12309" ;
+    mct:distrito "LA JOYA" ;
+    mct:latitud -16.57400989692395 ;
+    mct:longitud -71.96662902832031 ;
+    mct:nombre "Pampas De La Joya" ;
+    mct:subtipo "Desiertos" ;
+    mct:tipo "b. Planicies" .
+
+mctr:12369 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Volcán Nicholson O Cerro Negro"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12369> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "12369" ;
+    mct:distrito "YURA" ;
+    mct:latitud -16.26123442170154 ;
+    mct:longitud -71.75488471984863 ;
+    mct:nombre "Volcán Nicholson O Cerro Negro" ;
+    mct:subtipo "Volcanes" ;
+    mct:tipo "a. Montañas" .
+
+mctr:12462 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Laguna Y Salinera De San Camilo"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12462> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "12462" ;
+    mct:distrito "LA JOYA" ;
+    mct:latitud -16.726701 ;
+    mct:longitud -71.951509 ;
+    mct:nombre "Laguna Y Salinera De San Camilo" ;
+    mct:subtipo "Lagunas" ;
+    mct:tipo "g. Cuerpo de Agua" .
+
+mctr:12555 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Petroglifos De La Caldera"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12555> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "12555" ;
+    mct:distrito "LA JOYA" ;
+    mct:latitud -16.42782 ;
+    mct:longitud -71.75738 ;
+    mct:nombre "Petroglifos De La Caldera" ;
+    mct:subtipo "Petroglifos (Grabados en piedra)" ;
+    mct:tipo "Sitios Arqueológicos" .
+
+mctr:12725 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Los Chupes Arequipeños"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12725> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "12725" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.39891154155525 ;
+    mct:longitud -71.53671091975514 ;
+    mct:nombre "Los Chupes Arequipeños" ;
+    mct:subtipo "Platos Típicos" ;
+    mct:tipo "Gastronomía" .
+
+mctr:12732 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Bosque De Piedras De Puruña"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12732> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "12732" ;
+    mct:distrito "YANAHUARA" ;
+    mct:latitud -16.081522 ;
+    mct:longitud -71.366592 ;
+    mct:nombre "Bosque De Piedras De Puruña" ;
+    mct:subtipo "Formaciones rocosas(bosque de piedra)" ;
+    mct:tipo "o. Otros" .
+
+mctr:12733 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Tradicional Quema De Judas En Yanahuara"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12733> ;
+    mct:categoria "5. ACONTECIMIENTOS PROGRAMADOS" ;
+    mct:codigo "12733" ;
+    mct:distrito "YANAHUARA" ;
+    mct:latitud -16.387046505267023 ;
+    mct:longitud -71.54288367178344 ;
+    mct:nombre "Tradicional Quema De Judas En Yanahuara" ;
+    mct:subtipo "Fiestas Tradicionales(Herranza, carnavales, otros)" ;
+    mct:tipo "Fiestas" .
+
+mctr:12735 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Zona Monumental De Yanahuara"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12735> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "12735" ;
+    mct:distrito "YANAHUARA" ;
+    mct:latitud -16.387371 ;
+    mct:longitud -71.542036 ;
+    mct:nombre "Zona Monumental De Yanahuara" ;
+    mct:subtipo "Otros" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:12740 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Leyenda De La Casa Encantada"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12740> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "12740" ;
+    mct:distrito "YANAHUARA" ;
+    mct:latitud -16.386266 ;
+    mct:longitud -71.543534 ;
+    mct:nombre "Leyenda De La Casa Encantada" ;
+    mct:subtipo "Otros" ;
+    mct:tipo "Creencias Populares" .
+
+mctr:12910 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Complejo Arqueológico De Churajón"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12910> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "12910" ;
+    mct:distrito "POLOBAYA" ;
+    mct:latitud -16.659455 ;
+    mct:longitud -71.354506 ;
+    mct:nombre "Complejo Arqueológico De Churajón" ;
+    mct:subtipo "Zonas arqueológicas" ;
+    mct:tipo "Sitios Arqueológicos" .
+
+mctr:12916 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Parque Ecologico De Las Rocas De Chilina"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12916> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "12916" ;
+    mct:distrito "ALTO SELVA ALEGRE" ;
+    mct:latitud -16.350883465784683 ;
+    mct:longitud -71.530660807251 ;
+    mct:nombre "Parque Ecologico De Las Rocas De Chilina" ;
+    mct:subtipo "Formaciones rocosas(bosque de piedra)" ;
+    mct:tipo "o. Otros" .
+
+mctr:12941 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Claustros De La Compañia"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12941> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "12941" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.39988 ;
+    mct:longitud -71.536284 ;
+    mct:nombre "Claustros De La Compañia" ;
+    mct:subtipo "Complejo monumental" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:12979 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia San Santiago Apostol"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=12979> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "12979" ;
+    mct:distrito "POLOBAYA" ;
+    mct:latitud -16.565484 ;
+    mct:longitud -71.368343 ;
+    mct:nombre "Iglesia San Santiago Apostol" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:13040 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Tradicional Entrada De Ccapo Del Distrito De Cayma"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=13040> ;
+    mct:categoria "5. ACONTECIMIENTOS PROGRAMADOS" ;
+    mct:codigo "13040" ;
+    mct:distrito "CAYMA" ;
+    mct:latitud -16.38124 ;
+    mct:longitud -71.54586 ;
+    mct:nombre "Tradicional Entrada De Ccapo Del Distrito De Cayma" ;
+    mct:subtipo "Otros" ;
+    mct:tipo "Eventos" .
+
+mctr:13051 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Carnaval Loncco Caymeño"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=13051> ;
+    mct:categoria "5. ACONTECIMIENTOS PROGRAMADOS" ;
+    mct:codigo "13051" ;
+    mct:distrito "CAYMA" ;
+    mct:latitud -16.381486416774234 ;
+    mct:longitud -71.54557301720673 ;
+    mct:nombre "Carnaval Loncco Caymeño" ;
+    mct:subtipo "Fiestas Tradicionales(Herranza, carnavales, otros)" ;
+    mct:tipo "Fiestas" .
+
+mctr:13194 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Casa Museo Mario Vargas Llosa"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=13194> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "13194" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.40619290439864 ;
+    mct:longitud -71.54077100197127 ;
+    mct:nombre "Casa Museo Mario Vargas Llosa" ;
+    mct:subtipo "Casas Museo" ;
+    mct:tipo "Museos y otros" .
+
+mctr:13308 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Sarza De Sencca De Sachaca"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=13308> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "13308" ;
+    mct:distrito "SACHACA" ;
+    mct:latitud -16.4247036454 ;
+    mct:longitud -71.56670093536 ;
+    mct:nombre "Sarza De Sencca De Sachaca" ;
+    mct:subtipo "Platos Típicos" ;
+    mct:tipo "Gastronomía" .
+
+mctr:13315 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Picanteria Arequipeña"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=13315> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "13315" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.39878756094429 ;
+    mct:longitud -71.53688977613477 ;
+    mct:nombre "Picanteria Arequipeña" ;
+    mct:subtipo "Otros" ;
+    mct:tipo "Gastronomía" .
+
+mctr:1338 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Volcan Chachani"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=1338> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "1338" ;
+    mct:distrito "CERRO COLORADO" ;
+    mct:latitud -16.195058477472756 ;
+    mct:longitud -71.53069496154791 ;
+    mct:nombre "Volcan Chachani" ;
+    mct:subtipo "Volcanes" ;
+    mct:tipo "a. Montañas" .
+
+mctr:13527 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "El Quesillo"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=13527> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "13527" ;
+    mct:distrito "YURA" ;
+    mct:latitud -16.215539959938592 ;
+    mct:longitud -71.70210689306259 ;
+    mct:nombre "El Quesillo" ;
+    mct:subtipo "Platos Típicos" ;
+    mct:tipo "Gastronomía" .
+
+mctr:13610 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Bodega Don Fito"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=13610> ;
+    mct:categoria "4. REALIZACIONES TÉCNICAS, CIENTÍFICAS Y ARTÍSTICAS CONTEMPORÁNEAS" ;
+    mct:codigo "13610" ;
+    mct:distrito "UCHUMAYO" ;
+    mct:latitud -16.42005 ;
+    mct:longitud -71.64663 ;
+    mct:nombre "Bodega Don Fito" ;
+    mct:subtipo "Bodegas de pisco, vinos y/u otros licores" ;
+    mct:tipo "Explotaciones Industriales" .
+
+mctr:13791 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Barrio Del Solar"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=13791> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "13791" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.3976 ;
+    mct:longitud -71.54051 ;
+    mct:nombre "Barrio Del Solar" ;
+    mct:subtipo "Barrios tradicionales" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:14121 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Zarzas  Arequipeñas"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14121> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "14121" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.398799108275377 ;
+    mct:longitud -71.53683521182026 ;
+    mct:nombre "Zarzas  Arequipeñas" ;
+    mct:subtipo "Platos Típicos" ;
+    mct:tipo "Gastronomía" .
+
+mctr:14179 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Ritual Del Escarbo De Huesos"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14179> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "14179" ;
+    mct:distrito "CAYMA" ;
+    mct:latitud -16.380864 ;
+    mct:longitud -71.547966 ;
+    mct:nombre "Ritual Del Escarbo De Huesos" ;
+    mct:subtipo "Costumbres" ;
+    mct:tipo "Creencias Populares" .
+
+mctr:14270 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Cascadas De Sogay"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14270> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "14270" ;
+    mct:distrito "YARABAMBA" ;
+    mct:latitud -16.57176817349962 ;
+    mct:longitud -71.41097187995912 ;
+    mct:nombre "Cascadas De Sogay" ;
+    mct:subtipo "Cascadas" ;
+    mct:tipo "j. Caídas de agua" .
+
+mctr:14339 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Tambo Cultural Yarabamba"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14339> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "14339" ;
+    mct:distrito "YARABAMBA" ;
+    mct:latitud -16.54689 ;
+    mct:longitud -71.47563 ;
+    mct:nombre "Tambo Cultural Yarabamba" ;
+    mct:subtipo "Museos" ;
+    mct:tipo "Museos y otros" .
+
+mctr:14413 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Petroglifos De Curlaca"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14413> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "14413" ;
+    mct:distrito "QUEQUEÑA" ;
+    mct:latitud -16.556067 ;
+    mct:longitud -71.45815 ;
+    mct:nombre "Petroglifos De Curlaca" ;
+    mct:subtipo "Petroglifos (Grabados en piedra)" ;
+    mct:tipo "Sitios Arqueológicos" .
+
+mctr:14414 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia San José De Quequeña"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14414> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "14414" ;
+    mct:distrito "QUEQUEÑA" ;
+    mct:latitud -16.5575 ;
+    mct:longitud -71.451 ;
+    mct:nombre "Iglesia San José De Quequeña" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:14415 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Mirador Del Cerro Sonccomarca"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14415> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "14415" ;
+    mct:distrito "QUEQUEÑA" ;
+    mct:latitud -16.5556 ;
+    mct:longitud -71.45125 ;
+    mct:nombre "Mirador Del Cerro Sonccomarca" ;
+    mct:subtipo "Miradores naturales" ;
+    mct:tipo "ñ. Zonas paisajísticas" .
+
+mctr:14420 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Plaza De Quequeña"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14420> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "14420" ;
+    mct:distrito "QUEQUEÑA" ;
+    mct:latitud -16.5572 ;
+    mct:longitud -71.4514 ;
+    mct:nombre "Plaza De Quequeña" ;
+    mct:subtipo "Plazas" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:14502 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Entierro Del  Ño Carnavalón"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14502> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "14502" ;
+    mct:distrito "SACHACA" ;
+    mct:latitud -16.424744809547896 ;
+    mct:longitud -71.56648635864259 ;
+    mct:nombre "Entierro Del  Ño Carnavalón" ;
+    mct:subtipo "Costumbres" ;
+    mct:tipo "Creencias Populares" .
+
+mctr:14503 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Festival De La Sencca"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14503> ;
+    mct:categoria "5. ACONTECIMIENTOS PROGRAMADOS" ;
+    mct:codigo "14503" ;
+    mct:distrito "SACHACA" ;
+    mct:latitud -16.424878592672915 ;
+    mct:longitud -71.56651854515077 ;
+    mct:nombre "Festival De La Sencca" ;
+    mct:subtipo "Festivales" ;
+    mct:tipo "Eventos" .
+
+mctr:14524 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Tambo La Cabezona"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14524> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "14524" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.39819 ;
+    mct:longitud -71.54083 ;
+    mct:nombre "Tambo La Cabezona" ;
+    mct:subtipo "Casona" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:14526 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Pasacalle Regional De Arequipa Cantemos, Bailemos Por Nuestra Arequipa"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14526> ;
+    mct:categoria "5. ACONTECIMIENTOS PROGRAMADOS" ;
+    mct:codigo "14526" ;
+    mct:distrito "AREQUIPA" ;
+    mct:nombre "Pasacalle Regional De Arequipa Cantemos, Bailemos Por Nuestra Arequipa" ;
+    mct:subtipo "Otros" ;
+    mct:tipo "Artísticos" .
+
+mctr:14605 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Puente Grau"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14605> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "14605" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.392994442572203 ;
+    mct:longitud -71.53863430023195 ;
+    mct:nombre "Puente Grau" ;
+    mct:subtipo "Puentes" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:14621 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Capilla Santisimo Sacramento De Arequipa"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14621> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "14621" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.400147732588707 ;
+    mct:longitud -71.53877377510072 ;
+    mct:nombre "Capilla Santisimo Sacramento De Arequipa" ;
+    mct:subtipo "Capilla" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:14623 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Chicha De Güiñapo"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14623> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "14623" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.398953820439708 ;
+    mct:longitud -71.53702497482301 ;
+    mct:nombre "Chicha De Güiñapo" ;
+    mct:subtipo "Bebidas Típicas" ;
+    mct:tipo "Gastronomía" .
+
+mctr:14626 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Fiesta Y Devocion De Las Cruces  De Arequipa"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14626> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "14626" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.3989126509 ;
+    mct:longitud -71.53683185 ;
+    mct:nombre "Fiesta Y Devocion De Las Cruces  De Arequipa" ;
+    mct:subtipo "Tradiciones" ;
+    mct:tipo "Creencias Populares" .
+
+mctr:14630 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "La Fiesta De La Chicha"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14630> ;
+    mct:categoria "5. ACONTECIMIENTOS PROGRAMADOS" ;
+    mct:codigo "14630" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.398892066163878 ;
+    mct:longitud -71.5368962287903 ;
+    mct:nombre "La Fiesta De La Chicha" ;
+    mct:subtipo "Otros" ;
+    mct:tipo "Fiestas" .
+
+mctr:14750 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Petroglifos De Gayalopo - Guanaqueros"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14750> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "14750" ;
+    mct:distrito "QUEQUEÑA" ;
+    mct:latitud -16.549433 ;
+    mct:longitud -71.456467 ;
+    mct:nombre "Petroglifos De Gayalopo - Guanaqueros" ;
+    mct:subtipo "Petroglifos (Grabados en piedra)" ;
+    mct:tipo "Sitios Arqueológicos" .
+
+mctr:14760 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Conmemoración De Los Héroes Y Mártires De Quequeña"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14760> ;
+    mct:categoria "5. ACONTECIMIENTOS PROGRAMADOS" ;
+    mct:codigo "14760" ;
+    mct:distrito "QUEQUEÑA" ;
+    mct:latitud -16.5572 ;
+    mct:longitud -71.4514 ;
+    mct:nombre "Conmemoración De Los Héroes Y Mártires De Quequeña" ;
+    mct:subtipo "Otros" ;
+    mct:tipo "Eventos" .
+
+mctr:14773 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Festividad De San Isidro Labrador"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14773> ;
+    mct:categoria "5. ACONTECIMIENTOS PROGRAMADOS" ;
+    mct:codigo "14773" ;
+    mct:distrito "QUEQUEÑA" ;
+    mct:latitud -16.55735059471653 ;
+    mct:longitud -71.45135521888734 ;
+    mct:nombre "Festividad De San Isidro Labrador" ;
+    mct:subtipo "Fiestas religiosas-patronales" ;
+    mct:tipo "Fiestas" .
+
+mctr:2735 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Museo Santuarios Andinos"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2735> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "2735" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.399558496688872 ;
+    mct:longitud -71.53761506080627 ;
+    mct:nombre "Museo Santuarios Andinos" ;
+    mct:subtipo "Museos" ;
+    mct:tipo "Museos y otros" .
+
+mctr:2744 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Casa Tristan Del Pozo"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2744> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "2744" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.39808925879565 ;
+    mct:longitud -71.53600037097931 ;
+    mct:nombre "Casa Tristan Del Pozo" ;
+    mct:subtipo "Casa de Valor Arquitectónico" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:2764 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia San Juan Bautista De Yanahuara"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2764> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "2764" ;
+    mct:distrito "YANAHUARA" ;
+    mct:latitud -16.387773404245355 ;
+    mct:longitud -71.54198437929153 ;
+    mct:nombre "Iglesia San Juan Bautista De Yanahuara" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:2768 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Casa Museo De Sitio Heroes Y Martires De Quequeña"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2768> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "2768" ;
+    mct:distrito "QUEQUEÑA" ;
+    mct:latitud -16.55793 ;
+    mct:longitud -71.45163 ;
+    mct:nombre "Casa Museo De Sitio Heroes Y Martires De Quequeña" ;
+    mct:subtipo "Museos de sitio" ;
+    mct:tipo "Museos y otros" .
+
+mctr:2774 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Pelea De Toros De Arequipa"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2774> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "2774" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.398807154002625 ;
+    mct:longitud -71.53690695762634 ;
+    mct:nombre "Pelea De Toros De Arequipa" ;
+    mct:subtipo "Tradiciones" ;
+    mct:tipo "Creencias Populares" .
+
+mctr:2775 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia Santa Marta"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2775> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "2775" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.39808925879565 ;
+    mct:longitud -71.53079152107239 ;
+    mct:nombre "Iglesia Santa Marta" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:2776 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia Y Convento La Merced"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2776> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "2776" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.401532043973877 ;
+    mct:longitud -71.53863966464996 ;
+    mct:nombre "Iglesia Y Convento La Merced" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:2837 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia Del Señor De La Caña"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2837> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "2837" ;
+    mct:distrito "CAYMA" ;
+    mct:latitud -16.39210926899151 ;
+    mct:longitud -71.550173163414 ;
+    mct:nombre "Iglesia Del Señor De La Caña" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:3632 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia De San Andres De Yura"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=3632> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "3632" ;
+    mct:distrito "YURA" ;
+    mct:latitud -16.21522099251079 ;
+    mct:longitud -71.70207798459931 ;
+    mct:nombre "Iglesia De San Andres De Yura" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:3941 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Canteras De Sillar De Añashuayco"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=3941> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "3941" ;
+    mct:distrito "CERRO COLORADO" ;
+    mct:latitud -16.3608271235661 ;
+    mct:longitud -71.60972356796265 ;
+    mct:nombre "Canteras De Sillar De Añashuayco" ;
+    mct:subtipo "Formaciones rocosas(bosque de piedra)" ;
+    mct:tipo "o. Otros" .
+
+mctr:4443 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia San Fernando Rey De Socabaya"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=4443> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "4443" ;
+    mct:distrito "SOCABAYA" ;
+    mct:latitud -16.467761625062703 ;
+    mct:longitud -71.5290373563767 ;
+    mct:nombre "Iglesia San Fernando Rey De Socabaya" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:4697 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Pueblo De Uchumayo"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=4697> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "4697" ;
+    mct:distrito "UCHUMAYO" ;
+    mct:latitud -16.425208251643966 ;
+    mct:longitud -71.67262698591851 ;
+    mct:nombre "Pueblo De Uchumayo" ;
+    mct:subtipo "Históricos" ;
+    mct:tipo "Pueblos" .
+
+mctr:4775 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Pueblo La Calera"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=4775> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "4775" ;
+    mct:distrito "YURA" ;
+    mct:latitud -16.246968918216968 ;
+    mct:longitud -71.70613557100296 ;
+    mct:nombre "Pueblo La Calera" ;
+    mct:subtipo "Tradicionales" ;
+    mct:tipo "Pueblos" .
+
+mctr:5591 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Centro Historico De Arequipa"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=5591> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "5591" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.398675 ;
+    mct:longitud -71.536894 ;
+    mct:nombre "Centro Historico De Arequipa" ;
+    mct:subtipo "Centros Históricos" ;
+    mct:tipo "Lugares Históricos" .
+
+mctr:587 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia San Miguel Arcángel De Cayma"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=587> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "587" ;
+    mct:distrito "CAYMA" ;
+    mct:latitud -16.381175499707467 ;
+    mct:longitud -71.54592990875244 ;
+    mct:nombre "Iglesia San Miguel Arcángel De Cayma" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:589 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Pueblo De Characato"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=589> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "589" ;
+    mct:distrito "CHARACATO" ;
+    mct:latitud -16.46870818615489 ;
+    mct:longitud -71.48409962654114 ;
+    mct:nombre "Pueblo De Characato" ;
+    mct:subtipo "Históricos" ;
+    mct:tipo "Pueblos" .
+
+mctr:591 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Molino De Sabandía"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=591> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "591" ;
+    mct:distrito "SABANDIA" ;
+    mct:latitud -16.45673693457579 ;
+    mct:longitud -71.49975299835206 ;
+    mct:nombre "Molino De Sabandía" ;
+    mct:subtipo "Molino" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:596 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "La Mansión Del Fundador"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=596> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "596" ;
+    mct:distrito "JACOBO HUNTER" ;
+    mct:latitud -16.464278857774403 ;
+    mct:longitud -71.55736684799194 ;
+    mct:nombre "La Mansión Del Fundador" ;
+    mct:subtipo "Casa de Valor Arquitectónico" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:597 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Mirador De Yanahuara"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=597> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "597" ;
+    mct:distrito "YANAHUARA" ;
+    mct:latitud -16.387473 ;
+    mct:longitud -71.541725 ;
+    mct:nombre "Mirador De Yanahuara" ;
+    mct:subtipo "Miradores" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:598 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Cuevas De Sumbay"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=598> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "598" ;
+    mct:distrito "YANAHUARA" ;
+    mct:latitud -15.975883 ;
+    mct:longitud -71.349351 ;
+    mct:nombre "Cuevas De Sumbay" ;
+    mct:subtipo "Cuevas" ;
+    mct:tipo "Sitios Arqueológicos" .
+
+mctr:599 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Volcán Misti"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=599> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "599" ;
+    mct:distrito "CAYMA" ;
+    mct:latitud -16.29665107684138 ;
+    mct:longitud -71.4108163118363 ;
+    mct:nombre "Volcán Misti" ;
+    mct:subtipo "Volcanes" ;
+    mct:tipo "a. Montañas" .
+
+mctr:606 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Complejo De Aguas Termales De Yura"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=606> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "606" ;
+    mct:distrito "YURA" ;
+    mct:latitud -16.245555186486175 ;
+    mct:longitud -71.69380009174347 ;
+    mct:nombre "Complejo De Aguas Termales De Yura" ;
+    mct:subtipo "Otros" ;
+    mct:tipo "k. Agua termo-mineral" .
+
+mctr:610 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Reserva Nacional De Salinas Y Aguada Blanca"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=610> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "610" ;
+    mct:distrito "SAN JUAN DE TARUCANI" ;
+    mct:latitud -16.366952 ;
+    mct:longitud -71.204342 ;
+    mct:nombre "Reserva Nacional De Salinas Y Aguada Blanca" ;
+    mct:subtipo "Reservas Nacionales" ;
+    mct:tipo "n. Áreas Protegidas" .
+
+mctr:6223 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia Espíritu Santo"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6223> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "6223" ;
+    mct:distrito "CHIGUATA" ;
+    mct:latitud -16.402350275442284 ;
+    mct:longitud -71.39152318239212 ;
+    mct:nombre "Iglesia Espíritu Santo" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:6235 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Mirador De Sachaca"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6235> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "6235" ;
+    mct:distrito "SACHACA" ;
+    mct:latitud -16.426339910041943 ;
+    mct:longitud -71.5675163269043 ;
+    mct:nombre "Mirador De Sachaca" ;
+    mct:subtipo "Miradores" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:6236 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Puente De Fierro"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6236> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "6236" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.409616431651326 ;
+    mct:longitud -71.54950261116029 ;
+    mct:nombre "Puente De Fierro" ;
+    mct:subtipo "Puentes" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:6311 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Bajada De Reyes Y Tradicional Sacudida De Perales"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6311> ;
+    mct:categoria "5. ACONTECIMIENTOS PROGRAMADOS" ;
+    mct:codigo "6311" ;
+    mct:distrito "TIABAYA" ;
+    mct:latitud -16.44976 ;
+    mct:longitud -71.59141 ;
+    mct:nombre "Bajada De Reyes Y Tradicional Sacudida De Perales" ;
+    mct:subtipo "Fiestas religiosas-patronales" ;
+    mct:tipo "Fiestas" .
+
+mctr:6658 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Catarata De Corontorio O Capua"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6658> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "6658" ;
+    mct:distrito "YURA" ;
+    mct:latitud -16.208534465409677 ;
+    mct:longitud -71.68873067555471 ;
+    mct:nombre "Catarata De Corontorio O Capua" ;
+    mct:subtipo "Cataratas" ;
+    mct:tipo "j. Caídas de agua" .
+
+mctr:6659 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Hornos De Cal"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6659> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "6659" ;
+    mct:distrito "YURA" ;
+    mct:latitud -16.24765197874365 ;
+    mct:longitud -71.70757727451422 ;
+    mct:nombre "Hornos De Cal" ;
+    mct:subtipo "Otros" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:6660 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Mirador  De Coipata"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6660> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "6660" ;
+    mct:distrito "YURA" ;
+    mct:latitud -16.24369808610618 ;
+    mct:longitud -71.70826669107588 ;
+    mct:nombre "Mirador  De Coipata" ;
+    mct:subtipo "Miradores naturales" ;
+    mct:tipo "ñ. Zonas paisajísticas" .
+
+mctr:6662 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Andenería Agrícola De Yura Viejo"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6662> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "6662" ;
+    mct:distrito "YURA" ;
+    mct:latitud -16.216323 ;
+    mct:longitud -71.70363700000001 ;
+    mct:nombre "Andenería Agrícola De Yura Viejo" ;
+    mct:subtipo "Andenes" ;
+    mct:tipo "Sitios Arqueológicos" .
+
+mctr:6664 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia Virgen Del Rosario"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6664> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "6664" ;
+    mct:distrito "YURA" ;
+    mct:latitud -16.2469869438 ;
+    mct:longitud -71.7064064745 ;
+    mct:nombre "Iglesia Virgen Del Rosario" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:6665 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Fiesta Del Cuasimodo De Tiabaya"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6665> ;
+    mct:categoria "5. ACONTECIMIENTOS PROGRAMADOS" ;
+    mct:codigo "6665" ;
+    mct:distrito "TIABAYA" ;
+    mct:latitud -16.44980340435906 ;
+    mct:longitud -71.59135264572382 ;
+    mct:nombre "Fiesta Del Cuasimodo De Tiabaya" ;
+    mct:subtipo "Fiestas religiosas-patronales" ;
+    mct:tipo "Fiestas" .
+
+mctr:6738 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Santuario De La Virgen De Chapi"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6738> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "6738" ;
+    mct:distrito "POLOBAYA" ;
+    mct:latitud -16.719234223249916 ;
+    mct:longitud -71.315326988697 ;
+    mct:nombre "Santuario De La Virgen De Chapi" ;
+    mct:subtipo "Santuario" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:6758 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Valle De Chilina"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6758> ;
+    mct:categoria "1. SITIOS NATURALES" ;
+    mct:codigo "6758" ;
+    mct:distrito "CAYMA" ;
+    mct:latitud -16.333963 ;
+    mct:longitud -71.53580399999998 ;
+    mct:nombre "Valle De Chilina" ;
+    mct:subtipo "Valles" ;
+    mct:tipo "c. Valles" .
+
+mctr:6766 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Fiesta Religiosa Virgen De La Candelaria"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=6766> ;
+    mct:categoria "5. ACONTECIMIENTOS PROGRAMADOS" ;
+    mct:codigo "6766" ;
+    mct:distrito "CAYMA" ;
+    mct:latitud -16.381493201476676 ;
+    mct:longitud -71.54556861317744 ;
+    mct:nombre "Fiesta Religiosa Virgen De La Candelaria" ;
+    mct:subtipo "Fiestas religiosas-patronales" ;
+    mct:tipo "Fiestas" .
+
+mctr:8733 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Mercado San Camilo"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=8733> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "8733" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.40274 ;
+    mct:longitud -71.53487 ;
+    mct:nombre "Mercado San Camilo" ;
+    mct:subtipo "Otros" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:8865 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Bodega Torre De La Gala"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=8865> ;
+    mct:categoria "4. REALIZACIONES TÉCNICAS, CIENTÍFICAS Y ARTÍSTICAS CONTEMPORÁNEAS" ;
+    mct:codigo "8865" ;
+    mct:distrito "LA JOYA" ;
+    mct:latitud -16.45648147156626 ;
+    mct:longitud -71.80501108040484 ;
+    mct:nombre "Bodega Torre De La Gala" ;
+    mct:subtipo "Bodegas de pisco, vinos y/u otros licores" ;
+    mct:tipo "Explotaciones Industriales" .
+
+mctr:8968 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Queso Helado"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=8968> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "8968" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.398807154002625 ;
+    mct:longitud -71.53690695762634 ;
+    mct:nombre "Queso Helado" ;
+    mct:subtipo "Dulces Típicos" ;
+    mct:tipo "Gastronomía" .
+
+mctr:9280 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Adobo Arequipeño"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=9280> ;
+    mct:categoria "3. FOLCLORE" ;
+    mct:codigo "9280" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.398988 ;
+    mct:longitud -71.537001 ;
+    mct:nombre "Adobo Arequipeño" ;
+    mct:subtipo "Platos Típicos" ;
+    mct:tipo "Gastronomía" .
+
+mctr:972 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Plaza De Armas De Arequipa"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=972> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "972" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.398876627591854 ;
+    mct:longitud -71.53694182634354 ;
+    mct:nombre "Plaza De Armas De Arequipa" ;
+    mct:subtipo "Plazas" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:973 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Basílica Catedral De Arequipa"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=973> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "973" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.39811820623425 ;
+    mct:longitud -71.53669238090515 ;
+    mct:nombre "Basílica Catedral De Arequipa" ;
+    mct:subtipo "Basílica" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:974 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Monasterio De Santa Catalina"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=974> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "974" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.395989593105767 ;
+    mct:longitud -71.53652608394623 ;
+    mct:nombre "Monasterio De Santa Catalina" ;
+    mct:subtipo "Monasterio" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:975 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia De La Compañia"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=975> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "975" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.399752764617098 ;
+    mct:longitud -71.53650999069214 ;
+    mct:nombre "Iglesia De La Compañia" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:976 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Complejo San Francisco"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=976> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "976" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.395073555392678 ;
+    mct:longitud -71.53460025787354 ;
+    mct:nombre "Complejo San Francisco" ;
+    mct:subtipo "Complejo monumental" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:977 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia Y Convento De Santo Domingo"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=977> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "977" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.400569717027956 ;
+    mct:longitud -71.53432130813599 ;
+    mct:nombre "Iglesia Y Convento De Santo Domingo" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:980 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia San Agustín"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=980> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "980" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.3981 ;
+    mct:longitud -71.53829 ;
+    mct:nombre "Iglesia San Agustín" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:982 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Iglesia Y Museo De La Recoleta"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=982> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "982" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.39364288113065 ;
+    mct:longitud -71.54159009456635 ;
+    mct:nombre "Iglesia Y Museo De La Recoleta" ;
+    mct:subtipo "Iglesias" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:983 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Monasterio De San José Y Santa Teresa De Carmelitas Descalzas De Arequipa"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=983> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "983" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.39638 ;
+    mct:longitud -71.53123 ;
+    mct:nombre "Monasterio De San José Y Santa Teresa De Carmelitas Descalzas De Arequipa" ;
+    mct:subtipo "Monasterio" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:985 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Centro Artesanal  Fundo De Fierro"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=985> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "985" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.394135320955296 ;
+    mct:longitud -71.53529830542512 ;
+    mct:nombre "Centro Artesanal  Fundo De Fierro" ;
+    mct:subtipo "Fortalezas" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:989 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Barrio De San Lazaro"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=989> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "989" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.393107662158616 ;
+    mct:longitud -71.53376340866089 ;
+    mct:nombre "Barrio De San Lazaro" ;
+    mct:subtipo "Barrios tradicionales" ;
+    mct:tipo "Arquitectura y Espacios Urbanos" .
+
+mctr:993 a owl:NamedIndividual,
+        mct:RecursoTuristico ;
+    rdfs:label "Museo Arqueologico Jose Maria Morante Maldonado De La Universidad Nacional De San Agustin De Arequipa"@es ;
+    rdfs:seeAlso <https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=993> ;
+    mct:categoria "2. MANIFESTACIONES CULTURALES" ;
+    mct:codigo "993" ;
+    mct:distrito "AREQUIPA" ;
+    mct:latitud -16.400775562763958 ;
+    mct:longitud -71.53697937726974 ;
+    mct:nombre "Museo Arqueologico Jose Maria Morante Maldonado De La Universidad Nacional De San Agustin De Arequipa" ;
+    mct:subtipo "Museos" ;
+    mct:tipo "Museos y otros" .
+
+mct:categoria a owl:DatatypeProperty ;
+    rdfs:domain mct:RecursoTuristico ;
+    rdfs:range xsd:string .
+
+mct:codigo a owl:DatatypeProperty ;
+    rdfs:domain mct:RecursoTuristico ;
+    rdfs:range xsd:string .
+
+mct:distrito a owl:DatatypeProperty ;
+    rdfs:domain mct:RecursoTuristico ;
+    rdfs:range xsd:string .
+
+mct:latitud a owl:DatatypeProperty ;
+    rdfs:domain mct:RecursoTuristico ;
+    rdfs:range xsd:decimal .
+
+mct:longitud a owl:DatatypeProperty ;
+    rdfs:domain mct:RecursoTuristico ;
+    rdfs:range xsd:decimal .
+
+mct:nombre a owl:DatatypeProperty ;
+    rdfs:domain mct:RecursoTuristico ;
+    rdfs:range xsd:string .
+
+mct:subtipo a owl:DatatypeProperty ;
+    rdfs:domain mct:RecursoTuristico ;
+    rdfs:range xsd:string .
+
+mct:tipo a owl:DatatypeProperty ;
+    rdfs:domain mct:RecursoTuristico ;
+    rdfs:range xsd:string .
+
+mct:RecursoTuristico a owl:Class ;
+    rdfs:label "Recurso turístico"@es .
+

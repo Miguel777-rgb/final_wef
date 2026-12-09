@@ -1,0 +1,11 @@
+# titulo: Comprobación de la Ruta de Conventos
+# pregunta: ¿Hay alguna parada de la Ruta de Conventos y Templos que quede fuera del Centro Histórico?
+# tecnicas: ASK, FILTER NOT EXISTS, ruta transitiva (+)
+# esperado: false
+PREFIX : <https://ejemplo.org/patrimonio-arequipa#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+ASK {
+  :RutaConventos :tieneParada/:visitaA ?b .
+  FILTER NOT EXISTS { ?b :ubicadoEn+ :CentroHistoricoArequipa }
+}

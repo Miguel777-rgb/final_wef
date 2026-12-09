@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block contenido %}
+<h1>Patrimonio Cultural, Arquitectura y Rutas Históricas de Arequipa</h1>
+<p class="sub">Grafo de conocimiento con ontología OWL, datos RDF, consultas SPARQL y enlaces con MINCETUR, Wikidata y Wikipedia.</p>
+
+<div class="dos">
+  <div class="panel">
+    <h3>Problema</h3>
+    <p>La información sobre el patrimonio arequipeño está repartida en páginas web, inventarios y guías pensadas para personas: las fechas difieren entre fuentes, los nombres cambian y ninguna máquina puede cruzar esos datos. El proyecto la convierte en un <b>grafo de conocimiento</b> con significado explícito: qué es cada bien, de qué está hecho, dónde está, qué le pasó y qué ruta lo visita.</p>
+    <h3>Qué permite la aplicación</h3>
+    <ul>
+      <li><a href="{{ url_for('bienes') }}">Explorar y filtrar</a> los bienes por tipo, estilo, material, periodo, lugar y ruta (cada filtro genera una consulta SPARQL).</li>
+      <li>Ver la <a href="{{ url_for('ficha', nombre='IglesiaCompania') }}">ficha integrada</a> de un bien: datos propios, lo inferido por HermiT y lo que dicen Wikidata, Wikipedia y MINCETUR.</li>
+      <li>Recorrer las <a href="{{ url_for('rutas') }}">rutas históricas</a> con su itinerario en el mapa.</li>
+      <li>Ejecutar las <a href="{{ url_for('consultas') }}">consultas SPARQL</a> del proyecto o escribir una propia.</li>
+      <li>Comparar el grafo con las <a href="{{ url_for('integracion') }}">fuentes externas</a> y descubrir bienes que aún faltan.</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <h3>Arquitectura</h3>
+    <div class="flujo">
+      <span class="paso">Protégé · OWL 2 DL</span><span class="flecha">→</span>
+      <span class="paso">Turtle (RDFLib)</span><span class="flecha">→</span>
+      <span class="paso">HermiT: validación e inferencias</span><span class="flecha">→</span>
+      <span class="paso">Grafo en memoria (5 grafos con nombre)</span><span class="flecha">→</span>
+      <span class="paso">SPARQL 1.1</span><span class="flecha">→</span>
+      <span class="paso">Flask + Leaflet</span>
+    </div>
+    <p class="muted" style="margin-top:10px">Fuentes externas: endpoint SPARQL de Wikidata, API REST de Wikipedia e inventario abierto de MINCETUR (CSV convertido a RDF). Los enlaces <code>owl:sameAs</code> se generan con reglas y se validan con el razonador.</p>
+    <table>
+      <tr><th>Grafo con nombre</th><th class="num">Triples</th></tr>
+      {% for n, (t, d) in r.triples_por_grafo.items() %}<tr><td><code>{{ n }}</code><br><span class="muted">{{ d }}</span></td><td class="num">{{ t }}</td></tr>{% endfor %}
+      <tr><th>Total</th><th class="num">{{ r.triples }}</th></tr>
+    </table>
+  </div>
+</div>
+
+<div class="tarjetas">
+  <div class="tarjeta"><div class="cifra">{{ r.clases }}</div><div class="rotulo">clases OWL</div></div>
+  <div class="tarjeta"><div class="cifra">{{ r.prop_objeto }}</div><div class="rotulo">propiedades de objeto</div></div>
+  <div class="tarjeta"><div class="cifra">{{ r.prop_datos }}</div><div class="rotulo">propiedades de datos</div></div>
+  <div class="tarjeta"><div class="cifra">{{ r.individuos }}</div><div class="rotulo">individuos</div></div>
+  <div class="tarjeta"><div class="cifra">{{ r.sameas }}</div><div class="rotulo">enlaces owl:sameAs</div></div>
+  <div class="tarjeta"><div class="cifra">{{ r.inferidos }}</div><div class="rotulo">triples inferidos (HermiT)</div></div>
+</div>
+
+<h2>Mapa de los bienes</h2>
+<div class="leyenda"><span><i class="punto" style="background:#8c3b2b"></i>Edificio religioso</span><span><i class="punto" style="background:#2f5d8a"></i>Casona, molino o puente</span><span><i class="punto" style="background:#6b7d3a"></i>Sitio de interés</span><span><i class="punto" style="background:#777"></i>Otros lugares</span></div>
+<div id="mapa" class="mapa"></div>
+<script>dibujarMapa("mapa", {{ puntos|tojson }});</script>
+{% endblock %}

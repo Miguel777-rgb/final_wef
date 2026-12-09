@@ -1,0 +1,17 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786273.4953573,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q601118",
+   "etiqueta": "Arequipa",
+   "descripcion": "provincia del departamento de Arequipa, Perú",
+   "punto": "Point(-71.536883333 -16.398822222)",
+   "declaratorias": "",
+   "estilos": "",
+   "commons": "Arequipa Province",
+   "articulo": "https://es.wikipedia.org/wiki/Provincia_de_Arequipa"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% from "_macros.html" import tabla %}
+{% block titulo %}{{ q.titulo }}{% endblock %}
+{% block contenido %}
+<p class="muted"><a href="{{ url_for('consultas') }}">Consultas SPARQL</a> › {{ q.archivo }}.rq</p>
+<h1>{{ q.titulo }}</h1>
+<p class="sub"><b>Pregunta:</b> {{ q.pregunta }}</p>
+<p><span class="muted">Técnicas: {{ q.tecnicas }}</span>{% if q.esperado %} · <span class="muted">Resultado esperado: {{ q.esperado }}</span>{% endif %}</p>
+<div class="dos">
+  <div id="codigo"><h3>Código</h3><pre>{{ q.texto }}</pre>
+    <a class="boton sec" href="{{ url_for('sparql', consulta=q.texto, inferencias='1' if q.requiere else '') }}">Modificar en el editor</a>
+    {% if res.turtle %}<a class="boton sec" href="{{ url_for('consulta_turtle', archivo=q.archivo) }}">Descargar Turtle</a>{% endif %}
+  </div>
+  <div id="resultado"><h3>Resultado</h3>
+    {% if q.fuente %}<p class="muted">Consulta federada: la parte SERVICE se ejecuta en {{ q.fuente }} y el resto en el grafo local.</p>{% endif %}
+    {% if res.error and respaldo %}
+      <div class="aviso">No se pudo contactar {{ q.fuente }} ({{ res.error[:120] }}). Se muestra la última ejecución correcta, del {{ respaldo.fecha }}.</div>
+      <table><tr>{% for c in respaldo.columnas %}<th>?{{ c }}</th>{% endfor %}</tr>
+      {% for fila in respaldo.filas %}<tr>{% for x in fila %}<td>{{ x.uri if x is mapping else (x if x is not none else '—') }}</td>{% endfor %}</tr>{% endfor %}</table>
+    {% else %}{{ tabla(res) }}{% endif %}
+  </div>
+</div>
+{% endblock %}

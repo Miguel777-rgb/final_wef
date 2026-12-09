@@ -1,0 +1,18 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786245.9966683,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q5590201",
+   "etiqueta": "Palacio de Goyeneche (Arequipa)",
+   "descripcion": "edificio en Arequipa, Perú",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Famosa%20casa%20de%20Goyeneche.jpg",
+   "punto": "Point(-71.538255898 -16.40027812)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "House of Goyeneche, Arequipa",
+   "articulo": "https://es.wikipedia.org/wiki/Palacio_de_Goyeneche_(Arequipa)"
+  }
+ ]
+}

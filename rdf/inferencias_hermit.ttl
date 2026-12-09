@@ -1,0 +1,1176 @@
+@prefix : <https://ejemplo.org/patrimonio-arequipa/inferencias#> .
+@prefix pa: <https://ejemplo.org/patrimonio-arequipa#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix mct: <https://ejemplo.org/mincetur/vocab#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix mctr: <https://ejemplo.org/mincetur/recurso/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@base <https://ejemplo.org/patrimonio-arequipa/inferencias> .
+
+<https://ejemplo.org/patrimonio-arequipa/inferencias> rdf:type owl:Ontology ;
+                                                       rdfs:comment "Hechos inferidos por HermiT 1.4.3 a partir de la ontología, la alineación, el inventario MINCETUR y los enlaces owl:sameAs. Solo contiene lo que no estaba afirmado. Se regenera con validacion/materializar.bat."@es .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.cidoc-crm.org/cidoc-crm/P45_consists_of
+crm:P45_consists_of rdf:type owl:ObjectProperty .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#afecto
+pa:afecto rdf:type owl:ObjectProperty .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#contiene
+pa:contiene rdf:type owl:ObjectProperty .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#cubiertoPorDeclaratoria
+pa:cubiertoPorDeclaratoria rdf:type owl:ObjectProperty .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#incluyeBien
+pa:incluyeBien rdf:type owl:ObjectProperty .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#intervinoEn
+pa:intervinoEn rdf:type owl:ObjectProperty .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#ubicadoEn
+pa:ubicadoEn rdf:type owl:ObjectProperty .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.cidoc-crm.org/cidoc-crm/E21_Person
+crm:E21_Person rdf:type owl:Class .
+
+
+###  http://www.cidoc-crm.org/cidoc-crm/E53_Place
+crm:E53_Place rdf:type owl:Class .
+
+
+###  http://xmlns.com/foaf/0.1/Person
+foaf:Person rdf:type owl:Class .
+
+
+###  https://ejemplo.org/mincetur/vocab#RecursoTuristico
+mct:RecursoTuristico rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Agente
+pa:Agente rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#BienAfectadoPorSismo
+pa:BienAfectadoPorSismo rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#BienBarroco
+pa:BienBarroco rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#BienEnPatrimonioMundial
+pa:BienEnPatrimonioMundial rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#BienPatrimonial
+pa:BienPatrimonial rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Casona
+pa:Casona rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Ciudad
+pa:Ciudad rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#DeclaratoriaPatrimonial
+pa:DeclaratoriaPatrimonial rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Distrito
+pa:Distrito rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#EdificioReligioso
+pa:EdificioReligioso rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#EventoHistorico
+pa:EventoHistorico rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Iglesia
+pa:Iglesia rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#InmuebleDeSillar
+pa:InmuebleDeSillar rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#InmuebleHistorico
+pa:InmuebleHistorico rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Lugar
+pa:Lugar rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Molino
+pa:Molino rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Monasterio
+pa:Monasterio rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Provincia
+pa:Provincia rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Puente
+pa:Puente rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#RutaConPatrimonioMundial
+pa:RutaConPatrimonioMundial rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#RutaHistorica
+pa:RutaHistorica rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#SitioDeInteres
+pa:SitioDeInteres rdf:type owl:Class .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#ZonaPatrimonial
+pa:ZonaPatrimonial rdf:type owl:Class .
+
+
+###  https://schema.org/Church
+schema:Church rdf:type owl:Class .
+
+
+###  https://schema.org/LandmarksOrHistoricalBuildings
+schema:LandmarksOrHistoricalBuildings rdf:type owl:Class .
+
+
+###  https://schema.org/Place
+schema:Place rdf:type owl:Class .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.wikidata.org/entity/Q111688086
+wd:Q111688086 rdf:type owl:NamedIndividual ,
+                       mct:RecursoTuristico ,
+                       pa:BienBarroco ,
+                       pa:BienEnPatrimonioMundial ,
+                       pa:BienPatrimonial ,
+                       pa:EdificioReligioso ,
+                       pa:InmuebleHistorico ,
+                       pa:Monasterio ,
+                       schema:LandmarksOrHistoricalBuildings ;
+              owl:sameAs <https://ejemplo.org/mincetur/recurso/983> .
+
+
+###  https://ejemplo.org/mincetur/recurso/983
+<https://ejemplo.org/mincetur/recurso/983> rdf:type owl:NamedIndividual .
+
+
+###  http://www.wikidata.org/entity/Q1538957
+wd:Q1538957 rdf:type owl:NamedIndividual ,
+                     mct:RecursoTuristico ,
+                     pa:BienEnPatrimonioMundial ,
+                     pa:BienPatrimonial ,
+                     pa:EdificioReligioso ,
+                     pa:InmuebleHistorico ,
+                     pa:Monasterio ,
+                     schema:LandmarksOrHistoricalBuildings ;
+            owl:sameAs <https://ejemplo.org/mincetur/recurso/974> .
+
+
+###  https://ejemplo.org/mincetur/recurso/974
+<https://ejemplo.org/mincetur/recurso/974> rdf:type owl:NamedIndividual .
+
+
+###  http://www.wikidata.org/entity/Q159273
+wd:Q159273 rdf:type owl:NamedIndividual ,
+                    crm:E53_Place ,
+                    pa:Ciudad ,
+                    pa:Lugar ,
+                    schema:Place .
+
+
+###  http://www.wikidata.org/entity/Q16623022
+wd:Q16623022 rdf:type owl:NamedIndividual ,
+                      mct:RecursoTuristico ,
+                      pa:BienEnPatrimonioMundial ,
+                      pa:BienPatrimonial ,
+                      pa:InmuebleDeSillar ,
+                      pa:InmuebleHistorico ,
+                      pa:Puente ,
+                      schema:LandmarksOrHistoricalBuildings ;
+             owl:sameAs <https://ejemplo.org/mincetur/recurso/14605> .
+
+
+###  https://ejemplo.org/mincetur/recurso/14605
+<https://ejemplo.org/mincetur/recurso/14605> rdf:type owl:NamedIndividual .
+
+
+###  http://www.wikidata.org/entity/Q2547255
+wd:Q2547255 rdf:type owl:NamedIndividual ,
+                     crm:E53_Place ,
+                     pa:Distrito ,
+                     pa:Lugar ,
+                     schema:Place .
+
+
+###  http://www.wikidata.org/entity/Q26823266
+wd:Q26823266 rdf:type owl:NamedIndividual ,
+                      mct:RecursoTuristico ,
+                      pa:BienEnPatrimonioMundial ,
+                      pa:BienPatrimonial ,
+                      pa:EdificioReligioso ,
+                      pa:InmuebleHistorico ,
+                      schema:LandmarksOrHistoricalBuildings ;
+             owl:sameAs <https://ejemplo.org/mincetur/recurso/976> .
+
+
+###  https://ejemplo.org/mincetur/recurso/976
+<https://ejemplo.org/mincetur/recurso/976> rdf:type owl:NamedIndividual .
+
+
+###  http://www.wikidata.org/entity/Q2702905
+wd:Q2702905 rdf:type owl:NamedIndividual ,
+                     crm:E53_Place ,
+                     pa:Distrito ,
+                     pa:Lugar ,
+                     schema:Place .
+
+
+###  http://www.wikidata.org/entity/Q29007073
+wd:Q29007073 rdf:type owl:NamedIndividual ,
+                      pa:BienEnPatrimonioMundial ,
+                      pa:BienPatrimonial ,
+                      pa:InmuebleDeSillar ,
+                      pa:InmuebleHistorico ,
+                      pa:Puente ,
+                      schema:LandmarksOrHistoricalBuildings .
+
+
+###  http://www.wikidata.org/entity/Q2942282
+wd:Q2942282 rdf:type owl:NamedIndividual ,
+                     mct:RecursoTuristico ,
+                     pa:BienAfectadoPorSismo ,
+                     pa:BienEnPatrimonioMundial ,
+                     pa:BienPatrimonial ,
+                     pa:EdificioReligioso ,
+                     pa:Iglesia ,
+                     pa:InmuebleDeSillar ,
+                     pa:InmuebleHistorico ,
+                     schema:Church ,
+                     schema:LandmarksOrHistoricalBuildings ;
+            owl:sameAs <https://ejemplo.org/mincetur/recurso/973> .
+
+
+###  https://ejemplo.org/mincetur/recurso/973
+<https://ejemplo.org/mincetur/recurso/973> rdf:type owl:NamedIndividual .
+
+
+###  http://www.wikidata.org/entity/Q3321917
+wd:Q3321917 rdf:type owl:NamedIndividual ,
+                     crm:E53_Place ,
+                     pa:Distrito ,
+                     pa:Lugar ,
+                     schema:Place .
+
+
+###  http://www.wikidata.org/entity/Q3321924
+wd:Q3321924 rdf:type owl:NamedIndividual ,
+                     crm:E53_Place ,
+                     pa:Distrito ,
+                     pa:Lugar ,
+                     schema:Place .
+
+
+###  http://www.wikidata.org/entity/Q42794840
+wd:Q42794840 rdf:type owl:NamedIndividual ,
+                      mct:RecursoTuristico ,
+                      pa:BienBarroco ,
+                      pa:BienEnPatrimonioMundial ,
+                      pa:BienPatrimonial ,
+                      pa:EdificioReligioso ,
+                      pa:InmuebleHistorico ,
+                      schema:LandmarksOrHistoricalBuildings ;
+             owl:sameAs <https://ejemplo.org/mincetur/recurso/2776> .
+
+
+###  https://ejemplo.org/mincetur/recurso/2776
+<https://ejemplo.org/mincetur/recurso/2776> rdf:type owl:NamedIndividual .
+
+
+###  http://www.wikidata.org/entity/Q42795180
+wd:Q42795180 rdf:type owl:NamedIndividual ,
+                      mct:RecursoTuristico ,
+                      pa:BienBarroco ,
+                      pa:BienEnPatrimonioMundial ,
+                      pa:BienPatrimonial ,
+                      pa:EdificioReligioso ,
+                      pa:InmuebleHistorico ,
+                      schema:LandmarksOrHistoricalBuildings ;
+             owl:sameAs <https://ejemplo.org/mincetur/recurso/977> .
+
+
+###  https://ejemplo.org/mincetur/recurso/977
+<https://ejemplo.org/mincetur/recurso/977> rdf:type owl:NamedIndividual .
+
+
+###  http://www.wikidata.org/entity/Q42797040
+wd:Q42797040 rdf:type owl:NamedIndividual ,
+                      mct:RecursoTuristico ,
+                      pa:BienAfectadoPorSismo ,
+                      pa:BienBarroco ,
+                      pa:BienPatrimonial ,
+                      pa:EdificioReligioso ,
+                      pa:Iglesia ,
+                      pa:InmuebleDeSillar ,
+                      pa:InmuebleHistorico ,
+                      schema:Church ,
+                      schema:LandmarksOrHistoricalBuildings ;
+             owl:sameAs <https://ejemplo.org/mincetur/recurso/587> .
+
+
+###  https://ejemplo.org/mincetur/recurso/587
+<https://ejemplo.org/mincetur/recurso/587> rdf:type owl:NamedIndividual .
+
+
+###  http://www.wikidata.org/entity/Q42798391
+wd:Q42798391 rdf:type owl:NamedIndividual ,
+                      mct:RecursoTuristico ,
+                      pa:BienPatrimonial ,
+                      pa:InmuebleHistorico ,
+                      pa:Molino ,
+                      schema:LandmarksOrHistoricalBuildings ;
+             owl:sameAs <https://ejemplo.org/mincetur/recurso/591> .
+
+
+###  https://ejemplo.org/mincetur/recurso/591
+<https://ejemplo.org/mincetur/recurso/591> rdf:type owl:NamedIndividual .
+
+
+###  http://www.wikidata.org/entity/Q5047944
+wd:Q5047944 rdf:type owl:NamedIndividual ,
+                     pa:BienEnPatrimonioMundial ,
+                     pa:BienPatrimonial ,
+                     pa:Casona ,
+                     pa:InmuebleHistorico ,
+                     schema:LandmarksOrHistoricalBuildings .
+
+
+###  http://www.wikidata.org/entity/Q5590201
+wd:Q5590201 rdf:type owl:NamedIndividual ,
+                     pa:BienEnPatrimonioMundial ,
+                     pa:BienPatrimonial ,
+                     pa:Casona ,
+                     pa:InmuebleHistorico ,
+                     schema:LandmarksOrHistoricalBuildings .
+
+
+###  http://www.wikidata.org/entity/Q5754552
+wd:Q5754552 rdf:type owl:NamedIndividual ,
+                     mct:RecursoTuristico ,
+                     pa:BienBarroco ,
+                     pa:BienEnPatrimonioMundial ,
+                     pa:BienPatrimonial ,
+                     pa:Casona ,
+                     pa:InmuebleHistorico ,
+                     schema:LandmarksOrHistoricalBuildings ;
+            owl:sameAs <https://ejemplo.org/mincetur/recurso/2744> .
+
+
+###  https://ejemplo.org/mincetur/recurso/2744
+<https://ejemplo.org/mincetur/recurso/2744> rdf:type owl:NamedIndividual .
+
+
+###  http://www.wikidata.org/entity/Q585657
+wd:Q585657 rdf:type owl:NamedIndividual ,
+                    crm:E53_Place ,
+                    pa:Distrito ,
+                    pa:Lugar ,
+                    schema:Place .
+
+
+###  http://www.wikidata.org/entity/Q5912363
+wd:Q5912363 rdf:type owl:NamedIndividual ,
+                     mct:RecursoTuristico ,
+                     pa:BienBarroco ,
+                     pa:BienEnPatrimonioMundial ,
+                     pa:BienPatrimonial ,
+                     pa:EdificioReligioso ,
+                     pa:Iglesia ,
+                     pa:InmuebleDeSillar ,
+                     pa:InmuebleHistorico ,
+                     schema:Church ,
+                     schema:LandmarksOrHistoricalBuildings ;
+            owl:sameAs <https://ejemplo.org/mincetur/recurso/975> .
+
+
+###  https://ejemplo.org/mincetur/recurso/975
+<https://ejemplo.org/mincetur/recurso/975> rdf:type owl:NamedIndividual .
+
+
+###  http://www.wikidata.org/entity/Q601118
+wd:Q601118 rdf:type owl:NamedIndividual ,
+                    crm:E53_Place ,
+                    pa:Lugar ,
+                    pa:Provincia ,
+                    schema:Place .
+
+
+###  http://www.wikidata.org/entity/Q8343756
+wd:Q8343756 rdf:type owl:NamedIndividual ,
+                     crm:E53_Place ,
+                     mct:RecursoTuristico ,
+                     pa:Lugar ,
+                     pa:ZonaPatrimonial ,
+                     schema:Place ;
+            owl:sameAs <https://ejemplo.org/mincetur/recurso/5591> .
+
+
+###  https://ejemplo.org/mincetur/recurso/5591
+<https://ejemplo.org/mincetur/recurso/5591> rdf:type owl:NamedIndividual .
+
+
+###  http://www.wikidata.org/entity/Q921931
+wd:Q921931 rdf:type owl:NamedIndividual ,
+                    crm:E53_Place ,
+                    pa:Distrito ,
+                    pa:Lugar ,
+                    schema:Place .
+
+
+###  https://ejemplo.org/mincetur/recurso/14605
+<https://ejemplo.org/mincetur/recurso/14605> rdf:type owl:NamedIndividual ,
+                                                      pa:BienEnPatrimonioMundial ,
+                                                      pa:BienPatrimonial ,
+                                                      pa:InmuebleDeSillar ,
+                                                      pa:InmuebleHistorico ,
+                                                      pa:Puente ,
+                                                      schema:LandmarksOrHistoricalBuildings .
+
+
+###  https://ejemplo.org/mincetur/recurso/2744
+<https://ejemplo.org/mincetur/recurso/2744> rdf:type owl:NamedIndividual ,
+                                                     pa:BienBarroco ,
+                                                     pa:BienEnPatrimonioMundial ,
+                                                     pa:BienPatrimonial ,
+                                                     pa:Casona ,
+                                                     pa:InmuebleHistorico ,
+                                                     schema:LandmarksOrHistoricalBuildings .
+
+
+###  https://ejemplo.org/mincetur/recurso/2764
+<https://ejemplo.org/mincetur/recurso/2764> rdf:type owl:NamedIndividual ,
+                                                     pa:BienBarroco ,
+                                                     pa:BienPatrimonial ,
+                                                     pa:EdificioReligioso ,
+                                                     pa:Iglesia ,
+                                                     pa:InmuebleDeSillar ,
+                                                     pa:InmuebleHistorico ,
+                                                     schema:Church ,
+                                                     schema:LandmarksOrHistoricalBuildings .
+
+
+###  https://ejemplo.org/mincetur/recurso/2776
+<https://ejemplo.org/mincetur/recurso/2776> rdf:type owl:NamedIndividual ,
+                                                     pa:BienBarroco ,
+                                                     pa:BienEnPatrimonioMundial ,
+                                                     pa:BienPatrimonial ,
+                                                     pa:EdificioReligioso ,
+                                                     pa:InmuebleHistorico ,
+                                                     schema:LandmarksOrHistoricalBuildings .
+
+
+###  https://ejemplo.org/mincetur/recurso/3941
+<https://ejemplo.org/mincetur/recurso/3941> rdf:type owl:NamedIndividual ,
+                                                     crm:E53_Place ,
+                                                     pa:Lugar ,
+                                                     pa:SitioDeInteres ,
+                                                     schema:Place .
+
+
+###  https://ejemplo.org/mincetur/recurso/5591
+<https://ejemplo.org/mincetur/recurso/5591> rdf:type owl:NamedIndividual ,
+                                                     crm:E53_Place ,
+                                                     pa:Lugar ,
+                                                     pa:ZonaPatrimonial ,
+                                                     schema:Place .
+
+
+###  https://ejemplo.org/mincetur/recurso/587
+<https://ejemplo.org/mincetur/recurso/587> rdf:type owl:NamedIndividual ,
+                                                    pa:BienAfectadoPorSismo ,
+                                                    pa:BienBarroco ,
+                                                    pa:BienPatrimonial ,
+                                                    pa:EdificioReligioso ,
+                                                    pa:Iglesia ,
+                                                    pa:InmuebleDeSillar ,
+                                                    pa:InmuebleHistorico ,
+                                                    schema:Church ,
+                                                    schema:LandmarksOrHistoricalBuildings .
+
+
+###  https://ejemplo.org/mincetur/recurso/591
+<https://ejemplo.org/mincetur/recurso/591> rdf:type owl:NamedIndividual ,
+                                                    pa:BienPatrimonial ,
+                                                    pa:InmuebleHistorico ,
+                                                    pa:Molino ,
+                                                    schema:LandmarksOrHistoricalBuildings .
+
+
+###  https://ejemplo.org/mincetur/recurso/596
+<https://ejemplo.org/mincetur/recurso/596> rdf:type owl:NamedIndividual ,
+                                                    pa:BienPatrimonial ,
+                                                    pa:Casona ,
+                                                    pa:InmuebleDeSillar ,
+                                                    pa:InmuebleHistorico ,
+                                                    schema:LandmarksOrHistoricalBuildings .
+
+
+###  https://ejemplo.org/mincetur/recurso/973
+<https://ejemplo.org/mincetur/recurso/973> rdf:type owl:NamedIndividual ,
+                                                    pa:BienAfectadoPorSismo ,
+                                                    pa:BienEnPatrimonioMundial ,
+                                                    pa:BienPatrimonial ,
+                                                    pa:EdificioReligioso ,
+                                                    pa:Iglesia ,
+                                                    pa:InmuebleDeSillar ,
+                                                    pa:InmuebleHistorico ,
+                                                    schema:Church ,
+                                                    schema:LandmarksOrHistoricalBuildings .
+
+
+###  https://ejemplo.org/mincetur/recurso/974
+<https://ejemplo.org/mincetur/recurso/974> rdf:type owl:NamedIndividual ,
+                                                    pa:BienEnPatrimonioMundial ,
+                                                    pa:BienPatrimonial ,
+                                                    pa:EdificioReligioso ,
+                                                    pa:InmuebleHistorico ,
+                                                    pa:Monasterio ,
+                                                    schema:LandmarksOrHistoricalBuildings .
+
+
+###  https://ejemplo.org/mincetur/recurso/975
+<https://ejemplo.org/mincetur/recurso/975> rdf:type owl:NamedIndividual ,
+                                                    pa:BienBarroco ,
+                                                    pa:BienEnPatrimonioMundial ,
+                                                    pa:BienPatrimonial ,
+                                                    pa:EdificioReligioso ,
+                                                    pa:Iglesia ,
+                                                    pa:InmuebleDeSillar ,
+                                                    pa:InmuebleHistorico ,
+                                                    schema:Church ,
+                                                    schema:LandmarksOrHistoricalBuildings .
+
+
+###  https://ejemplo.org/mincetur/recurso/976
+<https://ejemplo.org/mincetur/recurso/976> rdf:type owl:NamedIndividual ,
+                                                    pa:BienEnPatrimonioMundial ,
+                                                    pa:BienPatrimonial ,
+                                                    pa:EdificioReligioso ,
+                                                    pa:InmuebleHistorico ,
+                                                    schema:LandmarksOrHistoricalBuildings .
+
+
+###  https://ejemplo.org/mincetur/recurso/977
+<https://ejemplo.org/mincetur/recurso/977> rdf:type owl:NamedIndividual ,
+                                                    pa:BienBarroco ,
+                                                    pa:BienEnPatrimonioMundial ,
+                                                    pa:BienPatrimonial ,
+                                                    pa:EdificioReligioso ,
+                                                    pa:InmuebleHistorico ,
+                                                    schema:LandmarksOrHistoricalBuildings .
+
+
+###  https://ejemplo.org/mincetur/recurso/980
+<https://ejemplo.org/mincetur/recurso/980> rdf:type owl:NamedIndividual ,
+                                                    pa:BienAfectadoPorSismo ,
+                                                    pa:BienEnPatrimonioMundial ,
+                                                    pa:BienPatrimonial ,
+                                                    pa:EdificioReligioso ,
+                                                    pa:Iglesia ,
+                                                    pa:InmuebleHistorico ,
+                                                    schema:Church ,
+                                                    schema:LandmarksOrHistoricalBuildings .
+
+
+###  https://ejemplo.org/mincetur/recurso/983
+<https://ejemplo.org/mincetur/recurso/983> rdf:type owl:NamedIndividual ,
+                                                    pa:BienBarroco ,
+                                                    pa:BienEnPatrimonioMundial ,
+                                                    pa:BienPatrimonial ,
+                                                    pa:EdificioReligioso ,
+                                                    pa:InmuebleHistorico ,
+                                                    pa:Monasterio ,
+                                                    schema:LandmarksOrHistoricalBuildings .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#BasilicaCatedral
+pa:BasilicaCatedral rdf:type owl:NamedIndividual ,
+                             mct:RecursoTuristico ,
+                             pa:BienAfectadoPorSismo ,
+                             pa:BienEnPatrimonioMundial ,
+                             pa:BienPatrimonial ,
+                             pa:EdificioReligioso ,
+                             pa:InmuebleDeSillar ,
+                             pa:InmuebleHistorico ,
+                             schema:Church ,
+                             schema:LandmarksOrHistoricalBuildings ;
+                    crm:P45_consists_of pa:Ladrillo ,
+                                        pa:Sillar ;
+                    pa:cubiertoPorDeclaratoria pa:DeclUNESCO2000 ;
+                    pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#CanteraAnashuayco
+pa:CanteraAnashuayco rdf:type owl:NamedIndividual ,
+                              crm:E53_Place ,
+                              mct:RecursoTuristico ,
+                              pa:Lugar ,
+                              schema:Place ;
+                     pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#CanteraCortadores
+pa:CanteraCortadores rdf:type owl:NamedIndividual ,
+                              crm:E53_Place ,
+                              pa:Lugar ,
+                              schema:Place ;
+                     pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#CarlosAbanchini
+pa:CarlosAbanchini rdf:type owl:NamedIndividual ,
+                            crm:E21_Person ,
+                            foaf:Person ,
+                            pa:Agente ;
+                   pa:intervinoEn pa:IglesiaCayma .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#CasaDelMoral
+pa:CasaDelMoral rdf:type owl:NamedIndividual ,
+                         pa:BienEnPatrimonioMundial ,
+                         pa:BienPatrimonial ,
+                         pa:InmuebleHistorico ,
+                         schema:LandmarksOrHistoricalBuildings ;
+                pa:cubiertoPorDeclaratoria pa:DeclUNESCO2000 ;
+                pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#CasaGoyeneche
+pa:CasaGoyeneche rdf:type owl:NamedIndividual ,
+                          pa:BienEnPatrimonioMundial ,
+                          pa:BienPatrimonial ,
+                          pa:InmuebleHistorico ,
+                          schema:LandmarksOrHistoricalBuildings ;
+                 pa:cubiertoPorDeclaratoria pa:DeclUNESCO2000 ;
+                 pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#CasaTristanDelPozo
+pa:CasaTristanDelPozo rdf:type owl:NamedIndividual ,
+                               mct:RecursoTuristico ,
+                               pa:BienBarroco ,
+                               pa:BienEnPatrimonioMundial ,
+                               pa:BienPatrimonial ,
+                               pa:InmuebleHistorico ,
+                               schema:LandmarksOrHistoricalBuildings ;
+                      pa:cubiertoPorDeclaratoria pa:DeclUNESCO2000 ;
+                      pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#CentroHistoricoArequipa
+pa:CentroHistoricoArequipa rdf:type owl:NamedIndividual ,
+                                    crm:E53_Place ,
+                                    mct:RecursoTuristico ,
+                                    pa:Lugar ,
+                                    schema:Place ;
+                           pa:contiene pa:BasilicaCatedral ,
+                                       pa:CasaDelMoral ,
+                                       pa:CasaGoyeneche ,
+                                       pa:CasaTristanDelPozo ,
+                                       pa:ConjuntoSanFrancisco ,
+                                       pa:IglesiaCompania ,
+                                       pa:IglesiaLaMerced ,
+                                       pa:IglesiaSanAgustin ,
+                                       pa:IglesiaSantoDomingo ,
+                                       pa:MonasterioSantaCatalina ,
+                                       pa:MonasterioSantaTeresa ,
+                                       pa:PuenteBolognesi ,
+                                       pa:PuenteGrau ;
+                           pa:cubiertoPorDeclaratoria pa:DeclUNESCO2000 .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#CiudadArequipa
+pa:CiudadArequipa rdf:type owl:NamedIndividual ,
+                           crm:E53_Place ,
+                           pa:Lugar ,
+                           schema:Place ;
+                  pa:contiene pa:CasaDelMoral ,
+                              pa:CasaGoyeneche .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#ConjuntoSanFrancisco
+pa:ConjuntoSanFrancisco rdf:type owl:NamedIndividual ,
+                                 mct:RecursoTuristico ,
+                                 pa:BienEnPatrimonioMundial ,
+                                 pa:BienPatrimonial ,
+                                 pa:InmuebleHistorico ,
+                                 schema:LandmarksOrHistoricalBuildings ;
+                        pa:cubiertoPorDeclaratoria pa:DeclUNESCO2000 ;
+                        pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#DeclRS2900
+pa:DeclRS2900 rdf:type owl:NamedIndividual ,
+                       pa:DeclaratoriaPatrimonial .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#DeclSantaCatalina1944
+pa:DeclSantaCatalina1944 rdf:type owl:NamedIndividual ,
+                                  pa:DeclaratoriaPatrimonial .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#DeclUNESCO2000
+pa:DeclUNESCO2000 rdf:type owl:NamedIndividual ,
+                           pa:DeclaratoriaPatrimonial .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#DistritoArequipa
+pa:DistritoArequipa rdf:type owl:NamedIndividual ,
+                             crm:E53_Place ,
+                             pa:Lugar ,
+                             schema:Place ;
+                    pa:contiene pa:CasaTristanDelPozo .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#DistritoCayma
+pa:DistritoCayma rdf:type owl:NamedIndividual ,
+                          crm:E53_Place ,
+                          pa:Lugar ,
+                          schema:Place ;
+                 pa:contiene pa:IglesiaCayma .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#DistritoCerroColorado
+pa:DistritoCerroColorado rdf:type owl:NamedIndividual ,
+                                  crm:E53_Place ,
+                                  pa:Lugar ,
+                                  schema:Place ;
+                         pa:contiene pa:CanteraAnashuayco ,
+                                     pa:CanteraCortadores ,
+                                     pa:QuebradaCulebrillas .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#DistritoJacoboHunter
+pa:DistritoJacoboHunter rdf:type owl:NamedIndividual ,
+                                 crm:E53_Place ,
+                                 pa:Lugar ,
+                                 schema:Place ;
+                        pa:contiene pa:MansionDelFundador .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#DistritoSabandia
+pa:DistritoSabandia rdf:type owl:NamedIndividual ,
+                             crm:E53_Place ,
+                             pa:Lugar ,
+                             schema:Place ;
+                    pa:contiene pa:MolinoSabandia .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#DistritoYanahuara
+pa:DistritoYanahuara rdf:type owl:NamedIndividual ,
+                              crm:E53_Place ,
+                              pa:Lugar ,
+                              schema:Place ;
+                     pa:contiene pa:IglesiaYanahuara .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#EstadoPeruano
+pa:EstadoPeruano rdf:type owl:NamedIndividual ,
+                          pa:Agente .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#FranciscoFlores
+pa:FranciscoFlores rdf:type owl:NamedIndividual ,
+                            crm:E21_Person ,
+                            foaf:Person ,
+                            pa:Agente ;
+                   pa:intervinoEn pa:MolinoSabandia .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#IglesiaCayma
+pa:IglesiaCayma rdf:type owl:NamedIndividual ,
+                         mct:RecursoTuristico ,
+                         pa:BienAfectadoPorSismo ,
+                         pa:BienBarroco ,
+                         pa:BienPatrimonial ,
+                         pa:EdificioReligioso ,
+                         pa:InmuebleDeSillar ,
+                         pa:InmuebleHistorico ,
+                         schema:Church ,
+                         schema:LandmarksOrHistoricalBuildings ;
+                crm:P45_consists_of pa:Sillar ;
+                pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#IglesiaCompania
+pa:IglesiaCompania rdf:type owl:NamedIndividual ,
+                            mct:RecursoTuristico ,
+                            pa:BienBarroco ,
+                            pa:BienEnPatrimonioMundial ,
+                            pa:BienPatrimonial ,
+                            pa:EdificioReligioso ,
+                            pa:InmuebleDeSillar ,
+                            pa:InmuebleHistorico ,
+                            schema:Church ,
+                            schema:LandmarksOrHistoricalBuildings ;
+                   crm:P45_consists_of pa:Sillar ;
+                   pa:cubiertoPorDeclaratoria pa:DeclRS2900 ,
+                                              pa:DeclUNESCO2000 ;
+                   pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#IglesiaLaMerced
+pa:IglesiaLaMerced rdf:type owl:NamedIndividual ,
+                            mct:RecursoTuristico ,
+                            pa:BienBarroco ,
+                            pa:BienEnPatrimonioMundial ,
+                            pa:BienPatrimonial ,
+                            pa:InmuebleHistorico ,
+                            schema:LandmarksOrHistoricalBuildings ;
+                   pa:cubiertoPorDeclaratoria pa:DeclUNESCO2000 ;
+                   pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#IglesiaSanAgustin
+pa:IglesiaSanAgustin rdf:type owl:NamedIndividual ,
+                              mct:RecursoTuristico ,
+                              pa:BienAfectadoPorSismo ,
+                              pa:BienEnPatrimonioMundial ,
+                              pa:BienPatrimonial ,
+                              pa:EdificioReligioso ,
+                              pa:InmuebleHistorico ,
+                              schema:Church ,
+                              schema:LandmarksOrHistoricalBuildings ;
+                     pa:cubiertoPorDeclaratoria pa:DeclUNESCO2000 ;
+                     pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#IglesiaSantoDomingo
+pa:IglesiaSantoDomingo rdf:type owl:NamedIndividual ,
+                                mct:RecursoTuristico ,
+                                pa:BienBarroco ,
+                                pa:BienEnPatrimonioMundial ,
+                                pa:BienPatrimonial ,
+                                pa:InmuebleHistorico ,
+                                schema:LandmarksOrHistoricalBuildings ;
+                       pa:cubiertoPorDeclaratoria pa:DeclUNESCO2000 ;
+                       pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#IglesiaYanahuara
+pa:IglesiaYanahuara rdf:type owl:NamedIndividual ,
+                             mct:RecursoTuristico ,
+                             pa:BienBarroco ,
+                             pa:BienPatrimonial ,
+                             pa:EdificioReligioso ,
+                             pa:InmuebleDeSillar ,
+                             pa:InmuebleHistorico ,
+                             schema:Church ,
+                             schema:LandmarksOrHistoricalBuildings ;
+                    crm:P45_consists_of pa:Sillar ;
+                    pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Incendio1844
+pa:Incendio1844 rdf:type owl:NamedIndividual ,
+                         pa:EventoHistorico ;
+                pa:afecto pa:BasilicaCatedral .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#JuanCrisostomoGoyeneche
+pa:JuanCrisostomoGoyeneche rdf:type owl:NamedIndividual ,
+                                    crm:E21_Person ,
+                                    foaf:Person ,
+                                    pa:Agente ;
+                           pa:intervinoEn pa:MansionDelFundador .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#JuanDomingoZamacola
+pa:JuanDomingoZamacola rdf:type owl:NamedIndividual ,
+                                crm:E21_Person ,
+                                foaf:Person ,
+                                pa:Agente ;
+                       pa:intervinoEn pa:IglesiaCayma .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Ladrillo
+pa:Ladrillo rdf:type owl:NamedIndividual .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#LucasPoblete
+pa:LucasPoblete rdf:type owl:NamedIndividual ,
+                         crm:E21_Person ,
+                         foaf:Person ,
+                         pa:Agente ;
+                pa:intervinoEn pa:BasilicaCatedral .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#MINCETUR
+pa:MINCETUR rdf:type owl:NamedIndividual ,
+                     pa:Agente .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#MansionDelFundador
+pa:MansionDelFundador rdf:type owl:NamedIndividual ,
+                               mct:RecursoTuristico ,
+                               pa:BienPatrimonial ,
+                               pa:InmuebleDeSillar ,
+                               pa:InmuebleHistorico ,
+                               schema:LandmarksOrHistoricalBuildings ;
+                      crm:P45_consists_of pa:Sillar ;
+                      pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#MariaDeGuzman
+pa:MariaDeGuzman rdf:type owl:NamedIndividual ,
+                          crm:E21_Person ,
+                          foaf:Person ,
+                          pa:Agente ;
+                 pa:intervinoEn pa:MonasterioSantaCatalina .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#MinisterioDeCultura
+pa:MinisterioDeCultura rdf:type owl:NamedIndividual ,
+                                pa:Agente .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#MolinoSabandia
+pa:MolinoSabandia rdf:type owl:NamedIndividual ,
+                           mct:RecursoTuristico ,
+                           pa:BienPatrimonial ,
+                           pa:InmuebleHistorico ,
+                           schema:LandmarksOrHistoricalBuildings ;
+                  pa:cubiertoPorDeclaratoria pa:DeclRS2900 ;
+                  pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#MonasterioSantaCatalina
+pa:MonasterioSantaCatalina rdf:type owl:NamedIndividual ,
+                                    mct:RecursoTuristico ,
+                                    pa:BienEnPatrimonioMundial ,
+                                    pa:BienPatrimonial ,
+                                    pa:EdificioReligioso ,
+                                    pa:InmuebleHistorico ,
+                                    schema:LandmarksOrHistoricalBuildings ;
+                           pa:cubiertoPorDeclaratoria pa:DeclSantaCatalina1944 ,
+                                                      pa:DeclUNESCO2000 ;
+                           pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#MonasterioSantaTeresa
+pa:MonasterioSantaTeresa rdf:type owl:NamedIndividual ,
+                                  mct:RecursoTuristico ,
+                                  pa:BienBarroco ,
+                                  pa:BienEnPatrimonioMundial ,
+                                  pa:BienPatrimonial ,
+                                  pa:EdificioReligioso ,
+                                  pa:InmuebleHistorico ,
+                                  schema:LandmarksOrHistoricalBuildings ;
+                         pa:cubiertoPorDeclaratoria pa:DeclUNESCO2000 ;
+                         pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#MunicipalidadCerroColorado
+pa:MunicipalidadCerroColorado rdf:type owl:NamedIndividual ,
+                                       pa:Agente .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#MunicipalidadProvincialArequipa
+pa:MunicipalidadProvincialArequipa rdf:type owl:NamedIndividual ,
+                                            pa:Agente .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#PROMPERU
+pa:PROMPERU rdf:type owl:NamedIndividual ,
+                     pa:Agente .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#ProvinciaArequipa
+pa:ProvinciaArequipa rdf:type owl:NamedIndividual ,
+                              crm:E53_Place ,
+                              pa:Lugar ,
+                              schema:Place ;
+                     pa:contiene pa:BasilicaCatedral ,
+                                 pa:CanteraAnashuayco ,
+                                 pa:CanteraCortadores ,
+                                 pa:CasaDelMoral ,
+                                 pa:CasaGoyeneche ,
+                                 pa:CasaTristanDelPozo ,
+                                 pa:CentroHistoricoArequipa ,
+                                 pa:CiudadArequipa ,
+                                 pa:ConjuntoSanFrancisco ,
+                                 pa:DistritoArequipa ,
+                                 pa:DistritoCayma ,
+                                 pa:DistritoCerroColorado ,
+                                 pa:DistritoJacoboHunter ,
+                                 pa:DistritoSabandia ,
+                                 pa:DistritoYanahuara ,
+                                 pa:IglesiaCayma ,
+                                 pa:IglesiaCompania ,
+                                 pa:IglesiaLaMerced ,
+                                 pa:IglesiaSanAgustin ,
+                                 pa:IglesiaSantoDomingo ,
+                                 pa:IglesiaYanahuara ,
+                                 pa:MansionDelFundador ,
+                                 pa:MolinoSabandia ,
+                                 pa:MonasterioSantaCatalina ,
+                                 pa:MonasterioSantaTeresa ,
+                                 pa:PuenteBolognesi ,
+                                 pa:PuenteGrau ,
+                                 pa:QuebradaCulebrillas .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#PuenteBolognesi
+pa:PuenteBolognesi rdf:type owl:NamedIndividual ,
+                            pa:BienEnPatrimonioMundial ,
+                            pa:BienPatrimonial ,
+                            pa:InmuebleDeSillar ,
+                            pa:InmuebleHistorico ,
+                            schema:LandmarksOrHistoricalBuildings ;
+                   crm:P45_consists_of pa:Sillar ;
+                   pa:cubiertoPorDeclaratoria pa:DeclRS2900 ,
+                                              pa:DeclUNESCO2000 ;
+                   pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#PuenteGrau
+pa:PuenteGrau rdf:type owl:NamedIndividual ,
+                       mct:RecursoTuristico ,
+                       pa:BienEnPatrimonioMundial ,
+                       pa:BienPatrimonial ,
+                       pa:InmuebleDeSillar ,
+                       pa:InmuebleHistorico ,
+                       schema:LandmarksOrHistoricalBuildings ;
+              crm:P45_consists_of pa:Sillar ;
+              pa:cubiertoPorDeclaratoria pa:DeclUNESCO2000 ;
+              pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#QuebradaCulebrillas
+pa:QuebradaCulebrillas rdf:type owl:NamedIndividual ,
+                                crm:E53_Place ,
+                                pa:Lugar ,
+                                schema:Place ;
+                       pa:ubicadoEn pa:ProvinciaArequipa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#RutaCampinaHistorica
+pa:RutaCampinaHistorica rdf:type owl:NamedIndividual ,
+                                 pa:RutaHistorica ;
+                        pa:incluyeBien pa:MansionDelFundador ,
+                                       pa:MolinoSabandia .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#RutaCentroMonumental
+pa:RutaCentroMonumental rdf:type owl:NamedIndividual ,
+                                 pa:RutaConPatrimonioMundial ,
+                                 pa:RutaHistorica ;
+                        pa:incluyeBien pa:BasilicaCatedral ,
+                                       pa:CasaTristanDelPozo ,
+                                       pa:IglesiaCompania ,
+                                       pa:MonasterioSantaCatalina ,
+                                       pa:PuenteBolognesi .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#RutaConventos
+pa:RutaConventos rdf:type owl:NamedIndividual ,
+                          pa:RutaConPatrimonioMundial ,
+                          pa:RutaHistorica ;
+                 pa:incluyeBien pa:ConjuntoSanFrancisco ,
+                                pa:IglesiaLaMerced ,
+                                pa:IglesiaSanAgustin ,
+                                pa:IglesiaSantoDomingo ,
+                                pa:MonasterioSantaTeresa .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#RutaDelSillar
+pa:RutaDelSillar rdf:type owl:NamedIndividual ,
+                          pa:RutaHistorica ;
+                 pa:incluyeBien pa:CanteraAnashuayco ,
+                                pa:CanteraCortadores ,
+                                pa:QuebradaCulebrillas .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#RutaTemplosBarrocos
+pa:RutaTemplosBarrocos rdf:type owl:NamedIndividual ,
+                                pa:RutaConPatrimonioMundial ,
+                                pa:RutaHistorica ;
+                       pa:incluyeBien pa:IglesiaCayma ,
+                                      pa:IglesiaCompania ,
+                                      pa:IglesiaYanahuara .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Sillar
+pa:Sillar rdf:type owl:NamedIndividual .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#SimonBarrientos
+pa:SimonBarrientos rdf:type owl:NamedIndividual ,
+                            crm:E21_Person ,
+                            foaf:Person ,
+                            pa:Agente ;
+                   pa:intervinoEn pa:IglesiaCompania .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Sismo1582
+pa:Sismo1582 rdf:type owl:NamedIndividual ,
+                      pa:EventoHistorico .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Terremoto1784
+pa:Terremoto1784 rdf:type owl:NamedIndividual ,
+                          pa:EventoHistorico ;
+                 pa:afecto pa:IglesiaCayma .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#Terremoto1868
+pa:Terremoto1868 rdf:type owl:NamedIndividual ,
+                          pa:EventoHistorico ;
+                 pa:afecto pa:BasilicaCatedral ,
+                           pa:IglesiaSanAgustin .
+
+
+###  https://ejemplo.org/patrimonio-arequipa#UNESCO
+pa:UNESCO rdf:type owl:NamedIndividual ,
+                   pa:Agente .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

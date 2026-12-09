@@ -1,0 +1,19 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786269.781386,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q1538957",
+   "etiqueta": "Monasterio de Santa Catalina de Siena",
+   "descripcion": "monasterio de Arequipa, Perú",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Cloister%20Monastery%20Santa%20Catalina%20Arequipa%20Peru.jpg",
+   "punto": "Point(-71.536666666 -16.395)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "anio": "1579",
+   "estilos": "",
+   "commons": "Santa Catalina Monastery, Arequipa",
+   "articulo": "https://es.wikipedia.org/wiki/Monasterio_de_Santa_Catalina_de_Siena_(Arequipa)"
+  }
+ ]
+}

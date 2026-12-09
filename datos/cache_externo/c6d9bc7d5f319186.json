@@ -1,0 +1,18 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786274.827095,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q29007073",
+   "etiqueta": "puente Bolognesi",
+   "descripcion": "puente en Arequipa, Perú",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Puente%20Arequipa%20DSCF6633%20%2814420388573%29.jpg",
+   "punto": "Point(-71.541848 -16.397621)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "Puente Bolognesi (Arequipa)",
+   "articulo": "https://es.wikipedia.org/wiki/Puente_Bolognesi_(Arequipa)"
+  }
+ ]
+}

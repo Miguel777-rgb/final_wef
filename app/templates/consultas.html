@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block titulo %}Consultas SPARQL{% endblock %}
+{% block contenido %}
+<h1>Consultas SPARQL del proyecto</h1>
+<p class="sub">Cada consulta responde una pregunta de competencia (CQ) de la ontología. Están en la carpeta <code>consultas/</code> del repositorio y se ejecutan con RDFLib sobre el grafo.</p>
+<table>
+  <tr><th>Archivo</th><th>Pregunta</th><th>Técnicas SPARQL</th></tr>
+  {% for q in consultas %}
+  <tr><td><a href="{{ url_for('consulta', archivo=q.archivo) }}">{{ q.archivo }}.rq</a><br><b>{{ q.titulo }}</b></td>
+      <td>{{ q.pregunta }}{% if q.fuente %}<br><span class="etiqueta alerta">federada: {{ q.fuente }}</span>{% endif %}{% if q.requiere %}<br><span class="etiqueta inferida">usa el grafo inferido</span>{% endif %}</td>
+      <td class="muted">{{ q.tecnicas }}</td></tr>
+  {% endfor %}
+</table>
+<p style="margin-top:14px"><a class="boton" href="{{ url_for('sparql') }}">Abrir el editor SPARQL</a></p>
+{% endblock %}

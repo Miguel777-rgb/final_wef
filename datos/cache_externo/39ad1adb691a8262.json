@@ -1,0 +1,16 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786269.0830336,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q42798391",
+   "etiqueta": "Molino de Sabandia",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Molino%20sabandia.jpg",
+   "punto": "Point(-71.49956 -16.45659)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "Molino de Sabandía"
+  }
+ ]
+}

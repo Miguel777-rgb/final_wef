@@ -1,0 +1,17 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786276.150322,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q16623022",
+   "etiqueta": "puente Grau",
+   "descripcion": "puente ubicado en la ciudad de Arequipa y cruza el río Chili",
+   "punto": "Point(-71.5384 -16.39297083)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "Grau Bridge",
+   "articulo": "https://es.wikipedia.org/wiki/Puente_Grau"
+  }
+ ]
+}

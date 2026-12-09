@@ -1,0 +1,18 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786252.115019,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q26823266",
+   "etiqueta": "basílica y Convento de San Francisco de Arequipa",
+   "descripcion": "edificio religioso en Arequipa, Perú",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Arequipa%2C%20Iglesia%20de%20San%20Francisco%2C%202023%20%2807%29.jpg",
+   "punto": "Point(-71.5346227 -16.3951507)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "San Francisco de Asis (Arequipa)",
+   "articulo": "https://es.wikipedia.org/wiki/Bas%C3%ADlica_y_convento_de_San_Francisco_de_Arequipa"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+# titulo: Correspondencias con el inventario MINCETUR
+# pregunta: ¿Qué bienes del proyecto son el mismo recurso que una ficha del inventario MINCETUR y cuánto difieren sus nombres y coordenadas?
+# tecnicas: owl:sameAs entre grafos, BIND, aritmética, ABS, OPTIONAL
+PREFIX : <https://ejemplo.org/patrimonio-arequipa#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX mct: <https://ejemplo.org/mincetur/vocab#>
+
+SELECT ?bien ?ficha ?nombreMincetur ?subtipo ?difNorteSur_m ?difEsteOeste_m
+WHERE {
+  ?b owl:sameAs ?r ;
+     rdfs:label ?bien .
+  ?r a mct:RecursoTuristico ;
+     mct:codigo ?ficha ;
+     mct:nombre ?nombreMincetur ;
+     mct:subtipo ?subtipo .
+  OPTIONAL {
+    ?b :latitud ?la1 ; :longitud ?lo1 .
+    ?r mct:latitud ?la2 ; mct:longitud ?lo2 .
+    # 1 grado de latitud mide unos 111 320 m; a 16,4° S un grado de longitud mide unos 106 800 m.
+    BIND (ROUND(ABS(?la1 - ?la2) * 111320) AS ?difNorteSur_m)
+    BIND (ROUND(ABS(?lo1 - ?lo2) * 106800) AS ?difEsteOeste_m)
+  }
+}
+ORDER BY ?bien

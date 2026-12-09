@@ -1,0 +1,21 @@
+# titulo: Clasificación inferida por el razonador
+# pregunta: ¿Qué bienes clasificó HermiT en las clases definidas sin que nadie lo afirmara?
+# tecnicas: GRAPH (grafos con nombre), FILTER NOT EXISTS, afirmado frente a inferido
+# requiere: inferencias
+PREFIX : <https://ejemplo.org/patrimonio-arequipa#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+
+SELECT ?bien ?claseInferida ?tipoAfirmado
+WHERE {
+  VALUES ?c { :InmuebleDeSillar :BienBarroco :BienAfectadoPorSismo :BienEnPatrimonioMundial }
+  GRAPH <urn:grafo:inferido> { ?b a ?c }
+  GRAPH <urn:grafo:ontologia> {
+    ?b rdfs:label ?bien ; a ?t .
+    ?t a owl:Class ; rdfs:label ?tipoAfirmado .
+  }
+  # El filtro va fuera del bloque GRAPH para que vea ?c, que se liga en VALUES.
+  FILTER NOT EXISTS { GRAPH <urn:grafo:ontologia> { ?b a ?c } }
+  ?c rdfs:label ?claseInferida .
+}
+ORDER BY ?claseInferida ?bien

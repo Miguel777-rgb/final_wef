@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block titulo %}Ontología{% endblock %}
+{% macro nodo(n) -%}
+  <li><b>{{ etiqueta(n.c) }}</b> <code class="muted">{{ corto(n.c) }}</code>
+    {% if n.afirmados %}<span class="etiqueta">{{ n.afirmados }} afirmados</span>{% endif %}
+    {% if n.inferidos %}<span class="etiqueta inferida">+{{ n.inferidos }} inferidos</span>{% endif %}
+    {% for d in n.definicion %}<div class="definicion">≡ {{ d }}</div>{% endfor %}
+    {% for d in n.restricciones %}<div class="definicion" style="color:#6d645b">⊑ {{ d }}</div>{% endfor %}
+    {% if n.hijos %}<ul>{% for h in n.hijos %}{{ nodo(h) }}{% endfor %}</ul>{% endif %}
+  </li>
+{%- endmacro %}
+{% block contenido %}
+<h1>Ontología</h1>
+<p class="sub">{{ r.clases }} clases, {{ r.prop_objeto }} propiedades de objeto, {{ r.prop_datos }} propiedades de datos y {{ r.individuos }} individuos. Las clases con «≡» son definidas: HermiT clasifica en ellas a los individuos que cumplen la definición.</p>
+<div class="dos">
+  <div class="panel arbol"><h3>Jerarquía de clases</h3><ul>{% for a in arboles %}{{ nodo(a) }}{% endfor %}</ul></div>
+  <div>
+    <div class="panel"><h3>Alineación con vocabularios externos</h3>
+      <table><tr><th>Término propio</th><th>Relación</th><th>Término externo</th></tr>
+      {% for a in alineacion %}<tr><td><code>{{ corto(a.s) }}</code></td><td><code>{{ a.pred }}</code></td><td><code>{{ corto(a.o) }}</code></td></tr>
+        {% if a.comentario %}<tr><td colspan="3" class="muted" style="border-top:0">{{ a.comentario }}</td></tr>{% endif %}{% endfor %}
+      </table>
+      {% for n in notas_alineacion %}<p class="muted">{{ n }}</p>{% endfor %}
+    </div>
+  </div>
+</div>
+<h2>Propiedades</h2>
+<table><tr><th>Propiedad</th><th>Tipo</th><th>Dominio</th><th>Rango</th><th>Características</th><th>Inversa</th></tr>
+{% for p in props %}<tr><td><b>{{ etiqueta(p.p) }}</b><br><code class="muted">{{ corto(p.p) }}</code></td><td>{{ p.tipo }}</td>
+  <td>{{ p.dominio|join(', ') or '—' }}</td><td>{{ p.rango|join(', ') or '—' }}</td>
+  <td>{% for c in p.caracteristicas %}<span class="etiqueta">{{ c }}</span>{% endfor %}</td>
+  <td>{{ etiqueta(p.inversa) if p.inversa else '' }}</td></tr>{% endfor %}
+</table>
+{% endblock %}

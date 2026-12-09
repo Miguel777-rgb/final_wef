@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% from "_macros.html" import origen %}
+{% block titulo %}Integración externa{% endblock %}
+{% block contenido %}
+<h1>Integración con fuentes externas</h1>
+<p class="sub">El grafo local se compara y se completa con tres fuentes: Wikidata (endpoint SPARQL), Wikipedia (API REST) y el Inventario de Recursos Turísticos de MINCETUR (datos abiertos convertidos a RDF).</p>
+
+<div class="tarjetas">
+  <div class="tarjeta"><div class="cifra">{{ filas|length }}</div><div class="rotulo">bienes y lugares con QID comparados</div></div>
+  <div class="tarjeta"><div class="cifra">{{ totales.coinciden }}</div><div class="rotulo">coordenadas a ≤ 150 m de Wikidata</div></div>
+  <div class="tarjeta"><div class="cifra">{{ '%.0f m' % totales.mct_mediana if totales.mct_mediana is not none else '—' }}</div><div class="rotulo">diferencia mediana con MINCETUR ({{ totales.mct|length }} bienes)</div></div>
+  <div class="tarjeta"><div class="cifra">{{ totales.aporta_anio }}</div><div class="rotulo">años que el proyecto aporta y Wikidata no tiene</div></div>
+  <div class="tarjeta"><div class="cifra">{{ aceptados|length }}</div><div class="rotulo">enlaces aceptados (MINCETUR + Wikidata)</div></div>
+  <div class="tarjeta"><div class="cifra">{{ candidatos|length }}</div><div class="rotulo">elementos declarados en Wikidata aún no modelados</div></div>
+</div>
+
+<p class="muted"><a href="{{ url_for('integracion', actualizar=1) }}">Actualizar desde Wikidata</a> (consulta el endpoint en vivo aunque haya caché)</p>
+
+<h2>1. Comparación con Wikidata {{ origen(resp) }}</h2>
+<p class="muted">Una sola consulta SPARQL con <code>VALUES</code> trae, para cada QID del grafo, etiqueta, coordenadas (P625), fecha de inicio (P571), declaratorias (P1435), imagen (P18) y artículo de Wikipedia. La aplicación calcula la distancia con la fórmula del haverseno y la similitud de nombres.</p>
+<table>
+  <tr><th>Bien (proyecto)</th><th>Relación</th><th>Wikidata</th><th class="num">Similitud</th><th class="num">Dist. a Wikidata</th><th class="num">Dist. a MINCETUR</th><th class="num">Año proyecto</th><th class="num">Año Wikidata</th><th>Declaratoria en Wikidata</th></tr>
+  {% for f in filas %}
+  <tr><td><a href="{{ url_for('ficha', nombre=local(f.b)) }}">{{ etiqueta(f.b) }}</a></td>
+      <td><code>{{ f.relacion }}</code></td>
+      <td><a href="https://www.wikidata.org/wiki/{{ f.qid }}" target="_blank" rel="noopener">{{ f.qid }}</a> {{ f.wd.etiqueta }}</td>
+      <td class="num">{{ '%.2f' % f.sim }}</td>
+      <td class="num">{% if f.dist is none %}—{% elif f.dist <= 150 %}<span class="etiqueta ok">{{ '%.0f' % f.dist }} m</span>{% else %}<span class="etiqueta alerta">{{ '%.0f' % f.dist }} m</span>{% endif %}</td>
+      <td class="num">{% if f.dist_mct is none %}—{% elif f.dist_mct <= 150 %}<span class="etiqueta ok">{{ '%.0f' % f.dist_mct }} m</span>{% else %}<span class="etiqueta alerta">{{ '%.0f' % f.dist_mct }} m</span>{% endif %}</td>
+      <td class="num">{{ f.anio or '—' }}</td>
+      <td class="num">{{ f.wd.anio or '—' }}</td>
+      <td>{{ f.wd.declaratorias|join('; ') or '—' }}</td></tr>
+  {% endfor %}
+</table>
+<p class="muted">Las coordenadas del proyecto se curaron en el Avance 1 a partir de Wikidata (P625); por eso coinciden y la comprobación independiente es la ficha de MINCETUR. La única diferencia grande es el Centro Histórico: una zona de 166 ha cuyo punto representativo cambia según la fuente.</p>
+
+<h2>2. Descubrimiento: patrimonio declarado en Wikidata {{ origen(descubrimiento) }}</h2>
+<p class="muted">Consulta al endpoint: elementos con declaratoria patrimonial (<code>wdt:P1435</code>) ubicados en la provincia de Arequipa (<code>wdt:P131+ wd:Q601118</code>). Se cruzan por QID con el grafo para ver qué está modelado y qué falta. Los candidatos incluyen inmuebles, pero también calles, plazas y algunos bienes muebles que habría que revisar antes de incorporarlos.</p>
+<div class="leyenda"><span><i class="punto" style="background:#8c3b2b"></i>Ya está en el grafo ({{ en_kb|length }})</span><span><i class="punto" style="background:#e08a1e"></i>Candidato a incorporar ({{ candidatos_mapa }} con coordenadas, de {{ candidatos|length }})</span></div>
+<div id="mapa" class="mapa"></div>
+<script>dibujarMapa("mapa", {{ puntos|tojson }}, {radio: 6});</script>
+<details class="panel"><summary>Ver los {{ candidatos|length }} candidatos</summary>
+  <table><tr><th>QID</th><th>Nombre</th><th>Clase en Wikidata</th><th>Declaratoria</th></tr>
+  {% for c in candidatos %}<tr><td><a href="https://www.wikidata.org/wiki/{{ c.qid }}" target="_blank" rel="noopener">{{ c.qid }}</a></td><td>{{ c.etiqueta }}</td><td class="muted">{{ c.clases }}</td><td class="muted">{{ c.declaratorias }}</td></tr>{% endfor %}
+  </table></details>
+
+<h2>3. Enlaces con MINCETUR y Wikidata</h2>
+<p class="muted">Reglas del generador de enlaces (<code>python/generar_enlaces.py</code>): tipo compatible, similitud de nombre ≥ 0,5 (Jaccard sin palabras genéricas), distancia ≤ 150 m (≤ 1000 m para zonas) y correspondencia uno a uno. Cada <code>owl:sameAs</code> publicado lleva su evidencia como anotación de axioma.</p>
+<table><tr><th>Destino</th><th>Bien</th><th>Recurso o QID</th><th>Nombre externo</th><th class="num">Similitud</th><th class="num">Distancia</th><th>Decisión</th><th>Motivo</th></tr>
+{% for r in reporte if r.decision != 'rechazar' or r.destino == 'Wikidata' %}
+  <tr><td>{{ r.destino }}</td><td>{{ r.individuo }}</td><td>{{ r.recurso_o_qid }}</td><td>{{ r.nombre_externo }}</td><td class="num">{{ r.similitud }}</td><td class="num">{{ r.distancia_m or '—' }}</td>
+      <td><span class="etiqueta {{ 'ok' if r.decision == 'enlazar' else 'alerta' }}">{{ r.decision }}</span></td><td class="muted">{{ r.motivo }}</td></tr>
+{% endfor %}</table>
+<details class="panel"><summary>Ver los candidatos de MINCETUR rechazados</summary>
+<table><tr><th>Bien</th><th>Ficha</th><th>Nombre externo</th><th class="num">Similitud</th><th class="num">Distancia</th><th>Motivo</th></tr>
+{% for r in reporte if r.decision == 'rechazar' and r.destino == 'MINCETUR' %}
+  <tr><td>{{ r.individuo }}</td><td>{{ r.recurso_o_qid }}</td><td>{{ r.nombre_externo }}</td><td class="num">{{ r.similitud }}</td><td class="num">{{ r.distancia_m or '—' }}</td><td class="muted">{{ r.motivo }}</td></tr>
+{% endfor %}</table></details>
+{% endblock %}

@@ -1,0 +1,18 @@
+# titulo: Bienes por periodo histórico
+# pregunta: ¿Cuántos bienes hay en cada periodo histórico, cuántos son de sillar y cuáles son?
+# tecnicas: GROUP BY, COUNT(DISTINCT), OPTIONAL con BIND, GROUP_CONCAT, HAVING
+PREFIX : <https://ejemplo.org/patrimonio-arequipa#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?periodo (COUNT(DISTINCT ?b) AS ?bienes)
+       (COUNT(DISTINCT ?sillar) AS ?deSillar)
+       (GROUP_CONCAT(DISTINCT ?nombre; separator=" | ") AS ?lista)
+WHERE {
+  ?b :perteneceAPeriodo ?p ;
+     rdfs:label ?nombre .
+  ?p rdfs:label ?periodo .
+  OPTIONAL { ?b :construidoCon :Sillar . BIND (?b AS ?sillar) }
+}
+GROUP BY ?periodo
+HAVING (COUNT(DISTINCT ?b) >= 1)
+ORDER BY DESC(?bienes)

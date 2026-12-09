@@ -1,0 +1,997 @@
+{
+ "descripcion": "Bienes con declaratoria patrimonial en la provincia de Arequipa",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786279.9295654,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q42800940",
+   "etiqueta": "Alameda San Lazaro",
+   "punto": "Point(-71.535352449 -16.393235323)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796754",
+   "etiqueta": "Alianza Francesa de Arequipa",
+   "punto": "Point(-71.536551139 -16.396459896)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42801014",
+   "etiqueta": "Altar de la antigua iglesia de Posci",
+   "punto": "Point(-71.389656353 -16.518187269)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796501",
+   "etiqueta": "Antigua Corte de Justicia de Arequipa",
+   "punto": "Point(-71.53557417 -16.397072911)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42801082",
+   "etiqueta": "Antigua cárcel de varones",
+   "punto": "Point(-71.530135 -16.399954)",
+   "clases": "edificio, bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795492",
+   "etiqueta": "Antiguo Molino de Santa catalina de Arequipa",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796468",
+   "etiqueta": "Antiguo Seminario de San Jerónimo de Arequipa",
+   "punto": "Point(-71.535894283 -16.397877439)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795431",
+   "etiqueta": "Antiguo hospital de sacerdotes de Jesús, María y José de Arequipa",
+   "punto": "Point(-71.528918462 -16.396629605)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796886",
+   "etiqueta": "Antiguo hotel Sucre de Arequipa",
+   "punto": "Point(-71.538858542 -16.39890146)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794161",
+   "etiqueta": "Avenida Parra",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794554",
+   "etiqueta": "Avenida Tacna y Arica",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42793803",
+   "etiqueta": "Barrio de San Lázaro",
+   "punto": "Point(-71.534270886 -16.393449304)",
+   "clases": "barrio, bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q2942282",
+   "etiqueta": "Basílica Catedral de Arequipa",
+   "punto": "Point(-71.5364 -16.3981)",
+   "clases": "catedral",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q19593765",
+   "etiqueta": "Calle Mercaderes",
+   "punto": "Point(-71.534818 -16.400154)",
+   "clases": "calle",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42793825",
+   "etiqueta": "Calle de Bolívar",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42793855",
+   "etiqueta": "Calle de Consuelo",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42793971",
+   "etiqueta": "Calle de Jerusalén",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794010",
+   "etiqueta": "Calle de La Merced",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794044",
+   "etiqueta": "Calle de Melgar",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794100",
+   "etiqueta": "Calle de Moral",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794134",
+   "etiqueta": "Calle de Palacio Viejo",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794197",
+   "etiqueta": "Calle de Puente Grau",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794224",
+   "etiqueta": "Calle de Recoleta",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794260",
+   "etiqueta": "Calle de Rivero",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794296",
+   "etiqueta": "Calle de San Agustín",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794337",
+   "etiqueta": "Calle de San Francisco",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794370",
+   "etiqueta": "Calle de San José",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794409",
+   "etiqueta": "Calle de Santa Catalina",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794447",
+   "etiqueta": "Calle de Santa Marta",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794482",
+   "etiqueta": "Calle de Santo Domingo",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794522",
+   "etiqueta": "Calle de Sucre",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794586",
+   "etiqueta": "Calle de Tristan",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794624",
+   "etiqueta": "Calle de Ugarte",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794650",
+   "etiqueta": "Calle de Villalba",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794685",
+   "etiqueta": "Calle de Zela",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42793931",
+   "etiqueta": "Calle de Álvarez Thomas (antigua calle de Ejercicios)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798629",
+   "etiqueta": "Callejón Toledo",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798258",
+   "etiqueta": "Calles que rodean la plaza de armas de Quequeña",
+   "punto": "Point(-71.451354243 -16.55749747)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798753",
+   "etiqueta": "Calles y plazas de Yura",
+   "clases": "bien cultural, vías públicas en un área",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42801646",
+   "etiqueta": "Capilla San Juan Bautista, atrio frontal cercado, arco de ingreso y capillas posas",
+   "punto": "Point(-71.06488727 -16.182693153)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42801725",
+   "etiqueta": "Capilla San Vicente de Yanahuara",
+   "punto": "Point(-71.541879267 -16.384907786)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42801212",
+   "etiqueta": "Capilla de Chapi",
+   "punto": "Point(-71.314913748 -16.719218031)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795606",
+   "etiqueta": "Capilla de ejercicios de Arequipa",
+   "punto": "Point(-71.537530678 -16.402248913)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794967",
+   "etiqueta": "Capilla de la Tercera orden de Arequipa",
+   "punto": "Point(-71.535030812 -16.394633231)",
+   "clases": "iglesia",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42801283",
+   "etiqueta": "Capilla de la Virgen del Carmen",
+   "punto": "Point(-71.527536187 -16.413677104)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795226",
+   "etiqueta": "Capilla del Sagrado Corazón de Arequipa",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795647",
+   "etiqueta": "Capilla del solar de Arequipa",
+   "punto": "Point(-71.539665868 -16.397586544)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796606",
+   "etiqueta": "Capilla y colegio de los Sagrados Corazones",
+   "punto": "Point(-71.53740969 -16.404896597)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42802076",
+   "etiqueta": "Casa Nates",
+   "punto": "Point(-71.535678272 -16.395252452)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42802149",
+   "etiqueta": "Casa Salas",
+   "punto": "Point(-71.544278988 -16.392192861)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q5754552",
+   "etiqueta": "Casa Tristán del Pozo",
+   "punto": "Point(-71.535928 -16.398109)",
+   "clases": "casa",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796639",
+   "etiqueta": "Casa de Becerra",
+   "punto": "Point(-71.531658646 -16.397689625)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795768",
+   "etiqueta": "Casa de Bustamante",
+   "punto": "Point(-71.537651304 -16.399471145)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796695",
+   "etiqueta": "Casa de Chaves de la Rosa o de Yriberry",
+   "punto": "Point(-71.537286733 -16.397899945)",
+   "clases": "edificio, bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795893",
+   "etiqueta": "Casa de Corbacho",
+   "punto": "Point(-71.538352344 -16.400870935)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796725",
+   "etiqueta": "Casa de Juan Manual Polar",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795714",
+   "etiqueta": "Casa de López de Romaña",
+   "punto": "Point(-71.534967684 -16.398223493)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q5754920",
+   "etiqueta": "Casa de Meneses",
+   "punto": "Point(-71.538770358 -16.397431765)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796949",
+   "etiqueta": "Casa de Polar",
+   "punto": "Point(-71.535962716 -16.394923859)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796665",
+   "etiqueta": "Casa de Quintanilla",
+   "punto": "Point(-71.528401804 -16.39627038)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795952",
+   "etiqueta": "Casa de Soto (Instituto Cultural Peruano Norteamericano)",
+   "punto": "Point(-71.533396695 -16.395867142)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796560",
+   "etiqueta": "Casa de Trinidad Pacheco",
+   "punto": "Point(-71.535176505 -16.39569222)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796007",
+   "etiqueta": "Casa de Víctor Andrés Belaunde",
+   "punto": "Point(-71.53750918 -16.396935481)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42801852",
+   "etiqueta": "Casa de la Universidad San Agustín",
+   "punto": "Point(-71.537074333 -16.397178907)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796620",
+   "etiqueta": "Casa de la asociación “Unámonos”",
+   "punto": "Point(-71.533532359 -16.397026994)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795263",
+   "etiqueta": "Casa de la curia de Arequipa",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795299",
+   "etiqueta": "Casa de la moneda de Arequipa",
+   "punto": "Point(-71.537941 -16.39533)",
+   "clases": "casa de moneda, bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798350",
+   "etiqueta": "Casa de los mártires de Quequeña",
+   "punto": "Point(-71.451607712 -16.558003954)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796156",
+   "etiqueta": "Casa del Alférez Flores",
+   "punto": "Point(-71.536426077 -16.399202212)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q5047944",
+   "etiqueta": "Casa del Moral",
+   "punto": "Point(-71.53777778 -16.39694444)",
+   "clases": "casa",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796916",
+   "etiqueta": "Casa del monseñor Lisson",
+   "punto": "Point(-71.534546125 -16.394027719)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42801923",
+   "etiqueta": "Casa donde nació el escritor Jorge Mario Pedro Vargas Llosa",
+   "punto": "Point(-71.540911819 -16.406373978)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42802222",
+   "etiqueta": "Casona de Beaterio",
+   "punto": "Point(-71.544224525 -16.394666033)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42797072",
+   "etiqueta": "Cementerio de Cayma",
+   "punto": "Point(-71.547825709 -16.380811092)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42802302",
+   "etiqueta": "Cementerio de Sabandia",
+   "punto": "Point(-71.489808517 -16.460166038)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q8343756",
+   "etiqueta": "Centro histórico de Arequipa",
+   "punto": "Point(-71.533333333 -16.4)",
+   "clases": "casco antiguo, espacio urbano, zona monumental",
+   "declaratorias": "Patrimonio Cultural de la Nación | Patrimonio de la Humanidad"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42802433",
+   "etiqueta": "Claustro de San Agustín",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795001",
+   "etiqueta": "Claustro de la Tercera orden de Arequipa",
+   "punto": "Point(-71.534928666 -16.394345817)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42802368",
+   "etiqueta": "Claustro de la compañía de Jesús",
+   "punto": "Point(-71.536224352 -16.399956994)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796324",
+   "etiqueta": "Colegio Champagnat",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42802501",
+   "etiqueta": "Colegio Nuestra Señora de Rosario",
+   "punto": "Point(-71.531311931 -16.40311596)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42802574",
+   "etiqueta": "Conjunto arquitectónico mansión del fundador y molino de Guiñapo.",
+   "punto": "Point(-71.5574 -16.4642)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42802635",
+   "etiqueta": "Convento de la Recoleta",
+   "punto": "Point(-71.541513276 -16.39388598)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794877",
+   "etiqueta": "Convento de la Recoleta de Arequipa",
+   "punto": "Point(-71.54174 -16.39345)",
+   "clases": "monasterio, bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795350",
+   "etiqueta": "Cuartel de los Inmortales",
+   "punto": "Point(-71.530229068 -16.396968522)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796776",
+   "etiqueta": "Escuela N.º 40013",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796848",
+   "etiqueta": "Escuela de Bellas Artes de Arequipa",
+   "punto": "Point(-71.538660952 -16.398127731)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795377",
+   "etiqueta": "Estación del ferrocarril de Arequipa",
+   "punto": "Point(-71.541612593 -16.409463251)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796583",
+   "etiqueta": "Fundo El Fierro (Antiguo colegio de Educandas-antigua cárcel)",
+   "punto": "Point(-71.535340391 -16.394270215)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q5902686",
+   "etiqueta": "Hospital Goyeneche",
+   "punto": "Point(-71.527534 -16.402459)",
+   "clases": "hospital",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796810",
+   "etiqueta": "Hotel de turistas de Arequipa",
+   "punto": "Point(-71.53273 -16.389446)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798720",
+   "etiqueta": "Hotel de turistas de Yura",
+   "punto": "Point(-71.693535238 -16.245729452)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42802700",
+   "etiqueta": "Hotel el Conquistador",
+   "punto": "Point(-71.532453863 -16.399686019)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42802831",
+   "etiqueta": "Iglesia de Cerro Viejo",
+   "punto": "Point(-71.554655311 -16.379529796)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798146",
+   "etiqueta": "Iglesia de Chiguata",
+   "punto": "Point(-71.39142526 -16.402314923)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42803346",
+   "etiqueta": "Iglesia de Pachacutec Viejo o San Pedro",
+   "punto": "Point(-71.560442503 -16.394670381)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798187",
+   "etiqueta": "Iglesia de San Antonio Abad de Miraflores",
+   "punto": "Point(-71.526223203 -16.394203325)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795037",
+   "etiqueta": "Iglesia de San Lázaro de Arequipa",
+   "punto": "Point(-71.534764 -16.392179)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42803701",
+   "etiqueta": "Iglesia de San Santiago de Polobaya",
+   "punto": "Point(-71.368312531 -16.565407298)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795068",
+   "etiqueta": "Iglesia de Santa Marta de Arequipa",
+   "punto": "Point(-71.530928 -16.39822)",
+   "clases": "iglesia, bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798541",
+   "etiqueta": "Iglesia de Socabaya",
+   "punto": "Point(-71.529065435 -16.467905433)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42803850",
+   "etiqueta": "Iglesia de Uchumayo",
+   "punto": "Point(-71.673215406 -16.425017111)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42803981",
+   "etiqueta": "Iglesia de Yura Viejo",
+   "punto": "Point(-71.701976742 -16.215235793)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42802912",
+   "etiqueta": "Iglesia de la Calera o iglesia de la virgen del Rosario",
+   "punto": "Point(-71.693775295 -16.245729452)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42802976",
+   "etiqueta": "Iglesia de la Pampilla",
+   "punto": "Point(-71.531480612 -16.421497316)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42804053",
+   "etiqueta": "Iglesia del señor de la Caña o santuario de Callampa",
+   "punto": "Point(-71.550223469 -16.392028523)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42797040",
+   "etiqueta": "Iglesia parroquial de Cayma",
+   "punto": "Point(-71.546067893 -16.381153079)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798111",
+   "etiqueta": "Iglesia y casa cural de Characato",
+   "punto": "Point(-71.484190563 -16.469183165)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798445",
+   "etiqueta": "Iglesia y casa cural de Sachaca",
+   "punto": "Point(-71.566909545 -16.424946929)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798223",
+   "etiqueta": "Iglesia y convento de Paucarpata",
+   "punto": "Point(-71.503863733 -16.432727741)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798308",
+   "etiqueta": "Iglesia y convento de Quequeña",
+   "punto": "Point(-71.450891083 -16.55752167)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798678",
+   "etiqueta": "Iglesia y convento de San Juan Bautista de la Chumba de Yanahuara",
+   "punto": "Point(-71.5420004 -16.3878818)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795180",
+   "etiqueta": "Iglesia y convento de Santo Domingo de Arequipa",
+   "punto": "Point(-71.534244 -16.400631)",
+   "clases": "iglesia",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794840",
+   "etiqueta": "Iglesia y convento de la Merced de Arequipa",
+   "punto": "Point(-71.538806 -16.401584)",
+   "clases": "iglesia",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795138",
+   "etiqueta": "Iglesia y monasterio de Santa Teresa de Arequipa",
+   "punto": "Point(-71.531384 -16.39634)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42802768",
+   "etiqueta": "Iglesia, claustro y convento de San Agustín",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794909",
+   "etiqueta": "Iglesia, claustro y convento de San Agustín de Arequipa",
+   "punto": "Point(-71.538249248 -16.397983282)",
+   "clases": "iglesia",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795671",
+   "etiqueta": "Instituto Chaves de la Rosa (Orfelinato)",
+   "punto": "Point(-71.5253671 -16.399069059)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q26213805",
+   "etiqueta": "Mercado San Camilo",
+   "punto": "Point(-71.5348705 -16.4027452)",
+   "clases": "mercado",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42805039",
+   "etiqueta": "Mercado de la Antiquilla",
+   "punto": "Point(-71.54566065 -16.393157981)",
+   "clases": "bien cultural, mercado",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798391",
+   "etiqueta": "Molino de Sabandia",
+   "punto": "Point(-71.49956 -16.45659)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1538957",
+   "etiqueta": "Monasterio de Santa Catalina de Siena",
+   "punto": "Point(-71.536666666 -16.395)",
+   "clases": "monasterio",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795104",
+   "etiqueta": "Monasterio de Santa Rosa de Arequipa",
+   "punto": "Point(-71.529914 -16.398202)",
+   "clases": "monasterio",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798492",
+   "etiqueta": "Palacio de Goyeneche",
+   "punto": "Point(-71.566738905 -16.429643938)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q5590201",
+   "etiqueta": "Palacio de Goyeneche (Arequipa)",
+   "punto": "Point(-71.538255898 -16.40027812)",
+   "clases": "palacio, bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794714",
+   "etiqueta": "Parque Melgar",
+   "punto": "Point(-71.541627102 -16.408575654)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q5857151",
+   "etiqueta": "Plaza de Armas de Arequipa",
+   "punto": "Point(-71.536906 -16.3988)",
+   "clases": "Plaza de armas",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42794764",
+   "etiqueta": "Plaza de San Francisco de Arequipa",
+   "punto": "Point(-71.535249 -16.394996)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42797012",
+   "etiqueta": "Plaza mayor de Cayma (plaza de armas)",
+   "punto": "Point(-71.54557006 -16.381509292)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796521",
+   "etiqueta": "Prefectura de Arequipa",
+   "punto": "Point(-71.535491587 -16.396877477)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42798586",
+   "etiqueta": "Puente de Uchumayo",
+   "punto": "Point(-71.674978973 -16.426805079)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42805241",
+   "etiqueta": "Restos arquitectónicos que aún se conservan de la iglesia de Congota",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42805380",
+   "etiqueta": "Sede de Sinamos",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796540",
+   "etiqueta": "Sub-prefectura de Arequipa",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796274",
+   "etiqueta": "Tambo de la Cabezona",
+   "punto": "Point(-71.540894386 -16.397989989)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796208",
+   "etiqueta": "Tambo del Matadero",
+   "punto": "Point(-71.5406436 -16.397901217)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q114269162",
+   "etiqueta": "Teatro Fénix",
+   "punto": "Point(-71.53574 -16.39992)",
+   "clases": "teatro",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42795322",
+   "etiqueta": "Teatro Fénix",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q26213874",
+   "etiqueta": "Teatro Municipal de Arequipa",
+   "punto": "Point(-71.534268 -16.3991188)",
+   "clases": "teatro",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42805459",
+   "etiqueta": "Templo de San Isidro",
+   "punto": "Point(-71.547278181 -16.414308481)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42796405",
+   "etiqueta": "Tiendas del conjunto de la catedral de Arequipa",
+   "punto": "Point(-71.536179113 -16.398281669)",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q26823266",
+   "etiqueta": "basílica y Convento de San Francisco de Arequipa",
+   "punto": "Point(-71.5346227 -16.3951507)",
+   "clases": "basílica menor, convento de frailes franciscanos",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q42793899",
+   "etiqueta": "calle de Cruz Verde",
+   "clases": "bien cultural",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q5912363",
+   "etiqueta": "iglesia de la Compañía (Arequipa)",
+   "punto": "Point(-71.536666666 -16.4)",
+   "clases": "iglesia jesuítica",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q29007073",
+   "etiqueta": "puente Bolognesi",
+   "punto": "Point(-71.541848 -16.397621)",
+   "clases": "puente carretero",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q16623022",
+   "etiqueta": "puente Grau",
+   "punto": "Point(-71.5384 -16.39297083)",
+   "clases": "puente carretero",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q16623076",
+   "etiqueta": "puente de Fierro",
+   "punto": "Point(-71.548202 -16.410404)",
+   "clases": "puente",
+   "declaratorias": "Patrimonio Cultural de la Nación"
+  }
+ ]
+}

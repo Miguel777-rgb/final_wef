@@ -1,0 +1,19 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786250.442624,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q159273",
+   "etiqueta": "Arequipa",
+   "descripcion": "ciudad peruana",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Arequipa%2C%20Plaza%20de%20Armas%2C%202023%20%2810%29.jpg",
+   "punto": "Point(-71.536944444 -16.398888888)",
+   "declaratorias": "",
+   "anio": "1540",
+   "estilos": "",
+   "commons": "Arequipa",
+   "articulo": "https://es.wikipedia.org/wiki/Arequipa"
+  }
+ ]
+}

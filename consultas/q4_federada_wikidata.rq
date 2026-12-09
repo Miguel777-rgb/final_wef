@@ -1,0 +1,31 @@
+# titulo: Consulta federada con Wikidata
+# pregunta: ¿Qué año y qué declaratoria registra Wikidata para los inmuebles que el proyecto identifica con un QID?
+# tecnicas: SERVICE (federación), subconsulta, unión por QID
+# fuente: https://query.wikidata.org/sparql
+PREFIX : <https://ejemplo.org/patrimonio-arequipa#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+
+SELECT DISTINCT ?inmueble ?qid ?anioLocal ?anioWikidata ?designacionWikidata
+WHERE {
+  # SERVICE va primero: así RDFLib llama una sola vez a Wikidata y no una por cada fila local.
+  SERVICE <https://query.wikidata.org/sparql> {
+    SELECT ?qidWd ?anioWikidata ?designacionWikidata WHERE {
+      VALUES ?item { wd:Q2942282 wd:Q5912363 wd:Q1538957 wd:Q29007073 wd:Q5754552
+                     wd:Q5047944 wd:Q5590201 wd:Q42798391 wd:Q42798678 wd:Q42797040
+                     wd:Q26823266 wd:Q42795180 wd:Q42794909 wd:Q42794840 wd:Q111688086 wd:Q16623022 }
+      BIND (STRAFTER(STR(?item), "/entity/") AS ?qidWd)
+      OPTIONAL { ?item wdt:P571 ?fecha . BIND (YEAR(?fecha) AS ?anioWikidata) }
+      OPTIONAL { ?item wdt:P1435 ?d .
+                 ?d rdfs:label ?designacionWikidata .
+                 FILTER (LANG(?designacionWikidata) = "es") }
+    }
+  }
+  ?b a/rdfs:subClassOf* :InmuebleHistorico ;
+     rdfs:label ?inmueble ;
+     :qidWikidata ?qid .
+  OPTIONAL { ?b :anioReferencia ?anioLocal }
+  FILTER (STR(?qid) = STR(?qidWd))
+}
+ORDER BY ?inmueble

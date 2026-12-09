@@ -1,0 +1,16 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786268.3701243,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q42798678",
+   "etiqueta": "Iglesia y convento de San Juan Bautista de la Chumba de Yanahuara",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Iglesia%20de%20San%20Juan%20Bautista%20en%20Yanahuara%20%28Arequipa%29.jpg",
+   "punto": "Point(-71.5420004 -16.3878818)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "Iglesia San Juan Bautista de Yanahuara"
+  }
+ ]
+}

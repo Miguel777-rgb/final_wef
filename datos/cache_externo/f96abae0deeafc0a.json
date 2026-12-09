@@ -1,0 +1,16 @@
+{
+ "descripcion": "Fichas de Wikidata (1 elementos)",
+ "fecha": "2026-12-08 22:17",
+ "guardado": 1796786267.5435035,
+ "datos": [
+  {
+   "item": "http://www.wikidata.org/entity/Q42795180",
+   "etiqueta": "Iglesia y convento de Santo Domingo de Arequipa",
+   "imagen": "http://commons.wikimedia.org/wiki/Special:FilePath/Esgl%C3%A9sia%20de%20Santo%20Domingo%20d%27Arequipa.jpg",
+   "punto": "Point(-71.534244 -16.400631)",
+   "declaratorias": "Patrimonio Cultural de la Nación",
+   "estilos": "",
+   "commons": "Santo Domingo, Arequipa"
+  }
+ ]
+}
