@@ -4,7 +4,7 @@ Proyecto final del curso **Web Semántica y Ontologías**, Universidad La Salle 
 Este repositorio es exclusivo para el examen final. Integra y corrige los avances que están en
 [Miguel777-rgb/Proyecto_WEFSEMANTICO](https://github.com/Miguel777-rgb/Proyecto_WEFSEMANTICO).
 
-**Estudiantes:** Jhordan Steven Octavio Huamani Huamani · Jorge Luis Ortiz Castañeda · Miguel Angel Flores Leon
+**Estudiantes:** Jorge Luis Ortiz Castañeda · Miguel Angel Flores Leon
 **Docente:** Josue Miguel Flores Parra
 
 ## Qué es
