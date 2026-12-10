@@ -247,9 +247,9 @@ def ficha(nombre):
                             "Wikidata no registra estilo" if estilos_local and not d["estilos"] else ""))
     puntos = []
     if local_c:
-        puntos.append({"nombre": "Proyecto (Turtle)", "lat": local_c[0], "lon": local_c[1], "grupo": "religioso"})
+        puntos.append({"nombre": "Proyecto (Turtle)", "lat": local_c[0], "lon": local_c[1], "grupo": "religioso", "radio": 13})
     if wd and wd["d"] and wd["d"]["lat"] is not None:
-        puntos.append({"nombre": "Wikidata (P625)", "lat": wd["d"]["lat"], "lon": wd["d"]["lon"], "grupo": "wikidata"})
+        puntos.append({"nombre": "Wikidata (P625)", "lat": wd["d"]["lat"], "lon": wd["d"]["lon"], "grupo": "wikidata", "radio": 8})
     for m in mincetur:
         if m["latitud"] is not None:
             puntos.append({"nombre": f"MINCETUR ficha {m['codigo']}", "lat": float(m["latitud"]), "lon": float(m["longitud"]), "grupo": "mincetur"})
